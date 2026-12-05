@@ -11606,7 +11606,7 @@
 "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2628340123?af=R",
 "doi": "10.1073/pnas.2628340123",
 "date": "2026-11-16T08:00:00+00:00",
-"summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 47, November 2026. SignificanceOur long-standing awareness of climate change has created a strong global desire to minimize the environmental impact of overly abundant atmospheric CO2, motivating an entire class of carbon capture, utilization, and storage innovations and ...",
+"summary": "As the dominant anthropogenic greenhouse gas, the conversion of CO 2 into value-added products is vital for achieving a circular economy. CO 2 activation typically requires coreactants, high temperatures, or significant electrical input, any of which increases cost or limits scalability. Here we demonstrate a straightforward way to split CO 2 directly into carbon monoxide and oxygen using light. By combining a light-driven antenna-reactor photocatalyst with a material that acts as an oxygen reservoir, CO 2 can be decomposed directly into CO and oxygen with light only. Under illumination, photoexcited carriers induce CO 2 bond dissociation, while cerium oxide adsorbs the released oxygen into vacancy sites, preventing recombination. The oxygen can then be released from the ceria by flowing nitrogen under white light illumination, a process that can be repeated multiple times, restoring full photocatalytic activity. This demonstrates a practical and scalable strategy for efficient CO 2 conversion, shifting the chemical equilibrium of CO 2 dissociation in a controllable manner.",
 "first_seen": "2026-11-25T05:16:26.480280+00:00"
 },
 "url:https://www.sciencedirect.com/science/article/pii/S0021850226001783?dgcid=rss_sd_all": {
@@ -13667,7 +13667,7 @@
 "link": "https://www.nature.com/articles/s41558-026-02822-7",
 "doi": "10.1038/s41558-026-02822-7",
 "date": "2026-11-30T00:00:00+00:00",
-"summary": "Nature Climate Change, Published online: 30 November 2026; doi:10.1038/s41558-026-02822-7 Solar geoengineering is better suited to offsetting climate impacts from short-lived GHGs than those from CO2, as no long-term commitments are required. This research shows that stratospheric aerosol injection can potentially provide a temporary and cost-effective response to methane warming.",
+"summary": "Abstract Stratospheric aerosol injection (SAI) must be maintained for millennia to offset warming from CO 2 , but not CH 4 . Here we evaluate SAI/CH 4 offsetting costs, including climatic and biogeochemical impacts, showing that their uncertainty is an order of magnitude smaller and less dominated by the discount rate and policy commitment than for SAI/CO 2 offsetting. Compared with global methane abatement cost curves, SAI/CH 4 offsetting is probably cheaper than most abatement options.",
 "first_seen": "2026-12-01T06:25:22.757448+00:00"
 },
 "doi:10.1038/s41467-026-79463-z": {
@@ -13685,7 +13685,7 @@
 "link": "https://www.nature.com/articles/s41612-026-01605-3",
 "doi": "10.1038/s41612-026-01605-3",
 "date": "2026-11-30T00:00:00+00:00",
-"summary": "npj Climate and Atmospheric Science, Published online: 30 November 2026; doi:10.1038/s41612-026-01605-3 Intensifying global near-inertial wind work",
+"summary": "Abstract Near-inertial wind work represents a key pathway for transferring atmospheric mechanical energy into the ocean, yet its long-term evolution remains poorly constrained by model biases and limited observations. Here we develop an observation-constrained deep-learning framework that combines a damped-slab model with global surface-drifter observations to improve near-inertial current amplitude estimates. Applied over 1979–2025, the framework reveals a significant increase of approximately 8% in global near-inertial wind work relative to the full-period mean. The increase is primarily associated with enhanced near-inertial wind-stress variability, while evolving mixed-layer depth partially offsets the trend by modulating the oceanic response. Importantly, the strengthening of near-inertial forcing does not simply scale with changes in overall wind-stress variability, but is also characterized by an increasing concentration of atmospheric variance within the locally resonant frequency band. These results provide an observation-supported reconstruction of global near-inertial wind-work evolution and clarify the roles of atmospheric forcing and upper-ocean modulation.",
 "first_seen": "2026-12-01T06:25:22.757448+00:00"
 },
 "doi:10.1038/s41612-026-01612-4": {
@@ -14090,7 +14090,7 @@
 "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2622901123?af=R",
 "doi": "10.1073/pnas.2622901123",
 "date": "2026-11-25T08:00:00+00:00",
-"summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceIce-nucleating particles (INPs) can trigger ice formation in clouds below 0 °C and thereby alter cloud properties and influence precipitation, but it remains unclear over what distances a single field measurement represents INPs in surrounding ...",
+"summary": "Ice-nucleating particles (INPs) play a critical role in regulating glaciation and precipitation formation in mixed-phase cloud (containing liquid and ice), yet their spatial variability across different scales remains poorly constrained. In this study, coordinated immersion freezing INP measurements from multiple sites during two campaigns in an urban–rural environment and complex mountainous terrain were used to investigate INP spatial distributions at tens-of-kilometer scales. At these scales, INP concentrations were generally spatially homogeneous during each campaign, indicating that single-site measurements can often represent surrounding areas. Occasional spatial differences were observed at warm activation temperatures (higher than −20 °C), ascribed to variations in heat-labile, likely biological INPs. Extending the analysis to the synoptic scale across multiple campaigns, warm-temperature INPs showed greater site-to-site differences, suggesting stronger influences from local or regional sources. In contrast, INPs active at colder temperatures showed much stronger spatial similarity between two inland continental sites separated by 800 km, revealing a broader regional coherence in this INP population. This was also observed at the coastal site, but only under continental air mass influence; the similarity weakened under marine air masses. These results suggest that cold-temperature INPs may reflect a broader INP background over continents such as that contributed by windblown dust. Our findings provide direct observational constraints on the representativeness of single-site INP measurements, which can help inform the strategy for representing variations in INP populations in atmospheric models.",
 "first_seen": "2026-12-03T06:26:53.469884+00:00"
 },
 "doi:10.1073/pnas.2520978123": {
@@ -14099,7 +14099,7 @@
 "link": "https://www.pnas.org/doi/abs/10.1073/pnas.2520978123?af=R",
 "doi": "10.1073/pnas.2520978123",
 "date": "2026-11-25T08:00:00+00:00",
-"summary": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceWe applied quantum chemistry methods to understand how different isotopic forms of methane react with its key atmospheric oxidants, OH and Cl. Our results reveal a previously unstudied temperature dependence in isotope effects that are widely ...",
+"summary": "The abundances of stable isotopes in methane (CH 4 ) are used to distinguish fossil and biological emissions and to constrain the global methane budget. While these analyses require correction for isotopic fractionation occurring in methane’s atmospheric reactions, the temperature dependence of the kinetic isotope effects (KIEs) are poorly described and typically ignored. Here we combine density functional theory, Møller–Plesset perturbation theory, coupled-cluster calculations, and tunneling-corrected transition state theory to develop a first-principles description of the temperature-dependent KIEs for CH 4 and its isotopologues reacting with OH and Cl over the range 100 to 500 K which exhibit substantial and previously neglected temperature dependence. Incorporation of these KIEs into the EMAC chemistry–climate model yields systematically different effective atmospheric sink fractionation factors than those obtained using temperature-invariant values. The largest differences occur for chlorine oxidation in the cold upper troposphere and stratosphere, where methane isotope budgets are particularly sensitive to reactive halogens. We find a weak 13 C–D clumping anomaly and a strong D–D clumping anomaly, confirming earlier work and demonstrating that atmospheric oxidation produces substantial enrichment in Δ 12 CH 2 D 2 , and helping to reconcile source signatures with atmospheric observations. These results show that temperature-dependent KIEs are required for robust interpretation of methane isotopes in both contemporary and past atmospheres.",
 "first_seen": "2026-12-03T06:26:53.469884+00:00"
 },
 "doi:10.1126/sciadv.aei2684": {
@@ -14515,5 +14515,716 @@
 "date": "2026-12-01T00:00:00+00:00",
 "summary": "Abstract Ultrafast laser processing of nanoparticles in liquids offers a powerful route to nonequilibrium materials transformations, yet how the solvent governs the competition between physical restructuring and chemical redox conversion remains poorly understood. Here we show that the solvent actively selects reaction pathways during picosecond laser processing of CuO nanoparticles. Combining in situ optical spectroscopy with electron microscopy, X-ray diffraction, gas chromatography and multiscale simulations resolves kinetically distinct processes of rapid structural reshaping and solvent-dependent redox conversion, in which cyclohexane, but not acetone, drives Cu metallization. Oxygenated acetone decomposition products stabilize CuO/Cu 2 O domains, whereas cyclohexane-derived radicals remove lattice oxygen to yield metallic Cu. These transformations are confined to a nanoscale surface layer, demonstrating that redox selectivity is driven by interfacial chemistry rather than bulk thermal effects. These findings establish the molecular basis for solvent-controlled redox selectivity and position solvent selection as a tunable design parameter for steering phase composition in nonequilibrium nanomaterial synthesis.",
 "first_seen": "2026-12-03T06:26:53.469884+00:00"
+},
+"url:https://phys.org/news/2026-12-years-environmental-history-fish-lake.html": {
+"source": "Phys.org – Earth sciences",
+"title": "60,000 years of environmental history preserved in Fish Lake mud",
+"link": "https://phys.org/news/2026-12-years-environmental-history-fish-lake.html",
+"doi": "",
+"date": "2026-12-04T17:00:04+00:00",
+"summary": "In February 2011, University of Utah graduate students walked out to the middle of frozen Fish Lake in central Utah. They drilled a hole in the ice and lowered a coring device on a cable through 100 feet (30 meters) of water and into the lakebed. They returned in subsequent winters to collect more sediment cores in search of mineral and biological evidence of what happened on the surrounding landscape long ago. The sediments, extracted from the lakebed using both conventional piston and \"freeze core\" methods, have yielded data that open windows on the area's ecology stretching back tens of thousands of years. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-cave-sediments-henan-unprecedented-years.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Cave sediments suggest 2021 Henan flood was unprecedented in 7,200 years",
+"link": "https://phys.org/news/2026-12-cave-sediments-henan-unprecedented-years.html",
+"doi": "",
+"date": "2026-12-04T13:30:01+00:00",
+"summary": "A sediment deposit approximately 7 centimeters (2.8 inches) thick, left by the extreme rainstorm and flooding event of July 20, 2021, in Gaozhuang Cave in northern Henan province, provides insight into extreme flooding in the province. It suggests that the event was unprecedented in the cave's 7,200-year record and that similar flooding was exceptionally rare in central and northern Henan over that period. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-saline-lakes-ecological-oases-climate.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Saline lakes serve as ecological oases amid climate change and land-use change",
+"link": "https://phys.org/news/2026-12-saline-lakes-ecological-oases-climate.html",
+"doi": "",
+"date": "2026-12-03T20:20:08+00:00",
+"summary": "Saline lakes contain almost half of all lake water worldwide and are ecologically vital in the drylands, where they are particularly common. Nevertheless, they are widely perceived as natural areas with low biodiversity and little socio-economic relevance. In a study coordinated by the UFZ, scientists from 20 countries examined 85 saline lakes around the world. The study is published in the journal Nature Communications. Ecology & Conservation",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.scientificamerican.com/article/astronomers-watch-as-exoworlds-collide/": {
+"source": "Scientific American",
+"title": "Astronomers watch as exoworlds collide",
+"link": "https://www.scientificamerican.com/article/astronomers-watch-as-exoworlds-collide/",
+"doi": "",
+"date": "2026-12-04T11:45:00+00:00",
+"summary": "Huge clouds of dust orbiting nearby stars hint at colliding planets—and offer lessons on Earth’s ancient history",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/": {
+"source": "Scientific American",
+"title": "See the Geminid meteor shower light up the winter night sky",
+"link": "https://www.scientificamerican.com/article/see-the-geminid-meteor-shower-light-up-the-winter-night-sky/",
+"doi": "",
+"date": "2026-12-04T11:00:00+00:00",
+"summary": "One of the most spectacular annual meteor showers is thanks to debris from an asteroid called 3200 Phaethon burning up in Earth’s atmosphere",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.scientificamerican.com/article/global-warming-is-raising-the-risk-of-shark-bites-on-the-u-s-east-coast/": {
+"source": "Scientific American",
+"title": "Global warming is raising the risk of shark bites on the U.S. East Coast",
+"link": "https://www.scientificamerican.com/article/global-warming-is-raising-the-risk-of-shark-bites-on-the-u-s-east-coast/",
+"doi": "",
+"date": "2026-12-03T10:00:00+00:00",
+"summary": "Warming waters are disrupting blacktip sharks’ migration patterns",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/": {
+"source": "Ars Technica – Science",
+"title": "An unprecedented El Niño is making a bad climate situation worse",
+"link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+"doi": "",
+"date": "2026-12-04T14:59:01+00:00",
+"summary": "The weather pattern could push nearly 50 million more people into food insecurity. Science climate change El Niño global warming syndication WMO",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-portable-phosphate-pollution.html": {
+"source": "Phys.org – Environment",
+"title": "Portable test strip can detect phosphate pollution in water",
+"link": "https://phys.org/news/2026-12-portable-phosphate-pollution.html",
+"doi": "",
+"date": "2026-12-05T00:00:01+00:00",
+"summary": "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quality and identifying nutrient pollution before it causes significant environmental damage. Analytical Chemistry",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-traffic-city.html": {
+"source": "Phys.org – Environment",
+"title": "Traffic is heating up your city, new maps show",
+"link": "https://phys.org/news/2026-12-traffic-city.html",
+"doi": "",
+"date": "2026-12-04T23:20:01+00:00",
+"summary": "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of the heat that human activities release in U.S. cities. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html": {
+"source": "Phys.org – Environment",
+"title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too",
+"link": "https://phys.org/news/2026-12-garment-workers-cambodia-climate-fashion.html",
+"doi": "",
+"date": "2026-12-04T21:40:02+00:00",
+"summary": "If any of the clothes in your wardrobe are from a big brand, it's likely some were sewn by one of Cambodia's 900,000 garment workers. Economics & Business",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html": {
+"source": "Phys.org – Environment",
+"title": "Hidden ocean influence on atmospheric waves linked to deadly winter cold snaps",
+"link": "https://phys.org/news/2026-12-hidden-ocean-atmospheric-linked-deadly.html",
+"doi": "",
+"date": "2026-12-04T19:40:05+00:00",
+"summary": "Scientists have uncovered the mechanism that contributed to a much-studied atmospheric phenomenon linked to a deadly bout of winter cold outbreaks. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-ground-based-lidar-ice-crystal.html": {
+"source": "Phys.org – Environment",
+"title": "Ground-based lidar identifies ice crystal types in clouds",
+"link": "https://phys.org/news/2026-12-ground-based-lidar-ice-crystal.html",
+"doi": "",
+"date": "2026-12-04T19:40:02+00:00",
+"summary": "A newly developed ground-based lidar method can identify different types of ice crystals in clouds and distinguish their mixtures. The method was developed by a team led by professor Liu Dong at the Hefei Institutes of Physical Science of the Chinese Academy of Sciences. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-microplastics-remote-himalayan-lake.html": {
+"source": "Phys.org – Environment",
+"title": "Microplastics discovered in remote Himalayan lake",
+"link": "https://phys.org/news/2026-12-microplastics-remote-himalayan-lake.html",
+"doi": "",
+"date": "2026-12-04T17:20:08+00:00",
+"summary": "Microplastics have been found in such remote regions as deep ocean trenches and polar ice. Now, a study published in iScience highlights the discovery of microplastics in Tilicho Lake—a secluded Himalayan glacial lake that sits at an elevation greater than the summit of the tallest peak in the Alps. The existence of pollution in one of Nepal's highest glacier-fed lakes has raised questions about the impacts of human activity, even in such isolated locations. Pollution & Waste",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html": {
+"source": "Phys.org – Environment",
+"title": "Enzyme discovery points to a new way to pretreat hard-to-recycle plastic",
+"link": "https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html",
+"doi": "",
+"date": "2026-12-04T17:20:04+00:00",
+"summary": "Plastic pollution has emerged as one of the most pressing environmental challenges of our time. Polyethylene (PE) accounts for approximately 30% of global plastic production and is widely used because it is durable, lightweight and versatile. However, its chemically stable carbon–carbon backbone and hydrophobic nature make it highly resistant to microbial degradation, contributing to the accumulation of plastic waste in the environment. Therefore, finding a way to break down this material remains a challenge. Biochemistry",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-hot-el-nio-conditions.html": {
+"source": "Phys.org – Environment",
+"title": "Hot El Niño conditions set to stick around until at least March",
+"link": "https://phys.org/news/2026-12-hot-el-nio-conditions.html",
+"doi": "",
+"date": "2026-12-04T15:40:01+00:00",
+"summary": "The record-breaking El Niño, which has had a major impact on weather and climate in many parts of the world, will last well into 2027, according to the latest El Niño/La Niña Update from the World Meteorological Organization (WMO). It is nearing its peak, but even after it weakens, it will continue to affect temperatures, rainfall and marine ecosystems. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-climate-goals-affect-housing.html": {
+"source": "Phys.org – Environment",
+"title": "How working toward climate goals might affect housing affordability",
+"link": "https://phys.org/news/2026-12-climate-goals-affect-housing.html",
+"doi": "",
+"date": "2026-12-04T15:00:06+00:00",
+"summary": "As cities across the country aim to reduce carbon emissions, the building sector has emerged as a primary target for strict new energy efficiency mandates. While these policies are effective at making homes more energy-efficient, a recent study reveals an unintended side effect: They could price low-income families out of homeownership. Economics & Business",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-el-nio-fuels-extremes-global.html": {
+"source": "Phys.org – Environment",
+"title": "Record El Niño fuels extremes as global heat rises",
+"link": "https://phys.org/news/2026-12-el-nio-fuels-extremes-global.html",
+"doi": "",
+"date": "2026-12-04T10:40:02+00:00",
+"summary": "Deserts turned green. Forests turned to ash. Livestock dying in the dust. Across the globe, an unprecedented El Niño event is reshaping weather patterns—and its peak is yet to come. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-sydney-swelters-soaring.html": {
+"source": "Phys.org – Environment",
+"title": "Sydney swelters under soaring heat",
+"link": "https://phys.org/news/2026-12-sydney-swelters-soaring.html",
+"doi": "",
+"date": "2026-12-04T10:20:03+00:00",
+"summary": "Australia's largest city sweltered Friday as temperatures soared to 40°C (104 degrees Fahrenheit) in some areas, with authorities opening up libraries as places to cool down and total fire bans in force. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-el-nio-strongest.html": {
+"source": "Phys.org – Environment",
+"title": "El Niño warming spell is strongest ever recorded: UN",
+"link": "https://phys.org/news/2026-12-el-nio-strongest.html",
+"doi": "",
+"date": "2026-12-04T10:20:01+00:00",
+"summary": "The current El Niño warming pattern is the strongest ever recorded, the United Nations' weather and climate agency said Thursday, adding that it now looked set to last well into 2027. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-arctic-algae-polar-night-food.html": {
+"source": "Phys.org – Environment",
+"title": "Arctic algae may ride out the polar night on food released by sea ice",
+"link": "https://phys.org/news/2026-12-arctic-algae-polar-night-food.html",
+"doi": "",
+"date": "2026-12-04T10:00:24+00:00",
+"summary": "The MOSAiC expedition took the Polarstern research icebreaker to the Arctic Ocean, where it remained frozen to an ice floe and drifted with the sea ice from the fall of 2019 to the fall of 2020. International research teams studied the atmosphere, ocean, sea ice, biogeochemical processes and ecology with unprecedented temporal and spatial resolution. Marine Biology",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html": {
+"source": "Phys.org – Environment",
+"title": "Measuring the nanoscale chemistry of airborne particles",
+"link": "https://phys.org/news/2026-12-nanoscale-chemistry-airborne-particles.html",
+"doi": "",
+"date": "2026-12-04T00:00:01+00:00",
+"summary": "When Akua Asa-Awuku gazes into the sky, she is looking for more than signs of the day's weather. The professor of chemical and biomolecular engineering at the University of Maryland is searching for the universe of tiny solid particles and liquid droplets suspended in the air: aerosols. Nanotechnology",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-volcanic-eruptions-hard-factor-climate.html": {
+"source": "Phys.org – Environment",
+"title": "Volcanic eruptions—a hard-to-predict factor in meeting climate goals",
+"link": "https://phys.org/news/2026-12-volcanic-eruptions-hard-factor-climate.html",
+"doi": "",
+"date": "2026-12-03T23:10:02+00:00",
+"summary": "Tübingen researchers say big volcanic eruptions could delay meeting global climate targets by years or even decades. Using climate simulations, Dr. Moritz Adam, Tom Schürmann and professor Kira Rehfeld from the Department of Geo and Environmental Science and the TERRA Cluster of Excellence at the University of Tübingen found that achieving net-zero emissions of harmful greenhouse gases and stabilizing global temperatures would take longer in the face of such events. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-meltwater-greenland-ice-sheet.html": {
+"source": "Phys.org – Environment",
+"title": "Where does meltwater from Greenland's ice sheet end up?",
+"link": "https://phys.org/news/2026-12-meltwater-greenland-ice-sheet.html",
+"doi": "",
+"date": "2026-12-03T20:00:02+00:00",
+"summary": "A warming atmosphere means more of Greenland's massive ice sheet is melting and flowing into the ocean. This influx of cold, fresh water will likely affect both currents and ecosystems, but without a good picture of where that meltwater is going, it's hard to say exactly how. Oceanography",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-forests-ready-future-climate.html": {
+"source": "Phys.org – Environment",
+"title": "Getting forests ready for the future and protecting the climate",
+"link": "https://phys.org/news/2026-12-forests-ready-future-climate.html",
+"doi": "",
+"date": "2026-12-03T18:50:01+00:00",
+"summary": "What will Switzerland's forests look like in the future? How much carbon dioxide (CO₂) can they sequester? And how much timber can we harvest in the future to ensure the sustainable use of this resource? Researchers investigated these questions as part of two research initiatives within the ETH Domain, which are coming to a close this year. Sustainability",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html": {
+"source": "Phys.org – Environment",
+"title": "Reconstructing six centuries of snow shows Europe's snow season is shrinking",
+"link": "https://phys.org/news/2026-12-reconstructing-centuries-europe-season.html",
+"doi": "",
+"date": "2026-12-03T17:40:01+00:00",
+"summary": "As ski resorts reopen and the winter tourism season gets underway, one question returns—as it has in recent years: is there enough snow? But snow is not just a feature of the winter landscape: it helps regulate the climate, supports ecosystems and socioeconomic activities, and is vital to the water supply on which many sectors depend throughout the year. Weather & Climate",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions": {
+"source": "Live Science",
+"title": "Mars' widest volcano is surrounded by giant, underground glaciers — and they could be vital to future missions",
+"link": "https://www.livescience.com/space/mars/mars-widest-volcano-is-surrounded-by-giant-underground-glaciers-and-they-could-be-vital-to-future-missions",
+"doi": "",
+"date": "2026-12-03T17:43:00+00:00",
+"summary": "Scientists have discovered 29 possible glaciers buried under rock and dust in Martian craters, offering clues to the planet's shifting climate and water reserves. Mars Space Astronomy Planets",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/": {
+"source": "Big Think",
+"title": "We’re on the edge of the greatest discovery in history",
+"link": "https://bigthink.com/series/the-big-think-interview/fermi-paradox-civilizations/",
+"doi": "",
+"date": "2026-12-03T19:23:18+00:00",
+"summary": "In the summer of 1950, Enrico Fermi interrupted a lunchtime debate about flying saucers at Los Alamos with a question: where is everybody? The Milky Way holds hundreds of billions of stars, most with planets, and has had ten billion years to produce civilizations. We still haven’t found one. In this compilation, astronomers and scientists cover the Fermi paradox, Frank Drake’s theory that civilizations bloom and vanish like rare orchids, and the newspaper misprint that started the flying saucer craze. They also show how a famous Navy UFO video turned out to be a balloon. The real search is happening in the atmospheres of distant planets. Researchers are studying possible biosignatures on K2-18b, looking for signs of alien industry such as CFCs, and planning the Habitable Worlds Observatory. If it works, that telescope could tell us whether life is common or rare. This video We’re on the edge of the greatest discovery in history is featured on Big Think .",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "Hydrogen planes could avoid contrails as well as CO2 emissions",
+"link": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-04T12:00:00+00:00",
+"summary": "Contrails from jet engines play a part in heating the planet, but models suggest hydrogen-powered planes would reduce this warming impact by two-thirds Climate change Environment Aviation",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "Super El Niño likely to continue until May 2027",
+"link": "https://www.newscientist.com/article/2602084-super-el-nino-likely-to-continue-until-may-2027/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-03T07:00:00+00:00",
+"summary": "The record-breaking El Niño is almost certain to last until at least March next year and probably longer, according to the World Meteorological Organization, bringing more extreme weather across the world Environment El Niño",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/": {
+"source": "Inside Climate News",
+"title": "New Bills Could Entrench ‘False Solutions’ to Plastic Pollution",
+"link": "https://insideclimatenews.org/news/03122026/congress-plastic-bills-promote-greenwashing/",
+"doi": "",
+"date": "2026-12-03T22:24:57+00:00",
+"summary": "Congress may soon consider legislation that would lock in unsustainable rates of plastic production by promoting false claims about recycling, environmental advocates warn. Legislators could act on two “terrible anti-environmental bills,” said former regional Environmental Protection Agency administrator Judith Enck at a briefing Wednesday, after passing what she called “the worst anti-environmental bill in recent […] Fossil Fuels Politics advanced recycling Bipartisan American Affordability and Jobs Act chemical recycling Congress plastic plastic recycling plastic waste Plastics Recycled Materials Attribution Act recycling",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/": {
+"source": "Inside Climate News",
+"title": "UN Climate Chief Says Global Talks Need a Reset",
+"link": "https://insideclimatenews.org/news/03122026/un-climate-chief-cop-reform/",
+"doi": "",
+"date": "2026-12-03T21:31:55+00:00",
+"summary": "As global warming accelerates and impacts intensify, calls to reform the United Nations framework for climate negotiations are growing louder. In separate statements published Thursday, Simon Stiell, executive secretary of the United Nations Framework Convention on Climate Change, and three independent United Nations human rights experts warned that the process could fail without significant changes. […] Justice & Health Climate Change COP COP31 Simon Stiell U.N. U.N. Framework Convention on Climate Change UNFCCC United Nations United Nations Framework Convention on Climate Change",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/": {
+"source": "Inside Climate News",
+"title": "Effects of the Strongest El Niño on Record Will Last Well Into 2027",
+"link": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+"doi": "",
+"date": "2026-12-03T20:46:30+00:00",
+"summary": "The World Meteorological Organization said Thursday that the record-breaking “super” El Niño, which has already stoked temperatures and natural disasters around the world, will continue well into next year, longer than previously projected. The weather phenomenon has already ushered extreme drought to parts of South America, fanned wildfires across a huge swath of Indonesia’s peatlands […] Science Drought El Niño el nino Food Weather World Meteorological Organization",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/": {
+"source": "Inside Climate News",
+"title": "A $485 Million Gas Deal Could Lock Utah Into Fossil Fuels for Decades",
+"link": "https://insideclimatenews.org/news/03122026/utah-natural-gas-deal-extends-fossil-fuel-use/",
+"doi": "",
+"date": "2026-12-03T10:00:00+00:00",
+"summary": "The $485 million acquisition last month of nearly all of Laramie Energy’s oil and gas assets in western Colorado by Wexpro Co., the gas production subsidiary of Enbridge, could tie customers in Utah to natural gas for decades, raising concerns about methane emissions, financial risks for consumers and the state’s transition to cleaner energy. On […] Fossil Fuels Colorado Enbridge Laramie Energy natural gas Utah Wexpro",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.popsci.com/science/tardigrade-survive-on-mars/": {
+"source": "Popular Science",
+"title": "Hibernating tardigrades could survive over 1,000 years on Mars",
+"link": "https://www.popsci.com/science/tardigrade-survive-on-mars/",
+"doi": "",
+"date": "2026-12-03T16:01:00+00:00",
+"summary": "The triumphant 'water bear' continues to astound. The post Hibernating tardigrades could survive over 1,000 years on Mars appeared first on Popular Science . Science Animals Biology Environment Evolution Mars Solar System Space Wildlife",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.popsci.com/environment/when-will-big-one-earthquake-happen-california/": {
+"source": "Popular Science",
+"title": "When will the ‘Big One’ hit California?",
+"link": "https://www.popsci.com/environment/when-will-big-one-earthquake-happen-california/",
+"doi": "",
+"date": "2026-12-03T13:48:00+00:00",
+"summary": "It's coming soon, but no one knows exactly when. The post When will the ‘Big One’ hit California? appeared first on Popular Science . Environment Ask Us Anything Science Weather",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41561-026-02144-5": {
+"source": "Nature Geoscience",
+"title": "The decarbonizing challenge of ice core science",
+"link": "https://www.nature.com/articles/s41561-026-02144-5",
+"doi": "10.1038/s41561-026-02144-5",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Nature Geoscience, Published online: 04 December 2026; doi:10.1038/s41561-026-02144-5 Ice cores provide valuable insights into Earth’s past climate, although the fieldwork and laboratory work required to support this research have a substantial carbon footprint. The ice core research community has both an opportunity and a responsibility to help to pioneer more sustainable research practices.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41561-026-02134-7": {
+"source": "Nature Geoscience",
+"title": "Warm–wet extremes shift from mitigating to accelerating Greenland surface melt",
+"link": "https://www.nature.com/articles/s41561-026-02134-7",
+"doi": "10.1038/s41561-026-02134-7",
+"date": "2026-12-03T00:00:00+00:00",
+"summary": "Nature Geoscience, Published online: 03 December 2026; doi:10.1038/s41561-026-02134-7 Warm–wet and warm–dry summer extremes account for ~60% of Greenland’s summer surface mass balance decline since 1979, driven by ocean temperatures, atmospheric circulation and moisture transport, according to reanalysis and model simulations.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41586-026-11500-9": {
+"source": "Nature",
+"title": "Photochemical isomerization of alkyl pyridines",
+"link": "https://www.nature.com/articles/s41586-026-11500-9",
+"doi": "10.1038/s41586-026-11500-9",
+"date": "2026-12-03T00:00:00+00:00",
+"summary": "Nature, Published online: 03 December 2026; doi:10.1038/s41586-026-11500-9 Photochemical isomerization of alkyl pyridines",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41612-026-01624-0": {
+"source": "npj Climate and Atmospheric Science",
+"title": "The key role of surface albedo in driving clear-sky dust shortwave radiative effects",
+"link": "https://www.nature.com/articles/s41612-026-01624-0",
+"doi": "10.1038/s41612-026-01624-0",
+"date": "2026-12-03T00:00:00+00:00",
+"summary": "Abstract Mineral dust remains a major source of uncertainty in Earth’s radiation budget, particularly over desert regions. Here, we quantify top-of-atmosphere clear-sky dust shortwave direct radiative effects (DRE) over North Africa and the Middle East during boreal summer (2018–2022) using three different approaches: radiative transfer simulations, semi-observational estimates, and a newly developed fully observational method. Despite differences in magnitude, all approaches reveal consistent spatial patterns controlled by surface albedo. Surface albedo explains 40–74% of spatial variability in DRE efficiency (DRE per unit optical depth) and governs the transition between dust-induced cooling and warming. We identify a threshold behavior over moderately bright deserts that has received little attention (broadband shortwave surface albedo $$\\approx$$ ≈ 0.35), where DRE shifts sign at a critical dust optical depth. Comparing the observationally constrained DRE with simulations from a state-of-the-art climate model driven by a newly developed surface mineralogy map, we examine how surface albedo representation influences simulated dust radiative effects. The results demonstrate that desert surface albedo is a key control on clear-sky dust radiative effects and must be accurately represented to reduce uncertainty in climate models.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41612-026-01620-4": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Physically credible internal variability coexists with member-specific geopotential drift in a multidecadal NeuralGCM ensemble",
+"link": "https://www.nature.com/articles/s41612-026-01620-4",
+"doi": "10.1038/s41612-026-01620-4",
+"date": "2026-12-03T00:00:00+00:00",
+"summary": "Abstract Large ensembles from AI atmospheric models are increasingly used to characterize climate variability, but realistic ensemble spread does not establish that member differences arise from physically credible dynamics. Here I test NeuralGCM using the boreal-summer Northwest Pacific anomalous anticyclone, an intrinsic monsoon mode with a well-established energy source. After member-specific detrending, NeuralGCM reproduces the mode’s horizontal and vertical structure, regional variance comparable to CESM2, and positive barotropic energy conversion from the summer monsoon mean-flow confluence. At the same time, individual members develop a vertically coherent geopotential drift consistent with column-mass drift. Because its sign varies among members, the drift largely cancels in the ensemble mean while contaminating ensemble spread with spurious trends and persistence. Thus, physically credible internal variability can coexist with model drift in the same ensemble. Process diagnostics and member-level stability checks are both needed to interpret long AI climate-model simulations.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1126/science.aem7193": {
+"source": "Science",
+"title": "Maintain Canada’s environmental safeguards",
+"link": "https://www.science.org/doi/abs/10.1126/science.aem7193?af=R",
+"doi": "10.1126/science.aem7193",
+"date": "2026-12-03T07:00:04+00:00",
+"summary": "Science, Volume 394, Issue 6828, Page 1070-1070, December 2026.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1126/science.aen5612": {
+"source": "Science",
+"title": "Southeast Asia must tackle the roots of haze",
+"link": "https://www.science.org/doi/abs/10.1126/science.aen5612?af=R",
+"doi": "10.1126/science.aen5612",
+"date": "2026-12-03T07:00:04+00:00",
+"summary": "Science, Volume 394, Issue 6828, Page 1069-1069, December 2026.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1126/sciadv.aem1977": {
+"source": "Science Advances",
+"title": "Wind-driven abiotic piezocatalytic CO2 conversion on desert sands",
+"link": "https://www.science.org/doi/abs/10.1126/sciadv.aem1977?af=R",
+"doi": "10.1126/sciadv.aem1977",
+"date": "2026-12-04T08:00:00+00:00",
+"summary": "Science Advances, Volume 12, Issue 49, December 2026.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026007727?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Photochemical Age-Normalized Separation of Seasonal Particle Growth Regimes in an Industrial Port City",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026007727?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 4 December 2026 Source: Atmospheric Environment Author(s): Yu-Chieh Ting, Tse-Lun Chen, Ta-Chih Hsiao, Li-Hao Young, Jun-Fa Yeh, Si-Chee Tsay",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S135223102600782X?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Complementary Measurements of the Phase State of Summertime Urban Aerosols: Particle Rebound Impactor and Optical Microscopy",
+"link": "https://www.sciencedirect.com/science/article/pii/S135223102600782X?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 2 December 2026 Source: Atmospheric Environment Author(s): Taehyeon Kim, Salah ud din Anum, Atta Ullah, Jun-Hyun Park, Seonghyun Kim, Hyunah Lee, Hye-Jung Shin, Gookyoung Heo, Ho-Jin Lim",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0021850226001825?dgcid=rss_sd_all": {
+"source": "Journal of Aerosol Science",
+"title": "Personal Exposure to Diesel Particulate Matter and Its Associations with Atherogenic Biomarkers and Oxidative DNA Damage: A Study at a Heavy-duty Vehicle Testing Center Jakarta, Indonesia",
+"link": "https://www.sciencedirect.com/science/article/pii/S0021850226001825?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 3 December 2026 Source: Journal of Aerosol Science Author(s): Fitri Kurniasari, Doni Hikmat Ramdhan, Mila Tejamaya, Aidila Fitri, Trusti Dian Susanti, Sifa Fauzia, Dina E. Butarbutar, Muhayatun Santoso",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17337-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Measurement report: The monitoring network of greenhouse gases (CO2, CH4) and the co-emitted tracer (CO) in the Paris region",
+"link": "https://doi.org/10.5194/acp-26-17337-2026",
+"doi": "10.5194/acp-26-17337-2026",
+"date": "2026-12-04T00:59:26+00:00",
+"summary": "Measurement report: The monitoring network of greenhouse gases (CO2, CH4) and the co-emitted tracer (CO) in the Paris region Josselin Doc, Michel Ramonet, François-Marie Bréon, Delphine Combaz, Mali Chariot, Morgan Lopez, Marc Delmotte, Cristelle Cailteau-Fischbach, Laura Bouillon, Guillaume Nief, Nathanaël Laporte, Thomas Lauvaux, and Philippe Ciais Atmos. Chem. Phys., 26, 17337–17358, https://doi.org/10.5194/acp-26-17337-2026, 2026 This paper describes the greenhouse gases measurement network used in the Paris region to monitor the CO2, CH4 and CO concentrations. We have demonstrated the ability of urban atmospheric measurements to provide long-term monitoring of concentrations and spatial gradients used as proxies for emissions. The decline in the observed gradients is consistent with the decline in CO2 and CH4 emissions recorded by AirParif.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17359-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Urban atmospheric CO2 plumes – Part 1: Atmospheric modeling of the urban boundary layer",
+"link": "https://doi.org/10.5194/acp-26-17359-2026",
+"doi": "10.5194/acp-26-17359-2026",
+"date": "2026-12-04T00:59:26+00:00",
+"summary": "Urban atmospheric CO2 plumes – Part 1: Atmospheric modeling of the urban boundary layer Alohotsy Rafalimanana, Thomas Lauvaux, Charbel Abdallah, Mali Chariot, Michel Ramonet, Josselin Doc, Olivier Laurent, Morgan Lopez, Anja Raznjevic, Maarten Krol, Leena Järvi, Andreas Christen, Dana Looschelders, Leslie David, Olivier Sanchez, Laura Bignotti, Benjamin Loubet, Sue Grimmond, and William Morrison Atmos. Chem. Phys., 26, 17359–17389, https://doi.org/10.5194/acp-26-17359-2026, 2026 This study explores how city design and buildings affect CO2 levels in the air over Paris. Using a transport model, we tested different urban canopy models to represent the city environment and its influence on air motion. We found that realistic descriptions of urban surfaces are crucial, especially in winter, for accurately showing how CO2 builds up and disperses, leading to better satellite monitoring of city CO2 emissions.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17295-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Understanding uncertainties in Arctic aerosol representation in climate models",
+"link": "https://doi.org/10.5194/acp-26-17295-2026",
+"doi": "10.5194/acp-26-17295-2026",
+"date": "2026-12-04T00:59:26+00:00",
+"summary": "Understanding uncertainties in Arctic aerosol representation in climate models Arundathi Chandrasekharan, Tommi Bergman, Kalle Nordling, Meryem Bouchahmoud, Joonas Merikanto, and Risto Makkonen Atmos. Chem. Phys., 26, 17295–17315, https://doi.org/10.5194/acp-26-17295-2026, 2026 This study examines how well climate models and the chemistry transport model TM5 represent Arctic aerosols, using data collected for a full year over the central Arctic Ocean. Additionally, the study includes a sensitivity analysis to identify the sources of any inaccuracies in the model results. The findings offer suggestions for improving model performance in the Arctic and highlight areas that need further research.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17391-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Mixing states and composition of fine aerosol particles in the 2023 Canadian wildfire plumes detected in southern Greenland",
+"link": "https://doi.org/10.5194/acp-26-17391-2026",
+"doi": "10.5194/acp-26-17391-2026",
+"date": "2026-12-04T00:59:26+00:00",
+"summary": "Mixing states and composition of fine aerosol particles in the 2023 Canadian wildfire plumes detected in southern Greenland Kouji Adachi, Nora Bergner, Joanna Alden, Julia Schmale, Sho Ohata, and Yutaka Tobo Atmos. Chem. Phys., 26, 17391–17406, https://doi.org/10.5194/acp-26-17391-2026, 2026 Aerosol samples were collected in southern Greenland within air masses influenced by the 2023 Canadian wildfires and analyzed at the individual-particle scale. The wildfire-influenced samples contained organic material embedding numerous small soot particles and potassium sulfate, whereas the background samples were dominated by sea salt and sulfate. These findings improve our understanding of the aging processes and optical properties of long-range transported wildfire aerosols in the Arctic.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17317-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Combustion-derived organic aerosols enhance PM2.5 oxidative potential in a medium-sized North China Plain city",
+"link": "https://doi.org/10.5194/acp-26-17317-2026",
+"doi": "10.5194/acp-26-17317-2026",
+"date": "2026-12-04T00:59:26+00:00",
+"summary": "Combustion-derived organic aerosols enhance PM2.5 oxidative potential in a medium-sized North China Plain city Jing Cai, Yongchun Liu, Feixue Zheng, Dian Ding, Wei Du, Liang Yuan, Yingjie Zou, Lazong Suolang, Rongxiang Lu, Wanwei Li, Chao Liu, Xiaolong Fan, Qiaozhi Zha, Mengxiao Luan, and Jiandong Wang Atmos. Chem. Phys., 26, 17317–17336, https://doi.org/10.5194/acp-26-17317-2026, 2026 Characterizing organic aerosol (OA) molecular composition, sources and toxicity in the North China Plain remains difficult. Through comprehensive online and offline measurements in Weifang, a representative medium-sized city, we identify combustion-derived OA with a moderate oxidation state as the key drivers of oxidative potential (OP). These insights are critical for health risk assessments amidst the region’s ongoing reduction in particulate mass due to emission controls.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17407-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Molecular fingerprints reveal traffic PM2.5 complexity beyond a controlled gasoline tailpipe molecular profile",
+"link": "https://doi.org/10.5194/acp-26-17407-2026",
+"doi": "10.5194/acp-26-17407-2026",
+"date": "2026-12-04T00:59:26+00:00",
+"summary": "Molecular fingerprints reveal traffic PM2.5 complexity beyond a controlled gasoline tailpipe molecular profile Lijuan Li, Hongmei Xu, Xin Zhang, Qiyuan Wang, Hui Su, Fengxian Liu, Yang Chen, Yuemei Han, and Junji Cao Atmos. Chem. Phys., 26, 17407–17420, https://doi.org/10.5194/acp-26-17407-2026, 2026 We compared fine particles from a road tunnel with gasoline exhaust collected under controlled conditions. The samples shared a broad chemical pattern, but the exhaust profile poorly represented sulfur-containing chemicals and compounds potentially linked to tire wear. These findings highlight the need to consider sources beyond gasoline exhaust and possible chemical changes near roads when studying traffic particles.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17187-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Evidence that recent modelling studies underestimate the warming from IMO2020 shipping regulations",
+"link": "https://doi.org/10.5194/acp-26-17187-2026",
+"doi": "10.5194/acp-26-17187-2026",
+"date": "2026-12-03T00:59:26+00:00",
+"summary": "Evidence that recent modelling studies underestimate the warming from IMO2020 shipping regulations Joshua G. M. Smith, Matthew Henry, Masaru Yoshioka, Ben T. Johnson, and James Haywood Atmos. Chem. Phys., 26, 17187–17211, https://doi.org/10.5194/acp-26-17187-2026, 2026 In 2020, new international regulations cut sulphur in shipping fuels by eighty percent, removing particles that were brightening clouds over the oceans and cooling Earth. We examine the assumptions used in previous climate model studies to calculate the unintended warming impact of these regulations. Aided by new model simulations we find that shared assumptions have likely led to an underestimation of the warming impact from these regulations in the recent scientific literature.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17177-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Wave-mean flow feedback drives oscillations after the 2024 Antarctic stratospheric warmings",
+"link": "https://doi.org/10.5194/acp-26-17177-2026",
+"doi": "10.5194/acp-26-17177-2026",
+"date": "2026-12-03T00:59:26+00:00",
+"summary": "Wave-mean flow feedback drives oscillations after the 2024 Antarctic stratospheric warmings Yiran Pan, Jialin Zhang, Chengyun Yang, Tao Li, Xin Fang, Xinyue Wang, Xianghui Xue, and Xiankang Dou Atmos. Chem. Phys., 26, 17177–17185, https://doi.org/10.5194/acp-26-17177-2026, 2026 In 2024, the upper atmosphere above Antarctica experienced two sudden warming events and then repeated warming and recovery instead of returning steadily to normal. Large-scale atmospheric waves disturbed the circling polar winds, and the altered winds then shaped how later waves moved upward, allowing the disturbance to persist. This helps explain how interactions between waves and winds can sustain oscillations in temperature and wind after the initial warmings.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17213-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Constraining 2020 methane emissions in the Eastern Mediterranean and Middle East using TROPOMI satellite data",
+"link": "https://doi.org/10.5194/acp-26-17213-2026",
+"doi": "10.5194/acp-26-17213-2026",
+"date": "2026-12-03T00:59:26+00:00",
+"summary": "Constraining 2020 methane emissions in the Eastern Mediterranean and Middle East using TROPOMI satellite data Martin Vojta, Rakesh Subramanian, Nikos Gialesakis, Rona L. Thompson, Andreas Stohl, and Maria Kanakidou Atmos. Chem. Phys., 26, 17213–17239, https://doi.org/10.5194/acp-26-17213-2026, 2026 We estimate methane emissions in the Eastern Mediterranean and Middle East for 2020 using TROPOMI satellite observations and inverse modeling. We find robust downward corrections of emissions around the Persian Gulf compared to the EDGAR v8.0 inventory, broadly consistent with the recent EDGAR_2025_GHG update, highlighting how observation-based estimates and inventory refinements can jointly improve our understanding of regional methane emissions.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17241-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Seasonal variability in methane emissions from the Yangtze River Delta revealed by a high-resolution atmospheric inversion",
+"link": "https://doi.org/10.5194/acp-26-17241-2026",
+"doi": "10.5194/acp-26-17241-2026",
+"date": "2026-12-03T00:59:26+00:00",
+"summary": "Seasonal variability in methane emissions from the Yangtze River Delta revealed by a high-resolution atmospheric inversion Mengrong Lu, Huilin Chen, Xun Zhang, Xuguang Chi, Chong Wei, Shuangxi Fang, Fenjuan Wang, Eleftherios Ioannidis, Friedemann Reum, Xinlu Wang, Prajal Pradhan, Wouter Peters, Klaus Hubacek, and Sander Houweling Atmos. Chem. Phys., 26, 17241–17275, https://doi.org/10.5194/acp-26-17241-2026, 2026 Effective methane mitigation requires accurate knowledge of the spatial and temporal distribution of sources and sinks. Using high-resolution atmospheric modeling and ground-based observations, we estimated methane emissions in East Asia, focusing on the Yangtze River Delta. Emissions are lower than most inventories suggest, but show a clear seasonal cycle, with summer peaks driven by rice cultivation and natural sources. This seasonality is critical for emission tracking and mitigation design.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/acp-26-17277-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "River-induced circulations alter ozone distribution, source contributions, and chemical sensitivity in a river–valley city along the Yangtze River",
+"link": "https://doi.org/10.5194/acp-26-17277-2026",
+"doi": "10.5194/acp-26-17277-2026",
+"date": "2026-12-03T00:59:26+00:00",
+"summary": "River-induced circulations alter ozone distribution, source contributions, and chemical sensitivity in a river–valley city along the Yangtze River Yan Lu, Yiming Guo, Yan Zhang, and Min Shao Atmos. Chem. Phys., 26, 17277–17293, https://doi.org/10.5194/acp-26-17277-2026, 2026 Cities along large rivers can experience ozone pollution that varies across short distances and with height. Using a coupled weather and air-quality model, we studied how river breezes, hills, and weather patterns redistribute ozone over Nanjing. These airflows changed ozone layers, altered the main pollution sources during severe episodes, and shifted the conditions that favor ozone formation. The results show that assessments and controls should account for local geography and time of day.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html": {
+"source": "Phys.org – Planetary sciences",
+"title": "Simulations reveal the likely fate of Mercury's ejected mantle",
+"link": "https://phys.org/news/2026-12-simulations-reveal-fate-mercury-ejected.html",
+"doi": "",
+"date": "2026-12-03T18:10:04+00:00",
+"summary": "Through new simulations, a team of astronomers in the U.K. has gathered promising evidence that Mercury was once far more massive than it is today and that much of its mantle was stripped away by a dramatic impact in the distant past. Led by Tuhin Ghosh at the University of Cambridge, the team's calculations suggest that collisions within the mantle ejected by the impact would have broken the material down into tiny dust grains, which were then swept out into space before they could fall back onto the planet. Solar System",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.5194/ar-2026-56": {
+"source": "Aerosol Research",
+"title": "Spatial Variation in Particle Concentration within a Representative Particulate Matter Sensor Geometry: Implications for the Design of Low-Cost Particulate Matter Sensors",
+"link": "https://doi.org/10.5194/ar-2026-56",
+"doi": "10.5194/ar-2026-56",
+"date": "2026-12-04T21:34:07+00:00",
+"summary": "Spatial Variation in Particle Concentration within a Representative Particulate Matter Sensor Geometry: Implications for the Design of Low-Cost Particulate Matter Sensors Livingstone Quarshie, Douglas Webb, Nathan Williams, Matthew R. Jones, and Randy S. Lewis Aerosol Research Discuss., https://doi.org/10.5194/ar-2026-56,2026 Preprint under review for AR (discussion: open, 0 comments) Low-cost PM sensors are used to measure particulate matter for assessing air quality. This study assessed particle concentrations in a simplified chamber involving flow paths that are indicative of PM sensors. Although particle concentrations at the inlet and outlet were similar, concentrations varied within the chamber. These results demonstrate that PM measurements may be compromised and that particle analysis should be considered for the design of PM sensors.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41558-026-02819-2": {
+"source": "Nature Climate Change",
+"title": "Rapid soil moisture swings emerge as a constraint on terrestrial ecosystem productivity",
+"link": "https://www.nature.com/articles/s41558-026-02819-2",
+"doi": "10.1038/s41558-026-02819-2",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Nature Climate Change, Published online: 04 December 2026; doi:10.1038/s41558-026-02819-2 Rapid changes in soil moisture can threaten ecosystem productivity. Here the authors show that fast swings between drought and pluvial conditions increase with warming, leading to higher gross primary productivity losses than individual rapid changes.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1038/s41558-026-02807-6": {
+"source": "Nature Climate Change",
+"title": "Modelling ethnoclimatologies of climate risk",
+"link": "https://www.nature.com/articles/s41558-026-02807-6",
+"doi": "10.1038/s41558-026-02807-6",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Nature Climate Change, Published online: 04 December 2026; doi:10.1038/s41558-026-02807-6 Representing how local and cultural factors impact risks from physical climate hazards is a key challenge in climate risk assessments. This Perspective presents a modelling architecture for integrating this contextual knowledge to create ethnoclimatologies of climate risk.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.3847/psj/aeb9d6": {
+"source": "The Planetary Science Journal",
+"title": "Coupling Radiative Transfer Models and Global Climate Models to Simulate Cloudy Atmospheres",
+"link": "https://iopscience.iop.org/article/10.3847/PSJ/aeb9d6",
+"doi": "10.3847/psj/aeb9d6",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Radiative transfer models are of fundamental importance in our capabilities to understand atmospheres and the planets that host them. Similarly, global climate models (GCMs) are invaluable tools to study the behaviors of atmospheres to different forcings. In both types of models, clouds play dominating roles, but ingesting clouds from GCMs into these radiative transfer models is not trivial, and methods typically not well established. This leads to uncertainties on how to interpret GCMs for the simulations of remote observations. In this work, we developed a novel method combining cloud opacity and fractional coverage to derive the cloud effective fraction. We demonstrate the methods on full-disk simulations of the Earth using atmospheric data from the ERA5 and MERRA-2 reanalysis databases and the Planetary Spectrum Generator, and compare these to spectral radiance as seen by the DSCOVR/EPIC satellite. We model the detectability of the signatures of O2 and H2O, and reveal their dependence on cloud fraction: O2 increases continuously with increased cloud cover, where H2O’s relative strength decreases as less of the molecules’ column is visible. The methods are also applied to ExoCAM and ROCKE-3D simulations of an Earth-like exoplanet, improving the capability to simulate and interpret observations of cloudy planets for current and future observatories. Files and Python codes are made available on Zenodo.",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"url:https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing": {
+"source": "Universe Today",
+"title": "Zapping Moon Dirt With Electricity Could Keep Future Astronauts Breathing",
+"link": "https://www.universetoday.com/articles/zapping-moon-dirt-with-electricity-could-keep-future-astronauts-breathing",
+"doi": "",
+"date": "2026-12-03T18:18:22+00:00",
+"summary": "Oxygen doesn’t usually seem like it’s heavy. But when you have to haul literal tons of it up to the Moon for astronauts to breathe and power their rockets, it quickly becomes apparent that it’d be better not to. Enter the idea of in-situ resource utilization (ISRU), where scientists and engineers make use of the resources available in space – and in this particular case, the massive amount of oxygen held in the “dirt” on the Moon. Back in July, a team from NASA and Lunar Resources, Inc., a Houston-based startup, presented a paper to the International Conference on Environmental Systems about their first-ever successful mass production of oxygen from simulated lunar dirt using a technique called Molten Regolith Electrolysis (MRE).",
+"first_seen": "2026-12-05T05:11:18.264982+00:00"
+},
+"doi:10.1073/pnas.2619821123": {
+"source": "PNAS",
+"title": "Modulating chain conformations and hydrogen-bond dynamics at silica–rubber interfaces for enhanced energy dissipation in composites",
+"link": "https://doi.org/10.1073/pnas.2619821123",
+"doi": "10.1073/pnas.2619821123",
+"date": "2026-11-25T00:00:00+00:00",
+"summary": "The polymer–nanoparticle interphase is essential for fabricating high-performance nanocomposites, as it dictates mechanical properties through interfacial stress transfer and energy dissipation. However, engineering the buried interphases remains challenging due to the complex hierarchical structure and methodological limitations, particularly in silica–rubber systems where confined polymer chain conformation and hydrogen-bond dynamics are poorly resolved. Herein, a selective polymer-removal technique was developed to strip free and loosely bound polymer under extreme conditions, enabling TEM visualization of polymer chain-like interfacial features consistent with train-, loop-, and tail-like adsorption motifs in silica/silicone rubber nanocomposites. Correlative analysis combining STEM-EELS, high-resolution NMR, in situ variable-temperature IR, and 2D low-field NMR spectroscopy resolves hydrogen bonding between silica surface hydroxyls and silicone backbone oxygen atoms (Si-O-H···O-Si), which exhibit temperature-dependent behavior. Quantitative analysis reveals the strategic modulation of interphase layer thickness: As the apparent hydroxyl density of silica varied from 2.1 to 12.9 OH nm −2 , the interphase thickness increased from 4.1 ± 0.8 nm to 13.2 ± 1.4 nm (9.5 mol% polymer phenyl); increasing the polymer phenyl content to 29.7 mol% further expands the layer to 23.4 ± 1.0 nm. Molecular dynamics simulations also suggest that higher silica surface hydroxyl density enhances multipoint adsorption of polymer chain, which promotes the formation of loop and train conformations. These confined chain arrangements are consistent with the reduced Arrhenius activation energy from 101 to 50 kJ mol −1 measured by dynamic rheology, which facilitates interfacial chain mobility and hydrogen-bond exchange during deformation. These findings provide molecular-level insights for the rational design of polymer nanocomposites.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2622549123": {
+"source": "PNAS",
+"title": "Design of ionic self-assembled monolayers suppressing proton release to mitigate proton-based degradation of perovskite solar cells",
+"link": "https://doi.org/10.1073/pnas.2622549123",
+"doi": "10.1073/pnas.2622549123",
+"date": "2026-11-25T00:00:00+00:00",
+"summary": "Self-assembled monolayers (SAMs) serve as effective hole-transport layers (HTLs) in perovskite solar cells (PSCs), facilitating energy-level alignment and defect passivation at perovskite interfaces. However, their integration is limited by weak anchoring to transparent conducting oxides (TCOs), resulting in desorption during deposition and the release of acidic protons, which react with components of the perovskite leading to degradation [T. Li et al., Nature 648, 84–90 (2025) and C. Fei et al., Science 391, eadz7969 (2026)]. To strengthen anchoring between the SAM and TCO while simultaneously mitigating proton-induced degradation of the perovskite, we have prepared ionic SAMs featuring a phosphonate anchoring group and a perovskite-compatible cation. The benchmark SAMs, [2-(3,6-dimethoxy-9 H -carbazol-9-yl)ethyl]phosphonic acid (MeO-2PACz) for tin-based PSCs and [4-(3,6-dimethyl-9H-carbazol-9-yl)butyl]phosphonic acid (Me-4PACz) for lead-based PSCs, were reacted with formamidine, generated in situ via precipitation of KCl from formamidinium chloride (FACl) and KOH, to afford [FA] + [MeO-2PACz] − and [FA] + [Me-4PACz] − , respectively. After thermal aging at 65 °C in a N 2 atmosphere for 10 h, the [FA] + [MeO-2PACz] − -based device retained approximately 85% of its initial power conversion efficiency (PCE), compared with only 65% for the MeO-2PACz-based device, demonstrating enhanced thermal stability. Using [FA] + [Me-4PACz] − as the HTL in lead-based PSCs results in devices with a PCE of 26.53%, outperforming the PCE of 24.97% for the Me-4PACz-based device. After heating at 85°C for over 1,000 h, the [FA] + [Me-4PACz] − -based device retained ca. 88% of its initial efficiency. This study establishes the broad utility of ionic SAMs as versatile compounds to concurrently increase device efficiency and long-term stability.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2603650123": {
+"source": "PNAS",
+"title": "Unlocking the unparalleled paleoclimate record of Antarctic blue ice areas",
+"link": "https://doi.org/10.1073/pnas.2603650123",
+"doi": "10.1073/pnas.2603650123",
+"date": "2026-11-25T00:00:00+00:00",
+"summary": "Ice uniquely provides direct samples of ancient atmosphere, enabling measurements of greenhouse gases contemporaneous to temperature reconstructions. Blue ice areas (covering 1% of the surface of Antarctica) hold a largely underexplored paleoclimate record that can extend beyond deep ice cores (that is, older than 1.5 My), covering periods in which global surface temperatures were similar to projected future temperatures. Blue ice areas expose ancient ice directly at the surface or at shallow depths due to net ablation and redirected ice flow, providing access to old ice at logistically reduced costs. However, the analysis and interpretation of blue ice samples is challenging, given the complex flow patterns in these regions that result in tilted layers, inversions and discontinuities in the stratigraphy, and complex ice–bedrock interactions. This paper presents a succinct review of state-of-the-art blue ice research, placed in the context of established ice core research, and argues that to advance the search for ancient ice, efforts in blue ice areas should focus on: i) collecting dated surface samples, ii) investigating the relationship between the age of the ice and other datable evidence, such as moraines, dust layers, meteorites, and exposed bedrock, and iii) developing models that can capture the typically disturbed or discontinuous stratigraphy. Together with advances in analytical techniques that address, for example, contamination and absolute dating, these efforts could lead to the recovery of the oldest ice on Earth, unravel warm climates of the past, and improve future climate change projections.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2611401123": {
+"source": "PNAS",
+"title": "Models and metrics are not enough: How data marketplaces can help close the biodiversity information gap",
+"link": "https://doi.org/10.1073/pnas.2611401123",
+"doi": "10.1073/pnas.2611401123",
+"date": "2026-11-30T00:00:00+00:00",
+"summary": "Effective biodiversity conservation depends on comprehensive information about species distributions, ecosystem condition, and environmental change. Despite decades of investment through public monitoring programs, citizen science initiatives, and research institutions, the global biodiversity data landscape remains fragmented, geographically biased, and systematically incomplete, with existing infrastructure chronically underfunded relative to monitoring requirements and goals. Data marketplaces, mechanisms facilitating exchange of data products between producers and consumers, represent a potential mechanism to increase biodiversity information. Through careful governance structures, commercially funded data collection could fill critical data gaps. However, market-driven data collection functions effectively only when data quality directly influences financial or reputational outcomes. We characterize the conditions under which a biodiversity data marketplace could effectively drive the quantity and quality of information by analyzing potential data producers and consumers along two axes: economic incentives for improved biodiversity information and financial capacity to purchase data. This framework identifies four distinct market contexts: 1) aligned incentives supporting emerging marketplaces, 2) resource-constrained but motivated actors requiring methods to optimize information gain per unit cost, 3) well-funded actors purchasing data for regulatory compliance, where improved accuracy requires regulatory pressure, 4) actors with neither economic incentives nor financial capacity, who would only contribute if incentive structures change. We discuss the complementary roles of public infrastructure and curiosity-driven research in generating biodiversity information, and emphasize that successfully implementing biodiversity data marketplaces will require development of data governance platforms, standardized valuation frameworks, and regulatory standards that align commercial incentives with conservation objectives.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2614799123": {
+"source": "PNAS",
+"title": "Paleomagnetic evidence suggesting atmospheric Hadley Cells at 3.4 Ga",
+"link": "https://doi.org/10.1073/pnas.2614799123",
+"doi": "10.1073/pnas.2614799123",
+"date": "2026-11-30T00:00:00+00:00",
+"summary": "Present-day atmospheric circulation centers on the Hadley Cells, which are responsible for arid climates at subtropical latitudes due to sinking dry air at their boundaries. Paleomagnetic data from evaporite deposits suggest these arid belts existed at least 2 billion years ago (Ga); older evidence has been lacking. We report paleomagnetic data backed by a suite of robust age constraints (reversal and fold tests) bracketing Earth’s oldest regional-scale coastal carbonate platform with features typically interpreted as evaporites, the 3.4 Ga Strelley Pool Formation (SPF) (East Pilbara Craton, Western Australia). We find a 16.8 ± 3.5° paleolatitude for the SPF, in agreement with the arid latitude belts expected on a faster-rotating early Earth. This is the earliest known example of a craton drifting into the arid belts, so the simultaneous appearance of the earliest likely carbonate platform and possible evaporites may suggest, with caveats, persistence of the Hadley circulation since at least 3.4 Ga.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2621377123": {
+"source": "PNAS",
+"title": "Apparent bistability masks resilience in the boreal forest",
+"link": "https://doi.org/10.1073/pnas.2621377123",
+"doi": "10.1073/pnas.2621377123",
+"date": "2026-11-30T00:00:00+00:00",
+"summary": "The potential existence of tipping points is a major concern in climate and ecological research. Bimodal distributions of ecological states are widely interpreted as evidence of bistability and a system at risk of tipping irreversibly between alternative stable states, based on mathematical methods assuming small Gaussian noise and quasi-equilibrium dynamics. We show that alternative dynamical models can produce identical observational signatures while reaching fundamentally different conclusions about resilience and tipping risk. Using the boreal forest as an example, we contrast a range of parameterizations of the seminal double-well potential against the process-based vegetation model Lund-Potsdam-Jena General Ecosystem Simulator (LPJ-GUESS): a standard version, and alternatives featuring different types of heavy-tailed noise processes and a ghost attractor to represent large disturbances and slow recovery. All models produce structurally similar bimodal distributions, but the temporal dynamics of LPJ-GUESS more closely resemble the heavy-tailed model with the ghost attractor. Under the same analytical framework, this would imply substantially greater resilience and more distant tipping risk than the standard approach suggests. We thus caution that applying the standard double-well framework without sufficient ecological justification risks systematically mischaracterizing the stability of complex ecosystems. We therefore call for hypothesis-driven, ecologically-informed reassessment of tipping point claims wherever large disturbances and slow recovery dominate system dynamics.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2626552123": {
+"source": "PNAS",
+"title": "Silver geochemistry reveals persistent regional differences in Asia during early modern global trade",
+"link": "https://doi.org/10.1073/pnas.2626552123",
+"doi": "10.1073/pnas.2626552123",
+"date": "2026-11-30T00:00:00+00:00",
+"summary": "Silver played a central role in linking China to early modern global trade, yet the sources of silver circulating in China and the course of their transformation remain contested. Using large-scale compositional data from silver assemblages across East Asia, the Americas, and European maritime networks, this study examines patterns of silver circulation from the late Ming into the early Qing period. Mahalanobis-distance comparisons show that the Chinese silver examined here remained generally closer in composition to the Japanese reference materials across the Ming–Qing transition. Latin American affinities are already evident in some late-Ming coastal objects, whereas most inland assemblages cluster more closely around the Japanese reference field. Latin American affinities are more prominent in the sampled early-Qing coastal group than in the late-Ming assemblage as a whole, although Japanese affinities remain evident. These findings highlight the importance of East Asian maritime networks in sustaining the circulation of Japanese silver in China. Dutch East India Company (VOC) trade and Dutch–Iberian rivalry helped shape access to American bullion, while accumulated stocks and repeated recycling moderated the effects of changing overseas supplies. The growing importance of American silver is therefore best understood as a gradual and regionally differentiated process. Regional trade and circulation provide an important link between global bullion flows and China’s monetary experience during the seventeenth-century.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2627574123": {
+"source": "PNAS",
+"title": "Satellite observations and causal inference reveal substantial health toll of oil-induced land contamination",
+"link": "https://doi.org/10.1073/pnas.2627574123",
+"doi": "10.1073/pnas.2627574123",
+"date": "2026-11-30T00:00:00+00:00",
+"summary": "Oil-induced land contamination (OLC) causes severe environmental degradation and poses substantial hazards to health. We study how OLC affects pediatric health by combining a satellite-derived deep-learning inventory of OLC in Nigeria (2016–2023) with geocoded Demographic and Health Surveys. Our study uncovers the spatiotemporal patterns of this widespread pollution, demonstrating that official oil spill records capture only a marginal fraction of the true contamination extent, leaving approximately 96 to 99% of annual satellite-derived OLC areas entirely unrecorded. Environmentally, OLC degraded over 476.79 km 2 of mangroves, exposing ~1.63 million people lived nearby. To assess the health burden associated with waterborne pollution, we introduce a river network model comparing downstream communities with upstream communities. We find that OLC significantly increases the risk of acute diarrhea and infant mortality downstream. Crucially, our results show that these impacts are driven by waterborne transmission and exacerbated by lacking clean water infrastructure, rather than a simple proximity effect. Furthermore, OLC-driven premature mortality introduces a survivor bias that can obscure hematological damage in surviving children. These findings suggest that risk assessments relying solely on spatial distance may underestimate actual environmental health threats if baseline infrastructure and mortality selection are not adequately considered. Interventions should prioritize targeted clean water provisions alongside dynamic hydrology-based public health measures. Our framework offers an objective, satellite-based tool for policymakers to monitor environmental injustice and evaluate the efficacy of regulatory interventions.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2612981123": {
+"source": "PNAS",
+"title": "Sleep timing is associated with lunar gravity",
+"link": "https://doi.org/10.1073/pnas.2612981123",
+"doi": "10.1073/pnas.2612981123",
+"date": "2026-12-01T00:00:00+00:00",
+"summary": "Biological rhythms are fundamental to survival, synchronizing physiological and behavioral processes like the sleep–wake cycle with predictable environmental cycles like the solar day. Whether human sleep is modulated by the Moon remains controversial, with no consensus on the underlying synchronizing cue. Moonlight is the leading candidate, yet it is an unreliable cue in light-polluted environments, and it cannot explain semilunar sleep rhythms. Here, we show that human and nonhuman primate sleep timing is synchronized with the gravimetric cycles exerted by the Moon and Sun. Using longitudinal actigraphy spanning 12,597 nights from 201 participants in the postindustrial environment of Seattle and rural Toba/Qom communities in Argentina, and from captive titi monkeys shielded from moonlight, we found that sleep onset is consistently delayed around periods of maximal lunisolar gravitational deviations. This synchronization aligns with gravimetric peaks regardless of whether they occur at the full or new moon and persists in monkeys lacking social and lighting confounds. Importantly, the synchronization of sleep parameters with lunisolar gravity is stronger in Seattle than in Toba/Qom communities, where light pollution is much lower and moonlight is still associated with shorter sleep durations. These findings suggest that human biological timing is sensitive to subtle nonvisual geophysical cues and that the Moon’s influence on behavior may be broader and more evolutionarily conserved than previously recognized.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2623527123": {
+"source": "PNAS",
+"title": "A kinetic framework for light-driven autocatalytic deracemization",
+"link": "https://doi.org/10.1073/pnas.2623527123",
+"doi": "10.1073/pnas.2623527123",
+"date": "2026-12-01T00:00:00+00:00",
+"summary": "Light-driven deracemization reactions have emerged as powerful methods for nonequilibrium stereochemical editing. While reported examples rely on exogenous chiral catalysts to control the outcomes of stereoselective events, we provide an analysis here that shows light-driven autocatalytic networks can also amplify an initial enantiomeric imbalance through the action of substrate-derived aggregates. We analyze two distinct mechanisms involving reversible homo- and heterodimer formation: one in which dimers catalyze monomer epimerization, and another in which monomers catalyze stereochemical editing of dimers. Stability analysis identifies conditions under which the racemic steady state becomes unstable, and numerical simulations confirm autocatalytic enantiomeric enrichment can occur from a small initial enantiomeric excess. Microscopic reversibility in the analogous thermal networks eliminates the instability, highlighting the essential role for nonequilibrium photochemical driving. These results establish kinetic requirements for light-driven autocatalytic deracemization and suggest actionable design principles for substrate-controlled chiral self-amplification.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2623855123": {
+"source": "PNAS",
+"title": "USP19 orchestrates environmental cues to suppress mTORC1 signaling via deubiquitination-driven TSC2 stabilization",
+"link": "https://doi.org/10.1073/pnas.2623855123",
+"doi": "10.1073/pnas.2623855123",
+"date": "2026-12-01T00:00:00+00:00",
+"summary": "Tuberous sclerosis complex 2 (TSC2), in complex with TSC1, functions as the central regulator of mammalian target of rapamycin complex 1 (mTORC1), the nexus coordinating cell growth with metabolic status. Although ubiquitination drives TSC2 proteasomal degradation, the equilibrium mechanism of TSC2 deubiquitination remains unknown. Here, we identify ubiquitin-specific peptidase 19 (USP19) as a critical TSC2 deubiquitinase. Mechanistically, USP19 removes ubiquitin chains from TSC2 at Lys954, thereby antagonizing HERC1-mediated ubiquitination to increase TSC2 stability, and promotes its enrichment at lysosomal membranes. Notably, AMP-activated protein kinase (AMPK) phosphorylates USP19 at Ser640 under conditions of nutrient deprivation, hypoxia, or energy stress, thereby creating a phosphorylation-deubiquitination cascade that amplifies TSC2-mediated mTORC1 suppression. USP19 ablation causes increased TSC2 ubiquitination and degradation, which activates the mTORC1 pathway and phenocopies TSC2 deficiency. Collectively, USP19 acts as a key component of the mTORC1 signaling pathway by deubiquitinating and stabilizing TSC2 to suppress mTORC1 activity through AMPK-dependent phosphorylation, with potential therapeutic implications for mTORC1-related diseases.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2608142123": {
+"source": "PNAS",
+"title": "Data-driven, non-Markovian modeling of weather in the presence of nonstationary, non-Gaussian, and heteroskedastic climate dynamics",
+"link": "https://doi.org/10.1073/pnas.2608142123",
+"doi": "10.1073/pnas.2608142123",
+"date": "2026-12-02T00:00:00+00:00",
+"summary": "While the generalized Langevin equation (GLE) is a powerful tool to understand the behavior of complex dissipative systems, driving by external fields renders standard GLE construction workflows invalid. Filtering approaches that separate fluctuations from the nonequilibrium response can sometimes circumvent the need for a nonequilibrium formalism when the residual fluctuations are generated by a single stationary process, and preferably Gaussian. Here, we introduce the temperature time series from Boulder, Colorado, as representative of the more general and complex case where the filtered time series remains non-Gaussian, nonstationary, and with time-dependent variance. With this example, we develop a protocol to build an accurate and efficient low-dimensional description of the weather fluctuations. Our protocol classifies the weather data based on the position in the annual cycle, and introduces a local measure of the variance as a metric to identify seasons of likely stationarity. Within these seasons, we build pseudoequilibrium models. Leveraging state-based generalized master equation modeling as an alternative to the GLE, we resolve difficulties like non-Gaussianity and position dependence of the memory (friction) kernel. Our data-driven approach accurately reproduces the evolving fluctuations of the Boulder temperature time series, illustrating the feasibility of our method as a general tool to describe driven, dissipative systems.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2624262123": {
+"source": "PNAS",
+"title": "Global experimental warming reveals divergent reorganization of soil organic carbon fractions driven by magnitude and duration",
+"link": "https://doi.org/10.1073/pnas.2624262123",
+"doi": "10.1073/pnas.2624262123",
+"date": "2026-12-02T00:00:00+00:00",
+"summary": "Climate warming is reshaping the global soil organic carbon (SOC) pool, yet the responses of distinct SOC fractions remain poorly quantified at global scale. In particular, it is unclear how warming magnitude and duration jointly regulate mineral-associated organic carbon (MAOC) and particulate organic carbon (POC), the two major SOC pools with contrasting stability and turnover. Here, we synthesize a global dataset from field warming experiments to quantify SOC fraction responses, identify key controls, and project future trajectories under warming scenarios. We find that experimental warming has small net effects on SOC (−2.5%), but induces divergent responses among carbon fractions, with slight increases in MAOC (+3.2%) and decreases in POC (−4.1%). These changes are associated with a dual-control mechanism in which warming magnitude primarily determines SOC pool responses and contributes to initial compositional shifts, whereas warming duration regulates time-dependent reorganization of carbon allocation. Scenario analyses under 2 °C and 4.8 °C warming further reveal that prolonged warming amplifies POC responses while inducing partial recovery of MAOC following initial declines, indicating nonlinear and time-dependent reorganization of SOC fractions. These findings demonstrate that climate warming not only alters SOC stocks but also reshapes the internal structure of SOC pools. Incorporating this dual-control framework into Earth system models may improve predictions of long-term soil carbon–climate feedbacks.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2625994123": {
+"source": "PNAS",
+"title": "Facile porphyrin and metalla-aromatic coupling toward NIR absorption materials with a superior photothermal effect",
+"link": "https://doi.org/10.1073/pnas.2625994123",
+"doi": "10.1073/pnas.2625994123",
+"date": "2026-12-02T00:00:00+00:00",
+"summary": "Porphyrins have played a time-honored role in chemistry and they continue to attract attention because of their widespread applications. Expanding the range of wavelengths absorbed into the near-infrared (NIR) and increasing the absorption intensity is crucial to improve the photochemical properties of porphyrins. Conventional strategies require dedicated syntheses and are typically characterized by low yields. Additionally, the characteristic energy absorption bands of the resulting porphyrin derivatives exhibit low molar absorption coefficients ( ε ), especially in the NIR-II region. Here we report a series of osmapentalyne-functionalized porphyrins, in which aromatic osmapentalyne moieties are covalently coupled to a central porphyrin core, exhibiting ultra-strong characteristic absorption bands in the NIR region ( ε > 10 5 M −1 cm −1 ). The approach relies on a reaction between porphyrin alkynyl groups and metal carbynes and enjoys the advantage of facile experimental operation, short synthetic procedures, and broad substrate scope. It also allows the lowest energy absorption band, ascribed to a d π – p π transition, to be tuned to a maximum of 1,032 nm with a corresponding narrow optical bandgap of 1.13 eV. These materials display high thermal- and photo-stability, as well as good solubility in dichloromethane. Under 1,060 nm irradiation a lead system displays a photothermal conversion efficiency (PCE) value of 97%. To our knowledge this represents the highest reported PCE value for a NIR-absorbing dye. It and the other porphyrin metalla-aromatic hybrids of this study were found to be promising photothermal therapy agents as inferred from in vivo studies involving tumor-bearing mouse models.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2535035123": {
+"source": "PNAS",
+"title": "Assessing the risk of fire-driven feedbacks in the Congo Basin",
+"link": "https://doi.org/10.1073/pnas.2535035123",
+"doi": "10.1073/pnas.2535035123",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Increasing fire activity in the Amazon has garnered widespread scientific and media attention because of the risk it poses to the resilience of some of Earth’s most biodiverse and carbon-rich ecosystems. Satellite data also show increasing fire activity across the Congo Basin, the world’s second-largest tropical forest and largest tropical peatland complex. However, little is known about the region’s fire dynamics and how they are changing. Satellite-based fire detection capabilities in the Congo Basin are limited by persistent cloud cover, dense overstory vegetation, and the small, short-lived, and low-intensity nature of fire activity, suggesting under detection of fires and underestimation of carbon emissions. Widespread fire ignitions along forest frontiers in the Congo Basin, primarily from small-scale agriculture, may increase the potential for fire spread to forests and peatlands. Combined with accelerating pressure from climate and land use change, the likelihood of fire-driven feedbacks in the Congo Basin may be increasing. Here, we synthesize what is known about fire in the region and examine trends in active fire data from satellite sensors. We hypothesize the trajectory of Congo Basin forests in response to increasing fire activity and provide a road map for future research and management in light of the Belém Call to Action for Congo Basin forests. Advancing understanding of fire dynamics in the Congo Basin, supporting regional fire management, and improving the representation of fire in Earth system models are essential to assess how fire may shape the trajectory of the Congo Basin, and tropical forests and peatlands globally.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
+},
+"doi:10.1073/pnas.2600085123": {
+"source": "PNAS",
+"title": "Metabolic network modeling of heterotrophic bacteria for ocean biogeochemistry",
+"link": "https://doi.org/10.1073/pnas.2600085123",
+"doi": "10.1073/pnas.2600085123",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Marine heterotrophic bacteria are hidden architects of Earth’s biogeochemical cycles. Through their metabolic networks, they route organic carbon toward growth, respiration, or exudation, regenerate nutrients, and regulate oxygen and carbon dioxide concentrations. Yet Earth system models insufficiently represent bacterial metabolism to quantify these effects. We propose a multiscale framework centered on a bidirectional metabolic translator that maps biogeochemical states, dissolved organic matter supply, and environmental conditions to genome-scale metabolic model constraints, then converts predicted growth, respiration, and substrate uptake into biogeochemical source and sink terms. Data-driven emulators, including metabolically informed architectures, extend these relationships globally where direct coupling is impractical. Together, these approaches translate genome-scale bacterial metabolism into ecosystem-relevant fluxes, enabling bacterial metabolic feedbacks to be represented in Earth system projections.",
+"first_seen": "2026-12-05T05:11:25.114678+00:00"
 }
 }
