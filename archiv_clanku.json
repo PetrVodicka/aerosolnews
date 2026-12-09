@@ -14108,7 +14108,7 @@
 "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei2684?af=R",
 "doi": "10.1126/sciadv.aei2684",
 "date": "2026-12-02T08:00:00+00:00",
-"summary": "Science Advances, Volume 12, Issue 49, December 2026.",
+"summary": "Carbon dioxide (CO 2 ) hydrogenation into liquefied petroleum gas (LPG, composed of propane and butane), offers a promising route for producing carbon-neutral fuels. However, one of the challenges of this process is the difficulty in achieving high yields at low hydrogen-to-carbon ratios. In this work, we use CO 2 itself not only as a drying medium but also as a reactive agent to guide the structural evolution of active sites during the catalyst synthesis. This method prompts the precursor to reorganize into a defective architecture inherently favorable for CO 2 adsorption and activation. The resulting catalyst comprises a magnesium and zinc (Mg-Zn) codoped zirconium dioxide aerogel oxide integrated with SAPO-34 zeolite, denoted sc-MZZO/SAPO-34. The Mg-Zn doping enhances CO 2 conversion and effectively modulates the propane-to-butane ratio within the LPG product. Comparative experiments revealed that an intimate powder-mixture configuration between the aerogel and the zeolite creates a well-matched interface that is optimal for performance. This catalyst achieved a 27.2% single-pass LPG yield at a CO 2 conversion of 35.2%. Mechanistic studies support a methanol-mediated route with possible ketene participation in LPG formation.",
 "first_seen": "2026-12-03T06:26:53.469884+00:00"
 },
 "doi:10.1126/sciadv.aej1024": {
@@ -14117,7 +14117,7 @@
 "link": "https://www.science.org/doi/abs/10.1126/sciadv.aej1024?af=R",
 "doi": "10.1126/sciadv.aej1024",
 "date": "2026-12-02T08:00:00+00:00",
-"summary": "Science Advances, Volume 12, Issue 49, December 2026.",
+"summary": "Top-predator conservation is widely expected to benefit biodiversity and human well-being, but its broader ecological outcomes remain poorly understood across contrasting environmental and governance contexts. Here, focusing on the tiger ( Panthera tigris ), we integrate multisource spatial data across the International Union for Conservation of Nature–defined tiger range to evaluate three ecosystem services—carbon sequestration, habitat quality, and water retention—and their synergies with biodiversity. Using country-stratified propensity score matching, we find that environmentally comparable tiger range areas support higher ecosystem services than nonrange forests and contain 3.9 to 5.3 times greater proportions of synergy hotspots. Persistent tiger range areas maintain the highest service levels, whereas areas newly identified as a tiger range after 2015 show increased carbon sequestration. An independent analysis of tiger-density sampling sites further links biodiversity-ecosystem service synergies to tiger populations. These synergies are associated with distinct ecological and anthropogenic factors: Carbon-biodiversity synergy is most strongly associated with vegetation greenness, habitat quality-biodiversity synergy with lower human pressure, and water-biodiversity synergy with the forest vertical structure. Across countries, more effective governance aligns with more diverse and less strongly dominated driver structures, whereas weaker governance corresponds to simplified pathways often dominated by single factors such as protected areas. Our results provide empirical evidence that the broader ecological benefits of large-carnivore conservation vary not only with ecological conditions but also with governance contexts and underscore the need to strengthen governance capacity for global socioecological sustainability.",
 "first_seen": "2026-12-03T06:26:53.469884+00:00"
 },
 "url:https://www.sciencedirect.com/science/article/pii/S0021850226001795?dgcid=rss_sd_all": {
@@ -14900,7 +14900,7 @@
 "link": "https://www.science.org/doi/abs/10.1126/sciadv.aem1977?af=R",
 "doi": "10.1126/sciadv.aem1977",
 "date": "2026-12-04T08:00:00+00:00",
-"summary": "Science Advances, Volume 12, Issue 49, December 2026.",
+"summary": "Desert CO 2 uptake represents a potentially important yet poorly understood component of the global carbon cycle. While biotic CO 2 sequestration is well-documented, abiotic pathways on mineral surfaces remain largely overlooked. Here, we report a wind-driven, piezocatalytic mechanism for CO 2 reduction on natural quartz (SiO 2 ) sands. Using samples from six global deserts, we demonstrate that wind-induced mechanical stress triggers internal polarization fields within the noncentrosymmetric α-quartz lattice, enabling the spontaneous conversion of CO 2 into CH 4 and CO under ambient conditions. Combined COMSOL Multiphysics simulations and density functional theory (DFT) calculations, supported by in situ infrared spectroscopy, identify a charge-shielding mechanism with carboxyl (*COOH) and formate (HCOO − ) as key intermediates. Preliminary global extrapolation estimates a potential gross CO 2 conversion of 0.3 to 0.4 Pg C·year −1 under the assumed conditions, suggesting that Earth’s lithosphere may function as a wind-driven carbon transformation system. These findings unveil a previously unrecognized natural pathway for CO 2 transformation and provide previously unidentified insights into the global geochemical carbon cycle.",
 "first_seen": "2026-12-05T05:11:18.264982+00:00"
 },
 "url:https://www.sciencedirect.com/science/article/pii/S1352231026007727?dgcid=rss_sd_all": {
@@ -15269,7 +15269,7 @@
 "link": "https://insideclimatenews.org/news/06122026/plastic-waste-burning-pollution/",
 "doi": "",
 "date": "2026-12-06T10:00:00+00:00",
-"summary": "This story was supported by the Pulitzer Center. Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a global environmental health crisis. Thompson spotted a pair of Crocs, the popular plastic clogs, smoldering in an […] Justice & Health air pollution Ecolectivos Guatemala Health plastic plastic waste Plastics toxic chemicals",
+"summary": "This story was supported by the Pulitzer Center. Lisa Thompson was studying the hazards of cooking on open wood fires in Guatemala’s highlands about a decade ago when a chance sighting led her to the epicenter of a global environmental health crisis. Thompson spotted a pair of Crocs, the popular plastic clogs, smoldering in an […] Justice & Health air pollution Ecolectivos Guatemala Health plastic plastic waste Plastics Prisoners of Plastic toxic chemicals",
 "first_seen": "2026-12-07T05:24:17.905361+00:00"
 },
 "doi:10.1038/s41612-026-01601-7": {
@@ -15460,5 +15460,734 @@
 "date": "2026-12-07T00:00:00+00:00",
 "summary": "Abstract Remediation of sulfate- and metal-rich mine drainage by heterotrophic sulfate-reducing bacteria is often constrained by limited organic electron donors. Here, we show that photoelectrons generated from photosensitive dissolved organic matter can support microbial sulfate reduction, thereby reducing external carbon demand. Photoelectrochemical measurements and dual/single-chamber microcosms showed that mine water organic matter generated stable photocurrents and that photoelectron supply sustained measurable sulfate reduction under carbon-depleted conditions. Photoelectron-supported sulfate removal remained consistently higher than in dark controls across high sulfate loading, acidity and metal stress, and the response was also observed with environmental dissolved organic matter and mine-water. Meta-omic analyses identified putative Desulfosporosinus - and Desulfotomaculum -affiliated members encoding sulfate-reduction and autotrophic carbon-fixation pathways. Photoelectron input was associated with a Dsr-centered response of the canonical sulfate reduction pathway, alongside potential for versatile respiratory metabolism and carbon fixation. These results identify dissolved organic matter-derived photoelectrons as an overlooked natural electron source linking photochemistry to microbial sulfate reduction in carbon-poor mine drainage, supporting lower-carbon remediation.",
 "first_seen": "2026-12-07T05:24:27.188579+00:00"
+},
+"url:https://phys.org/news/2026-12-oil-contaminants-doesnt-toxicity.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Oil spills: Just because contaminants disappear doesn't mean their toxicity does",
+"link": "https://phys.org/news/2026-12-oil-contaminants-doesnt-toxicity.html",
+"doi": "",
+"date": "2026-12-09T02:00:02+00:00",
+"summary": "As oil production and transport continue to expand in Canada, it's increasingly important to understand the environmental consequences in the event of infrastructure failures or oil spills. Given the sheer molecular complexity of oil, studying its behavior and its toxicity in the environment is no easy task. Pollution & Waste",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-climate-whiplash-implications-lake-tahoe.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Climate whiplash has implications for Lake Tahoe's famed clarity",
+"link": "https://phys.org/news/2026-12-climate-whiplash-implications-lake-tahoe.html",
+"doi": "",
+"date": "2026-12-08T18:40:08+00:00",
+"summary": "Lake Tahoe's clear waters stem from the mountain snowpack that helps give the region its famed scenery, but the streams that carry these mountain waters are particularly sensitive to extreme weather changes. Ecology & Conservation",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-eruptions-china-life-millions-years.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Eruptions in what is now China may explain why life took millions of years to recover after a mass extinction",
+"link": "https://phys.org/news/2026-12-eruptions-china-life-millions-years.html",
+"doi": "",
+"date": "2026-12-07T23:40:05+00:00",
+"summary": "Explosive volcanic eruptions may have disrupted the climate and slowed the recovery of life after a mass extinction millions of years ago, scientists have discovered. Geology & Hydrology",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedaily.com/releases/2026/12/261202080918.htm": {
+"source": "ScienceDaily – Climate",
+"title": "Tiny grains of sand could reveal what Mars was like billions of years ago",
+"link": "https://www.sciencedaily.com/releases/2026/12/261202080918.htm",
+"doi": "",
+"date": "2026-12-08T12:49:00+00:00",
+"summary": "Stanford researchers have discovered that sand dunes act as natural wind speedometers, with grain size revealing how fast the winds that formed them were blowing. The finding could unlock billions of years of hidden climate history on Earth, Mars, and potentially other worlds across the solar system.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-intense-el-nio-australia-rainy.html": {
+"source": "Phys.org – Environment",
+"title": "We're in an intense El Niño—so why has Australia been so rainy?",
+"link": "https://phys.org/news/2026-12-intense-el-nio-australia-rainy.html",
+"doi": "",
+"date": "2026-12-09T03:20:01+00:00",
+"summary": "When an El Niño is in effect, Australia usually gets hotter and drier. This September was the second driest on record for the Murray–Darling Basin. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html": {
+"source": "Phys.org – Environment",
+"title": "Why cleaner technology hasn't cut emissions per worker in most countries",
+"link": "https://phys.org/news/2026-12-cleaner-technology-hasnt-emissions-worker.html",
+"doi": "",
+"date": "2026-12-09T03:00:01+00:00",
+"summary": "Countries are getting better at limiting the pollution that comes with a given amount of production. But only 15 of the 89 countries we studied reduced their carbon dioxide emissions per worker between the early 1960s and the late 2010s. Sustainability",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html": {
+"source": "Phys.org – Environment",
+"title": "How self‑driving electric cars could slash demand for domestic air travel—and cut emissions",
+"link": "https://phys.org/news/2026-12-selfdriving-electric-cars-slash-demand.html",
+"doi": "",
+"date": "2026-12-08T21:10:06+00:00",
+"summary": "The air route between Melbourne and Sydney is the busiest in the country and one of the busiest in the world. Sustainability",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-satellite-africa-largest-rainforest.html": {
+"source": "Phys.org – Environment",
+"title": "Satellite data point to rising fire activity in Africa's largest rainforest",
+"link": "https://phys.org/news/2026-12-satellite-africa-largest-rainforest.html",
+"doi": "",
+"date": "2026-12-08T20:40:04+00:00",
+"summary": "Across Africa's Congo Basin, routine fires to clear small agricultural plots create numerous ignition points along forest edges. Scientists say that warmer, drier conditions and forest clearing could make it easier for these fires to spread, potentially triggering a cycle in which forests become increasingly vulnerable to burning again. The threat, already familiar across the Atlantic in the Amazon, is the subject of a study published in the Proceedings of the National Academy of Sciences. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-massive-reduction-late-dry-season.html": {
+"source": "Phys.org – Environment",
+"title": "Study finds massive reduction in late-dry-season fire across carbon projects in Australia",
+"link": "https://phys.org/news/2026-12-massive-reduction-late-dry-season.html",
+"doi": "",
+"date": "2026-12-08T19:00:09+00:00",
+"summary": "A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds. Remarkably, this was achieved across projects covering 17 million hectares (66,000 square miles) in one of the most fire-prone ecosystems on Earth. That's roughly equal to the size of Cambodia. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-financial-environmental-holiday-bargains.html": {
+"source": "Phys.org – Environment",
+"title": "How to avoid the financial and environmental costs of 'holiday bargains'",
+"link": "https://phys.org/news/2026-12-financial-environmental-holiday-bargains.html",
+"doi": "",
+"date": "2026-12-08T16:20:01+00:00",
+"summary": "Somewhere between Black Friday, Cyber Monday, Christmas discounts, Boxing Day sales and January clearance events, a season associated with generosity and togetherness has become an extended season of consumption. Economics & Business",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-greener-cities-tend-death-greenery.html": {
+"source": "Phys.org – Environment",
+"title": "Greener cities tend to have lower death rates, but where greenery grows matters",
+"link": "https://phys.org/news/2026-12-greener-cities-tend-death-greenery.html",
+"doi": "",
+"date": "2026-12-08T15:20:04+00:00",
+"summary": "Cities with more trees and parks tend to have lower death rates, but a new study by the Yale School of the Environment suggests that how evenly those green spaces are spread across the area matters. Sustainability",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-years-evidence-climate-human-health.html": {
+"source": "Phys.org – Environment",
+"title": "17 years of research strengthen evidence that climate change harms human health",
+"link": "https://phys.org/news/2026-12-years-evidence-climate-human-health.html",
+"doi": "",
+"date": "2026-12-08T14:00:03+00:00",
+"summary": "In the summer of 2025, the U.S. Environmental Protection Agency (EPA) announced plans to rescind the 2009 Endangerment Finding, the agency's own scientific determination that carbon dioxide, methane and other climate-warming gases are a threat to Americans' public health. Sustainability",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-qa-corals-survive-oceans.html": {
+"source": "Phys.org – Environment",
+"title": "Q&A: Can corals survive the changing oceans?",
+"link": "https://phys.org/news/2026-12-qa-corals-survive-oceans.html",
+"doi": "",
+"date": "2026-12-08T13:50:01+00:00",
+"summary": "The National Weather Service's Climate Prediction Center in October reported that chances remain high for a historic \"super El Niño\" through March 2027. Current models suggest that this event would exceed the strength of all previous El Niño events dating back to 1950. Marine biologists are worried that the extreme sea surface temperature anomalies this event could bring may hurt coral populations worldwide. Marine Biology",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-forest-fuel-treatments-benefits.html": {
+"source": "Phys.org – Environment",
+"title": "Study finds forest fuel treatments work, but benefits fade over time",
+"link": "https://phys.org/news/2026-12-forest-fuel-treatments-benefits.html",
+"doi": "",
+"date": "2026-12-08T12:20:04+00:00",
+"summary": "Across the western United States, land managers have spent a lot of time and money thinning forests and conducting prescribed burns to reduce the risk of extreme wildfires. But as millions of acres of treated forests grow back, questions remain about how well those treatments work under changing fire weather conditions. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-dozen-ecuadorians-deadly-el-nio.html": {
+"source": "Phys.org – Environment",
+"title": "A dozen Ecuadorians missing in deadly El Niño floods",
+"link": "https://phys.org/news/2026-12-dozen-ecuadorians-deadly-el-nio.html",
+"doi": "",
+"date": "2026-12-08T11:00:05+00:00",
+"summary": "Ecuadorian rescue teams are searching for a dozen people missing following severe floods blamed on El Niño that have killed at least nine people since the weekend, local authorities said Monday. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-central-tokyo-annual-rainfall.html": {
+"source": "Phys.org – Environment",
+"title": "Central Tokyo logs record annual rainfall",
+"link": "https://phys.org/news/2026-12-central-tokyo-annual-rainfall.html",
+"doi": "",
+"date": "2026-12-08T10:40:01+00:00",
+"summary": "A record amount of rainfall has pounded central Tokyo in 2026, Japan's weather agency said on Tuesday, surpassing the previous high set in 1938. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-greenhouse-gases-dangerous-humid-india.html": {
+"source": "Phys.org – Environment",
+"title": "Greenhouse gases drive rise in dangerous humid heat during India's summer monsoon",
+"link": "https://phys.org/news/2026-12-greenhouse-gases-dangerous-humid-india.html",
+"doi": "",
+"date": "2026-12-08T10:00:04+00:00",
+"summary": "Dangerous humid heat in India has increased faster than dry heat during the monsoon since 1975, with greenhouse gases being the dominant driver. India's large population is exposed to humid heat during the monsoon. High humidity makes it harder for sweat to evaporate, reducing the body's ability to cool itself. The country also faces a significant public health burden from air pollution. Weather & Climate",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-independent-epa-iowa-army-explosion.html": {
+"source": "Phys.org – Environment",
+"title": "Independent tests back up EPA: No rise in lead levels found after Iowa Army explosion",
+"link": "https://phys.org/news/2026-12-independent-epa-iowa-army-explosion.html",
+"doi": "",
+"date": "2026-12-07T22:40:07+00:00",
+"summary": "Independent scientists say they've found no sign that last week's Army explosion in Iowa spread toxic lead dust over nearby homes, farms or streams. Pollution & Waste",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-software-farmland.html": {
+"source": "Phys.org – Environment",
+"title": "New software estimates how much CO₂ crushed rock can remove on farmland",
+"link": "https://phys.org/news/2026-12-software-farmland.html",
+"doi": "",
+"date": "2026-12-07T22:40:01+00:00",
+"summary": "Nanyang Technological University, Singapore (NTU Singapore) scientist and assistant professor Feng Tao and Cornell University professor Benjamin Z. Houlton have developed software that could help scientists better estimate how much carbon dioxide (CO₂) can be removed from the atmosphere by spreading crushed rock on farmland. Sustainability",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/": {
+"source": "Scientific American",
+"title": "SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show",
+"link": "https://www.scientificamerican.com/article/spacexs-tennessee-data-center-emits-far-more-pollutants-than-reported-satellite-readings-show/",
+"doi": "",
+"date": "2026-12-08T19:30:00+00:00",
+"summary": "Power-hungry data centers are popping up all around the U.S. Researchers are now using satellite measurements to estimate some of the gas emissions from such projects—with worrisome results",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/": {
+"source": "Scientific American",
+"title": "How Venus spun out into a scorched hellhole",
+"link": "https://www.scientificamerican.com/article/how-venus-spun-out-into-a-scorched-hellhole/",
+"doi": "",
+"date": "2026-12-07T16:00:00+00:00",
+"summary": "Venus may have once been habitable, but today it’s the worst place in the solar system. A new study hints at how the planet’s climate spun out of control—literally",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://bigthink.com/mini-philosophy/the-top-5-philosophical-songs/": {
+"source": "Big Think",
+"title": "The top 5 philosophical songs",
+"link": "https://bigthink.com/mini-philosophy/the-top-5-philosophical-songs/",
+"doi": "",
+"date": "2026-12-07T21:23:43+00:00",
+"summary": "I like music, but I don’t listen to music. I’m aware that’s an odd position. I love playing music — guitar, tapping a beat on a table, the occasional piano ditty — and I love singing. I sing all the time. Our house is like musical theater. But I don’t really listen to music. When people ask me why, I usually answer that I don’t know when I’m supposed to listen to music. When I go running, I like silence. When I drive places, I listen to podcasts and audiobooks. When I’m working, anything more than the engine roar of my desktop is a distraction. We have music on in the kitchen while we’re doing things, but I’m often too busy to really be paying attention. And so, I rely on other people to tell me what’s good or not. My editor is an aficionado, and he’ll often send me YouTube links or Spotify playlists. I write him articles; he pays me in recommendations. But recently I asked people over on Instagram for recommendations of a special sort: What do you think is the most philosophical song? You can take that question many ways, and many people did just that. But my fourth most popular response was, “Can you share the list?” And so, here are the top five answers from over 500 philosophy-loving respondents. A link to the full data set is at the end. #5: “Lateralus” — Tool Philosophical lines: And following our will and wind we may just go where no one’s been We’ll ride the spiral to the end and may just go where no one’s been Spiral out, keep going Spiral out, keep going Pairs well with: Nietzsche’s Dionysian. In The Birth of Tragedy , Nietzsche says we live by two instincts: the Apollonian, which wants order, form, and clear lines, and the Dionysian, which wants to dissolve into something bigger than ourselves. Music is the most Dionysian of the arts. “Lateralus” is a song that begs you to drop the Apollonian for a while and embrace the frenzied need to “lose myself.” The Pythagoreans. The song’s rhythms are built on the Fibonacci sequence, and that’s a very old idea: Pythagoras thought numbers were the hidden structure of everything, and that music was mathematics you could hear. To understand the cosmos, you should listen to it. Listen to Tool (who, as you will find in the full data set, was the second-most-voted band). #4: “Dust in the Wind” — Kansas Philosophical lines: Now don’t hang on Nothin’ lasts forever but the earth and sky It slips away And all your money won’t another minute buy Dust in the wind All we are is dust in the wind Pairs well with: Ecclesiastes. One of the most philosophical books in the Old Testament, full of aphorisms and memento mori . Everything is “vanity,” or, in the Hebrew, hevel : vapor, breath, dust in the wind. All of our wealth, work, wisdom, and pleasure will blow away. Ecclesiastes’s answer is not despair but a simple modesty: eat, drink, and be merry. ( I’ve written a book about that, actually .) Marcus Aurelius. The Stoic emperor kept a notebook reminding himself that Alexander the Great and his mule driver ended up in the same place. We’ll become worm food or stardust, depending on your predilection. If you remember that everything is passing, you stop clutching it, and you stop wasting your short time on things that don’t matter. Touch grass. Call Mom. Cuddle your children. Dance more. #3: “Both Sides Now” — Joni Mitchell Philosophical lines: Oh, I’ve looked at life from both sides now From win and lose and still somehow It’s life’s illusions, I recall I really don’t know life at all Pairs well with: Socratic ignorance. Socrates was said to be wiser than anyone else because he knew he didn’t know. Joni gets there by a different road. The more sides of life she sees, the less she’s sure of, and she treats that as growing up. The wisest people I know always deal in gray and nuance. They always admit they don’t know it all. Thomas Nagel’s The View from Nowhere . Nagel’s idea is that we are stuck inside one perspective but we keep trying to see the world from some objective third-person perspective. We want to see things as they “really” are. We can never do it. “Both Sides Now” is what it feels like to try. #2: “Imagine” — John Lennon Philosophical lines: Imagine there’s no countries It isn’t hard to do Nothing to kill or die for And no religion, too Pairs well with: Thomas More’s Utopia . Since Plato (at least), philosophers have been imagining utopias. On More’s fictional island, the people have abolished private property, and so greed and status-chasing vanish along with it. It’s thought More was satirizing the very idea of a perfect society ( Utopia means “no-place”), but that doesn’t stop us from trying. The Open Society and Its Enemies . Karl Popper is the counterpoint. Popper thought sweeping, grandiose blueprints for a perfect society were the most dangerous idea in politics, because somebody always has to enforce the dream. Even when others don’t want it. His alternative was “piecemeal” fixes that remove concrete miseries one at a time. Democracies move slowly and in small steps that are usually reversible. And that’s a good thing. #1: “Time” — Pink Floyd Philosophical lines: Tired of lying in the sunshine, staying home to watch the rain And you are young and life is long, and there is time to kill today And then one day you find ten years have got behind you No one told you when to run, you missed the starting gun Pairs well with: Seneca’s On the Shortness of Life . Seneca’s argument is that life isn’t short but rather we make it short. We “spend” life as if we’re immortal vampires. We give our years away to anyone who asks, and then complain that there wasn’t enough. His remedy is to treat time as the one possession that’s really yours, and to treat it with a million times more care than you would money. Heidegger on death. For Heidegger, most people live unthinkingly. We shuffle along to expectations and tradition down the easy, ready-paved path. The only thing that wakes us up is facing our own death. Not death in general, but mine. My finally leaving this world, all the faces, and all the experiences within it. Faced properly, it doesn’t paralyze you. It hands your life back to you and asks what you’re going to do with it. The top songs “Time” — Pink Floyd (22 votes) “Imagine” — John Lennon (7 votes) “Both Sides Now” — Joni Mitchell (6 votes) “Dust in the Wind” — Kansas (5 votes) “Lateralus” — Tool (5 votes) “Bohemian Rhapsody” — Queen (4 votes) “Let It Be” — The Beatles (4 votes) “Wish You Were Here” — Pink Floyd (4 votes) “Another Brick in the Wall” — Pink Floyd (3 votes) “Everybody Wants to Rule the World” — Tears for Fears (3 votes) “Human Sadness” — The Voidz (3 votes) “Once in a Lifetime” — Talking Heads (3 votes) “Stairway to Heaven” — Led Zeppelin (3 votes) “The Logical Song” — Supertramp (3 votes) “The Sound of Silence” — Simon & Garfunkel (3 votes) “Under Pressure” — Queen & David Bowie (3 votes) “Vienna” — Billy Joel (3 votes) “You Want It Darker” — Leonard Cohen (3 votes) Honorable mention: Monty Python’s “Bruces’ Philosophers Song,” which would have come second with 10 votes if I hadn’t filed it under “funny.” This article The top 5 philosophical songs is featured on Big Think .",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/": {
+"source": "Big Think",
+"title": "Gaia delivers our first accurate, external view of the Milky Way",
+"link": "https://bigthink.com/starts-with-a-bang/gaia-accurate-external-view-milky-way/",
+"doi": "",
+"date": "2026-12-07T07:00:00+00:00",
+"summary": "From within the Milky Way, much about our galaxy is obscure. This image shows a laser guide star being created toward the galactic center of the Milky Way. While the Milky Way’s plane shines prominently overhead in this photo, optical observatories find very few spiral and elliptical galaxies close to the Milky Way’s plane compared to the large numbers they find elsewhere. This led to the Milky Way’s plane being known as the “Zone of Avoidance,” a mystery that wasn’t solved until the 1960s. Credit : G. Hüdepohl / atacamaphoto.com / ESO Foreground matter — gas, nebulae, and dust — blocks the light from more distant stars. This region of space shows a portion of the plane of the Milky Way, with three extended star-forming regions all side-by-side next to one another. The Omega Nebula (left), the Eagle Nebula (center), and Sharpless 2-54 (right), compose just a small fraction of a vast complex of gas and dust found all through the galactic plane that continuously lead to the formation of newborn stars. As rich as these regions are in stars, there are vastly more behind them that are rendered invisible by the foreground material. Credit : European Southern Observatory Only with long-wavelength views can we see “through” the galactic plane. By viewing the Milky Way in infrared wavelengths of light, we can see through large amounts of the galactic dust and view the distribution of stars and star-forming regions behind them. As revealed by the 2 micron all-sky survey (2MASS), the densest collections of galactic dust can be seen tracing out our spiral arms, but the center of the plane of the Milky Way is where the dust is densest. Infrared and visible light views both showcase this, but in vastly different ways. Credit : 2MASS/IPAC/Caltech & UMass Our galaxy’s central bar was only confirmed in the 1990s. COBE’s DIRBE (infrared) instrument, in the 1990s, provided the key evidence to support and unambiguously identify the existence of a galactic bar within the Milky Way. Extending for approximately 7000-8000 light-years from the galactic center, the bar’s presence was speculated as early as the 1950s, but sufficient evidence only arrived with space-based infrared observatories near the end of the 20th century. Credit : NASA, GSFC, COBE Two dominant, central arms (of four total ) were only identified in 2008 . This four-paneled, multi-wavelength and multi-telescope view of the Milky Way shows it at a variety of zoom levels (from most zoomed-out to most zoomed-in) and in a variety of wavelengths, from dust-rich visible light views to infrared views that are transparent to the dust, enabling astronomers to identify otherwise obscured stellar sources. The Spitzer Space Telescope, in the infrared, was key in identifying the number of spiral arms and which ones go from the galactic center all the way to the outskirts and which ones are offshoots of the two major ones. Credit : NASA, ESA, and Z. Levay (STScI); Acknowledgment: NASA, ESA, A. Fujii, Digitized Sky Survey (DSS), STScI/AURA, Palomar/Caltech, UKSTU/AAO, NASA/JPL-Caltech/S. Stolovy (Spitzer Science Center/Caltech), the Hubble Heritage Team (STScI/AURA), T. Do and A. Ghez (UCLA), and V. Bajaj (STScI) Being stuck within the galaxy itself, we had to rely on external galaxies as analogues. This relatively nearby galaxy, NGC 6744, bears many similarities to the Milky Way, including a central bar, sweeping central arms, and star-formation lining those arms. At only 30 million light-years away and with a substantial size of 175,000 light-years, it’s one of the best galactic analogues to our Milky Way within 50-100 million light-years, albeit a galaxy that’s somewhat larger that ourselves. Credit : Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA; Processing: R. Colombari & M. Zamani (NSF NOIRLab) The best structural Milky Way analogue, UGC 12158 , is nearly double our size. The spiral galaxy UGC 12158, with its arms, bar, and spurs, as well as its low, quiet rate of star formation and hint of a central bulge, may be the single most analogous galaxy for our Milky Way yet discovered. It is neither gravitationally interacting nor merging with any nearby neighbor galaxies, and so the star-formation occurring inside is driven primarily by the density waves occurring within the spiral arms in the galactic disk. Credit : ESA/Hubble & NASA Compared to these extragalactic sights, models of our own galaxy lack detail. Even as recently as one or two decades ago, illustrations such as this represented the greatest amount of information we had about what a three-dimensional rendering of our galaxy might look like. While structural features like two major and two offshoot arms and our central bar were known, there were substantial uncertainties in the side of our central bulge and the thickness of the thin and thick disk, as well as the extent of the Milky Way and the total number and density of stars within it. Credit : Claus Lunau / Science Photo Library Even the best, most up-to-date illustrations resemble coarse maps more than realistic galaxies. The Milky Way has two major arms, called the Perseus Arm and the Scutum-Centaurus Arm. There are also two minor arms, and two smaller ‘spurs’. Earth, its Sun, and the rest of our Solar System, are embedded within the Orion spur. While the general features of the Milky Way are thought to match this picture, the finer details of the galaxy, particularly once we look a few thousand light-years away from our own location, are largely unknown. Credit : NASA/JPL-Caltech/ESO/R. Hurt With the advent of data from ESA’s Gaia mission, however, all of that has changed. Gaia’s all-sky view of our Milky Way Galaxy and neighboring galaxies. The maps show the total brightness and color of stars (top), the total density of stars (middle), and the interstellar dust that fills the galaxy (bottom). Note how, on average, there are approximately ~10 million stars in each square degree, but that some regions, like the galactic plane or the galactic center, have stellar densities well above the overall average. Credit : ESA/Gaia/DPAC Gaia is a space telescope with extraordinary infrared capabilities . These four maps of the Universe, all generated with data from ESA’s Gaia mission, showcase the radial velocity of stars (upper left), a combination of radial velocity and proper (transverse) motion (lower left), interstellar dust (upper right), and the abundance of heavy elements, or metallicity (lower right). These different views encode different sets of information, but all were obtained with Gaia. Credit : ESA/Gaia/DPAC It’s mapped out the gas, dust, and stars in the galaxy to unprecedented precision. This Cartesian projection of the Milky Way shows an all-sky view of stars in our Milky Way, as well as stars in the LMC and SMC nearby. The total amount of light is presented in each pixel, with the plane of our galaxy blocking a large amount of light from background stars. Credit : ESA/Gaia/DPAC; Acknowledgement: Sandro Moreira, Andre Moitinho (Faculty of Sciences of the University of Lisbon), Gaia Archive Visualisation Service (GAVS) Over 2 billion stars now have incredibly accurate measured 3D positions. It’s resulted in discoveries of black holes, By observing the motions of a star that’s orbiting around a completely invisible object, Gaia data reveals the presence of inactive, or dormant, black holes. In data release 4, 23 new black holes were revealed, bringing Gaia’s total up to 26. All of them range between 5 and 37 solar masses, and are found preferentially close to us: where observations make them easiest to detect. Credit : ESA/Gaia/DPAC; Acknowledgement: Sébastien Faes and Pasquale Panuzzo (UNIDIA, CNRS/Observatoire de Paris/Université PSL) exoplanets, This infographic captures many of the highlights of the 4th data release (DR4) of ESA’s Gaia mission. In addition to the position, distance, proper motions, brightness, and colors of over 2 billion stars, there are 1.8 billion stellar spectra, over 2000 giant exoplanet candidates, and 13 million galaxies and quasars identified. Credit : ESA/Gaia/DPAC; Acknowledgement: ATG Medialab and the best map ever of our own 3D position in space. Located between 26,000 and 27,000 light-years from the galactic center, our Sun orbits near one spur of a major spiral arm of the Milky Way, just slightly trailing the galactic bar in the center of the Milky Way. Nearby, pink regions represent star-forming nebulae, with the Orion Nebula being the closest one to Earth. Credit : ESA/Gaia/DPAC; Acknowledgement: Stefan Payne-Wardenaar At last, we can visualize what our galaxy looks like externally. This nearly-perfectly edge-on view presents a visualization of our Milky Way, as well as the nearby large and small Magellanic clouds. Thanks to Gaia data, we can construct visualizations of this, including the positions and darknesses of various dust lanes and spiral arms, to better accuracy than ever before. Credit : ESA/Gaia/DPAC; Acknowledgement: Stefan Payne-Wardenaar Both edge-on and face-on views can finally be reconstructed. This nearly perfectly face-on view of the Milky Way and the surrounding Magellanic clouds was constructed with Gaia data from its fourth (and penultimate) data release, creating the most accurate picture of our Milky Way as it would appear from the outside of all-time. Credit : ESA/Gaia/DPAC; Acknowledgement: Stefan Payne-Wardenaar Mostly Mute Monday tells an astronomical story in images, visuals, and no more than 200 words. This article Gaia delivers our first accurate, external view of the Milky Way is featured on Big Think .",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "2026 was the year overshooting the 1.5°C climate target became Plan A",
+"link": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-08T10:00:00+00:00",
+"summary": "\"Overshoot, peak, decline\" is the new mantra for emissions as the world struggles to keep the 1.5°C target alive Climate change Environment 2026 news review",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "Super El Niño will temporarily reduce the rate at which the planet is warming",
+"link": "https://www.newscientist.com/article/2602586-super-el-nino-will-reduce-the-rate-at-which-the-planet-is-warming/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-07T13:00:00+00:00",
+"summary": "While surface temperatures are hitting record levels, the rate at which Earth is accumulating heat is falling and might even briefly reverse Climate change Environment El Niño",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.popsci.com/science/do-reindeer-red-noses-real-life/": {
+"source": "Popular Science",
+"title": "Yes, reindeer really can have red noses",
+"link": "https://www.popsci.com/science/do-reindeer-red-noses-real-life/",
+"doi": "",
+"date": "2026-12-08T14:09:00+00:00",
+"summary": "Rudolph is real—kind of. The post Yes, reindeer really can have red noses appeared first on Popular Science . Science Animals Ask Us Anything Biology Climate Change Conservation Endangered Species Environment Wildlife",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.popsci.com/environment/stress-builds-muscle-in-rocks/": {
+"source": "Popular Science",
+"title": "Stress builds ‘muscle’…in rocks",
+"link": "https://www.popsci.com/environment/stress-builds-muscle-in-rocks/",
+"doi": "",
+"date": "2026-12-07T17:30:00+00:00",
+"summary": "Tiny cracks make stronger stones, but there is a limit. The post Stress builds ‘muscle’…in rocks appeared first on Popular Science . Environment Climate Change Science",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41586-026-11502-7": {
+"source": "Nature",
+"title": "Photochemical deconstruction of alkenes into alkylating reagents",
+"link": "https://www.nature.com/articles/s41586-026-11502-7",
+"doi": "10.1038/s41586-026-11502-7",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "Nature, Published online: 07 December 2026; doi:10.1038/s41586-026-11502-7 Photochemical deconstruction of alkenes into alkylating reagents",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/d41586-026-03731-7": {
+"source": "Nature",
+"title": "This climate scientist provided cool guidance amid record heat",
+"link": "https://www.nature.com/articles/d41586-026-03731-7",
+"doi": "10.1038/d41586-026-03731-7",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "Nature, Published online: 07 December 2026; doi:10.1038/d41586-026-03731-7 Samantha Burgess is part of Nature’s 10, a list of people who shaped science in 2026.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html": {
+"source": "Carbon Brief",
+"title": "Explainer: How climate change is affecting the Earth’s ‘carbon sinks’",
+"link": "https://interactive.carbonbrief.org/carbon-sinks-explainer/index.html",
+"doi": "",
+"date": "2026-12-08T13:41:41+00:00",
+"summary": "Every year, billions of tonnes of carbon move between the land, atmosphere and ocean in a set of processes called… The post Explainer: How climate change is affecting the Earth’s ‘carbon sinks’ appeared first on Carbon Brief . Uncategorized Amazon Amazon rainforest Carbon carbon sink forests ocean plants Soils",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41612-026-01606-2": {
+"source": "npj Climate and Atmospheric Science",
+"title": "High-latitude glacier response to climate change: Reconstruction since the 1950s and future projections for Scandinavia",
+"link": "https://www.nature.com/articles/s41612-026-01606-2",
+"doi": "10.1038/s41612-026-01606-2",
+"date": "2026-12-08T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 08 December 2026; doi:10.1038/s41612-026-01606-2 High-latitude glacier response to climate change: Reconstruction since the 1950s and future projections for Scandinavia",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41612-026-01609-z": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Prestorm ocean thermal structure modulates rainfall-associated subsurface heat redistribution during tropical cyclones",
+"link": "https://www.nature.com/articles/s41612-026-01609-z",
+"doi": "10.1038/s41612-026-01609-z",
+"date": "2026-12-08T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 08 December 2026; doi:10.1038/s41612-026-01609-z Prestorm ocean thermal structure modulates rainfall-associated subsurface heat redistribution during tropical cyclones",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41612-026-01597-0": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Morning photolysis of residual layer OVOCs drives chemical enhancement of next-day ozone under stagnant conditions",
+"link": "https://www.nature.com/articles/s41612-026-01597-0",
+"doi": "10.1038/s41612-026-01597-0",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 07 December 2026; doi:10.1038/s41612-026-01597-0 Morning photolysis of residual layer OVOCs drives chemical enhancement of next-day ozone under stagnant conditions",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41612-026-01588-1": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Unequal skies: revealing neighbourhood-scale PM 2.5 hotspots and their source-associated mitigation pathways",
+"link": "https://www.nature.com/articles/s41612-026-01588-1",
+"doi": "10.1038/s41612-026-01588-1",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 07 December 2026; doi:10.1038/s41612-026-01588-1 Unequal skies: revealing neighbourhood-scale PM 2.5 hotspots and their source-associated mitigation pathways",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41612-026-01598-z": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Exceptional North Atlantic warming together with El Niño set the record global temperatures in 2023–2024",
+"link": "https://www.nature.com/articles/s41612-026-01598-z",
+"doi": "10.1038/s41612-026-01598-z",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 07 December 2026; doi:10.1038/s41612-026-01598-z Exceptional North Atlantic warming together with El Niño set the record global temperatures in 2023–2024",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41558-026-02826-3": {
+"source": "Nature Climate Change",
+"title": "Soil life in climate crediting",
+"link": "https://www.nature.com/articles/s41558-026-02826-3",
+"doi": "10.1038/s41558-026-02826-3",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "Nature Climate Change, Published online: 07 December 2026; doi:10.1038/s41558-026-02826-3 Soil-carbon targets risk rewarding a measurable stock while neglecting the biodiversity and biological activity that sustain soil functions and resilience. Crediting should therefore link verified climate benefits to safeguards for the living soil.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026007983?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Multi-source Satellite Data Fusion for Dust Storms Using 4DEnVar and Data-Driven Error Correction",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026007983?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 8 December 2026 Source: Atmospheric Environment Author(s): Huanzhi Wang, Bin Chen",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S135223102600796X?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Amino acids in remote marine aerosols over the Southern Ocean",
+"link": "https://www.sciencedirect.com/science/article/pii/S135223102600796X?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 7 December 2026 Source: Atmospheric Environment Author(s): Kiyoshi Matsumoto, Hiroshi Kobayashi, Keiichiro Hara, Fumihisa Kobayashi, Masahiko Hayashi",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026007685?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "CHEMICAL CHARACTERIZATION OF PM 10 IN A TROPICAL MEGACITY: SEASONAL VARIATIONS AND ORGANIC MATTER CONTRIBUTIONS IN HO CHI MINH CITY, VIETNAM.",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026007685?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 7 December 2026 Source: Atmospheric Environment Author(s): Nguyen Thi Thanh Nhon, Pamela Dominutti, Jean-Luc Jaffrezo, Véronique Jacob, Vy Ngoc Thuy Dinh, Sophie Darfeuil, Rhabira Elazzouzi, Céline Voiron, Tran Anh Ngan, Tran Hoang Minh, To Thi Hien, Gaëlle Uzu",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026007673?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Influence of sampling frequency and duration on measurement accuracy of tailpipe dispersion by dynamic mode decomposition",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026007673?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 7 December 2026 Source: Atmospheric Environment Author(s): Mofan Qiu, Yidi Hou, Lei Yan, Chun-Ho Liu",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0021850226001898?dgcid=rss_sd_all": {
+"source": "Journal of Aerosol Science",
+"title": "Study on Aerosol Pool Scrubbing Characteristics with Two-Phase Mixture Level",
+"link": "https://www.sciencedirect.com/science/article/pii/S0021850226001898?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 8 December 2026 Source: Journal of Aerosol Science Author(s): Qiang Lv, Tingyu Xin, Yichen Chen, Jinghui Gao, Lili Tong, Xuewu Cao",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0021850226001904?dgcid=rss_sd_all": {
+"source": "Journal of Aerosol Science",
+"title": "Ammonium Nitrate Governs Hygroscopic Phase Transitions of Mixed Secondary Aerosol: Evidence from Online Particle Rebound Measurements",
+"link": "https://www.sciencedirect.com/science/article/pii/S0021850226001904?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 8 December 2026 Source: Journal of Aerosol Science Author(s): Ahsan Ali, Hyunah Lee, Jooyoong Lim, Muhammad Hamza Zaman, Ho-Jin Lim",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-habitable-periods-venus-early-short.html": {
+"source": "Phys.org – Planetary sciences",
+"title": "Any habitable periods on Venus would have been early and short-lived, new models suggest",
+"link": "https://phys.org/news/2026-12-habitable-periods-venus-early-short.html",
+"doi": "",
+"date": "2026-12-08T18:10:01+00:00",
+"summary": "It's hard to imagine Venus as habitable. Yet researchers have suggested that the now harsh planet may have experienced very different conditions at some point in its evolution. Now, a new study published in Nature Astronomy suggests that if Venus ever did have a habitable environment, it would have occurred very early in the planet's evolution and lasted only a short time due to interactions between its rotation and climate. Solar System",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-solar.html": {
+"source": "Phys.org – Planetary sciences",
+"title": "Sound waves may give solar wind its first burst of heat",
+"link": "https://phys.org/news/2026-12-solar.html",
+"doi": "",
+"date": "2026-12-07T15:20:01+00:00",
+"summary": "For more than 50 years, astronomers have wrestled with an enigma. Plasma streaming away from the sun's surface should get cooler as it moves through the corona, the outermost layer of the sun's atmosphere. Solar System",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17587-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Anthropogenic CO2 emissions in China constrained by OCO-2/3 XCO2 observations",
+"link": "https://doi.org/10.5194/acp-26-17587-2026",
+"doi": "10.5194/acp-26-17587-2026",
+"date": "2026-12-08T01:34:57+00:00",
+"summary": "Anthropogenic CO2 emissions in China constrained by OCO-2/3 XCO2 observations Shenpeng Qiu, Shuzhuang Feng, Fei Jiang, Chong Wei, Yusheng Shi, Mengwei Jia, Honglin Zhuang, Hengmao Wang, Yongguang Zhang, and Weimin Ju Atmos. Chem. Phys., 26, 17587–17604, https://doi.org/10.5194/acp-26-17587-2026, 2026 Satellite measurements and a model were used to estimate China's human-caused CO2 emissions in winter 2022–2023. National total was 16 % higher than previous estimates. The Beijing-Tianjin-Hebei region showed higher emissions due to winter heating, while the Yangtze River Delta showed lower emissions. Emission drops during the Spring Festival holiday were also captured. This work offers a reliable, independent way to monitor CO2 emissions and support climate policies.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17571-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Vertical structure and seasonal evolution of atmospheric oxidizing capacity across urban and rural regions: observational constraints from OH radical production pathways",
+"link": "https://doi.org/10.5194/acp-26-17571-2026",
+"doi": "10.5194/acp-26-17571-2026",
+"date": "2026-12-08T01:34:57+00:00",
+"summary": "Vertical structure and seasonal evolution of atmospheric oxidizing capacity across urban and rural regions: observational constraints from OH radical production pathways Tiliang Zou, Chengzhi Xing, Zhijian Tang, Yikai Li, Zhenyi Chen, Xiao Liang, Tianjun Du, Wei Tan, and Cheng Liu Atmos. Chem. Phys., 26, 17571–17586, https://doi.org/10.5194/acp-26-17571-2026, 2026 Boundary-layer \"relay oxidation\" revealed: HCHO/HONO drive OH 2.8 km (>74 %). Urban OH shifts spring HONO (4.43×10⁻⁴) to summer HCHO (5.22×10⁻⁴); rural stays HCHO-dominated (1.82×10⁻³). Summer urban HONO peaks ~2.4 km (~30.6 % OH, C=0.053 h⁻¹). Rural C(HONO) highest surface (0.1 h⁻¹), drops fast. Neglecting verticality underestimates O₃/SOA. High-altitude oxidation limits NOₓ control efficacy, demanding 3D strategies.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17445-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Effects of model grid spacing for warm conveyor belt (WCB) moisture transport into the upper troposphere and lower stratosphere (UTLS) – Part 2: Eulerian perspective",
+"link": "https://doi.org/10.5194/acp-26-17445-2026",
+"doi": "10.5194/acp-26-17445-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "Effects of model grid spacing for warm conveyor belt (WCB) moisture transport into the upper troposphere and lower stratosphere (UTLS) – Part 2: Eulerian perspective Cornelis Schwenk and Annette Miltenberger Atmos. Chem. Phys., 26, 17445–17470, https://doi.org/10.5194/acp-26-17445-2026, 2026 We examined how model resolution affects the moisture and cloud content of large weather systems that move warm, moist air into the upper troposphere. By comparing high- and low-resolution simulations, we found that models which can resolve convectively ascending air produce drier air and more outgoing longwave radiation. This shows that model grid-spacing impacts modeled upper-level moisture and Earth's radiative balance.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17421-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden",
+"link": "https://doi.org/10.5194/acp-26-17421-2026",
+"doi": "10.5194/acp-26-17421-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "Measurement report: Year-long spatially distributed ammonia measurements at poultry, pig and dairy farms in Sweden Sofie Hellsten, Sofie Petersson, Maddalena Tigli, Audric Vigier, Cristina Martin Hernandez, Åsa Hedmark, William J. Bealey, and Ågot K. Watne Atmos. Chem. Phys., 26, 17421–17444, https://doi.org/10.5194/acp-26-17421-2026, 2026 We measured ammonia in the air around three livestock farms in Sweden over one year to better understand how pollution spreads near its source. We found that levels drop quickly with distance but vary with temperature and farm activities such as manure spreading. These results show that local impacts can be stronger and more variable than often assumed, helping improve how air pollution from farming is assessed, regulated, and managed.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17471-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Global radiative forcing of stratospheric aerosols injected by the 2020 Australian extreme wildfire event",
+"link": "https://doi.org/10.5194/acp-26-17471-2026",
+"doi": "10.5194/acp-26-17471-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "Global radiative forcing of stratospheric aerosols injected by the 2020 Australian extreme wildfire event Raphaël Lebrun, Yevgeny Derimian, François Ravetta, Jérôme Bureau, and Sergey Khaykin Atmos. Chem. Phys., 26, 17471–17485, https://doi.org/10.5194/acp-26-17471-2026, 2026 Fueled by climate change, some recent extreme wildfires have been observed to inject unprecedented levels of aerosols in the stratosphere. Partly composed of carbon, these aerosols absorb solar light and change the energy balance of the atmosphere. Using observations and radiative modeling, we show the stratospheric aerosols from the 2020 Australian wildfire have warmed the atmosphere by 0.08 to 0.19 W m−2 globally over a year, as they tend to reduce the albedo effect of underlying clouds.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17547-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Altitude-dependent optical properties of the 2022 Hunga aerosols observed by Aeolus: new insights into the dispersion and sedimentation of stratospheric sulfates",
+"link": "https://doi.org/10.5194/acp-26-17547-2026",
+"doi": "10.5194/acp-26-17547-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "Altitude-dependent optical properties of the 2022 Hunga aerosols observed by Aeolus: new insights into the dispersion and sedimentation of stratospheric sulfates Dimitri Trapon, Holger Baars, Sebastian Bley, Albert Ansmann, Michael Rennie, Sergey Khaykin, and Michael Sicard Atmos. Chem. Phys., 26, 17547–17569, https://doi.org/10.5194/acp-26-17547-2026, 2026 The study presents observations of the 2022 Hunga stratospheric aerosols made by the European Space Agency’s Aeolus satellite in southern equatorial regions up to 30 km in altitude. The ultraviolet scattering properties of the volcanic particles are analysed in parallel with sulfate aerosol measurements from space. Vertical gradient and decreasing trends are shown over time as the plume sediments and disperses in branches with distinct latitudes and altitudes when circumnavigating the Earth.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17531-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "A 15 year climatology and trend study of tropospheric relative humidity and temperature over Switzerland based on Raman lidar measurements",
+"link": "https://doi.org/10.5194/acp-26-17531-2026",
+"doi": "10.5194/acp-26-17531-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "A 15 year climatology and trend study of tropospheric relative humidity and temperature over Switzerland based on Raman lidar measurements Vasura Jayaweera, Robert J. Sica, Giovanni Martucci, and Alexander Haefele Atmos. Chem. Phys., 26, 17531–17546, https://doi.org/10.5194/acp-26-17531-2026, 2026 Water vapor is the most important greenhouse gas, but how it behaves as the climate warms remains uncertain. Using 15 years of surface based remote sensing measurements over Switzerland, we established a climatology and trends of atmospheric temperature and relative humidity between 3 and 10 km above the ground. We found the atmosphere has warmed by about 1 to 3 degrees per decade, yet relative humidity has stayed roughly constant.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17513-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Structural divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024)",
+"link": "https://doi.org/10.5194/acp-26-17513-2026",
+"doi": "10.5194/acp-26-17513-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "Structural divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024) Zhaojun Tang, Zhe Jiang, Panpan Yang, Jiaqi Chen, Pingqing Fu, and Yanan Shen Atmos. Chem. Phys., 26, 17513–17529, https://doi.org/10.5194/acp-26-17513-2026, 2026 This study identifies a systematic divergence between satellite and surface CO observations across China, North America, and Europe (2015–2024). We show that this discrepancy originates from different sensitivities to local emissions vs. large-scale transport. These findings reveal that relying on a single observation platform can misrepresent the true state of atmospheric CO, highlighting the need for multi-platform approaches to robustly constrain CO emission changes.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.5194/acp-26-17487-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "What controls the trend in tropospheric carbon monoxide in the remote Southern Hemisphere (2008–2022)?",
+"link": "https://doi.org/10.5194/acp-26-17487-2026",
+"doi": "10.5194/acp-26-17487-2026",
+"date": "2026-12-07T01:34:57+00:00",
+"summary": "What controls the trend in tropospheric carbon monoxide in the remote Southern Hemisphere (2008–2022)? Clara M. Nussbaumer, Colette L. Heald, Teresa Campos, Eric A. Kort, Paul B. Krummel, Ray L. Langenfelds, Monica Madronich, Kathryn McKain, Gabrielle Pétron, Ann Stavert, and Steven C. Wofsy Atmos. Chem. Phys., 26, 17487–17512, https://doi.org/10.5194/acp-26-17487-2026, 2026 Changes in emissions and climate increasingly impact the remote Southern Hemisphere and we know little about the consequences for the atmospheric composition. We investigate if rapid increases in the greenhouse gas methane since 2008 have led to increases in carbon monoxide. A global model confirms this hypothesis and shows that enhanced emissions from plants and rising temperatures also contribute to the trend. Observations are inconsistent and highlight the need for more accurate measurements.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.3847/psj/aebb29": {
+"source": "The Planetary Science Journal",
+"title": "Salinity and Velocity Effects in Impact Mass Spectra of NaCl-rich Ocean World Ice Grains",
+"link": "https://iopscience.iop.org/article/10.3847/PSJ/aebb29",
+"doi": "10.3847/psj/aebb29",
+"date": "2026-12-08T00:00:00+00:00",
+"summary": "Icy moons harboring subsurface oceans are among the most compelling targets in the search for habitable environments beyond Earth. The utility of dust analyzers in the characterization of ice grains sourced from ocean worlds was convincingly demonstrated by the Cassini mission, yet interpreting these data remains challenging due to the scarcity of high-fidelity laboratory analogs reproducing hypervelocity sampling conditions. Here, we use a novel hypervelocity ice grain acceleration and impact ionization mass spectrometry method to examine compositional and velocity-related effects on the impact mass spectra of NaCl-rich ice grains at 0.01–1.0 M concentrations. Our measurements reproduce characteristic cluster sequences observed in impact mass spectra of salt-rich E ring particles sourced from the Enceladus plume, validating the experimental approach as an analog for spaceborne ice particle analysis. Cluster abundances exhibit opposing power-law scaling with increasing NaCl content, reflecting a transition from water-dominated to salt-dominated clustering regimes. Through these relationships, we demonstrate that cation impact mass spectra are sufficient to determine the salinity of NaCl-rich ice grains sampled from ocean worlds. Compositional relationships remain largely invariant across impact velocities of 2–4 km s−1, indicating that compositional variations dominate cluster speciation within this regime. Further studies extending to higher impact velocities will be required to identify the threshold at which impact velocity-related effects dominate cluster speciation for salt-rich ice grains. Our results further show that impact mass spectra of NaCl-rich ice grains contain much simpler cluster distributions than previously predicted, reducing the potential for spectral overlap of mass lines from the sample matrix with other entrained chemical species and thus enabling more robust and less ambiguous identification. These results underscore the value of high-fidelity laboratory measurements for interpreting impact mass spectra of ice grains collected by spaceborne dust analyzers.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.3847/psj/aec2e2": {
+"source": "The Planetary Science Journal",
+"title": "Fluorescence Modeling of the Dinitrogen Cation 14N 2 ...",
+"link": "https://iopscience.iop.org/article/10.3847/PSJ/aec2e2",
+"doi": "10.3847/psj/aec2e2",
+"date": "2026-12-08T00:00:00+00:00",
+"summary": "Several cometary volatiles, such as N2, O2, and CO2, are difficult to observe directly, owing to nonexistent dipole moments, unfavorable atmospheric observing windows, or limited abundances. In some cases, the cationic forms of these molecules, emitting primarily in the ultraviolet (UV), have enabled proxy measurements of bulk volatiles. The First Negative (B –X ) (0,0) band of N around 390 nm has historically acted as a proxy measure of N2. When combined with observations of CO+, these cations provide a unique diagnostic of the N2/CO abundance ratio. We report here a coordinated effort to fully characterize the spectral emission of 14N in cometary atmospheres. Quantum chemical methods are used to supplement existing fundamental molecular data—rovibrational constants and Einstein A coefficients—to fully characterize the UV, optical, and near-infrared emission of N . These data are utilized in a new time-averaged fluorescence modeling approach, motivated by existing chemical reaction networks, that agrees well with existing literature and observations of C/2016 R2 (PanSTARRS). This model provides the first reported fluorescence efficiencies of the near-infrared Meinel (A2Πu–X ) bands for cometary comae. Including both higher vibrational and electronic states leads to reductions in the First Negative (0,0) band luminosity of 13% and implies an increase in established N2/CO abundances. The computed fluorescence efficiencies are distributed through Zenodo on a grid of heliocentric velocities and can be scaled to larger heliocentric distances by a factor of .",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.3847/psj/aebbba": {
+"source": "The Planetary Science Journal",
+"title": "The Rocky Planet Picture Show: Implementation of Surface Reflection and Emission in POSEIDON with Application to and Interpretation of JWST Data",
+"link": "https://iopscience.iop.org/article/10.3847/PSJ/aebbba",
+"doi": "10.3847/psj/aebbba",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "The surface characterization of rocky exoplanets via emission spectroscopy represents a frontier of current (JWST) and future Habitable Worlds Observatory (HWO) observational efforts. Here, we implement new features in the open-source retrieval code POSEIDON (v1.4) to fully account for an emitting and reflecting planetary surface and an overlying absorbing and scattering atmosphere. We show that realistic rocky surfaces (with wavelength-dependent albedos derived from laboratory measurements) affect emission spectra by imparting mid-infrared diagnostic absorption features, imprinting pseudo-features due to atmospheric transparency windows, and flipping absorption features to emission via surface–atmosphere interface pseudo-temperature inversions. We demonstrate that current JWST spectral data can tentatively distinguish between tenuous (i.e., retrieved low surface pressures consistent with a bare-rock scenario, ≤1 bar) and thick (i.e., retrieved high surface pressures, ≥0.1 bar) atmospheres by performing atmosphere + surface retrievals on published JWST emission data of the rocky worlds TOI-1685b (log Psurf < 0.47) and 55 Cancri e (log Psurf = −0.78 ). We then explore JWST MIRI LRS’s capability to constrain surface geology of rocky worlds, finding that with sufficient signal-to-noise ratio (SNR) retrievals can distinguish between granite-like and basaltic surfaces for synthetic datasets. Finally, we provide an open-source database of lab-derived surface albedos (in the form of directional-hemispherical reflectances), organized by geologic classification and include supplemental tables developed to foster future collaboration between geology and exoplanet science. Our atmosphere + surface retrieval technique provides a pathway to probe geologic processes on rocky exoplanets, showing that upcoming JWST data for terrestrial worlds will enable a deeper exploration of rocky surfaces beyond our solar system.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-image-nasa-roman-captures-galaxy.html": {
+"source": "Phys.org – Astronomy",
+"title": "In single new image, NASA's Roman captures galaxy in flux",
+"link": "https://phys.org/news/2026-12-image-nasa-roman-captures-galaxy.html",
+"doi": "",
+"date": "2026-12-08T23:20:06+00:00",
+"summary": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood. In one of its first images released Monday, a single field-of-view \"snapshot,\" NASA's Nancy Grace Roman Space Telescope captures the full extent of the galaxy Fornax A, from its faint, extended streams of stars to its bright, dusty core. Galaxies & Cosmology",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-space-junk-lasers-high-altitude.html": {
+"source": "Phys.org – Astronomy",
+"title": "Shooting space junk with lasers from high-altitude balloons",
+"link": "https://phys.org/news/2026-12-space-junk-lasers-high-altitude.html",
+"doi": "",
+"date": "2026-12-08T22:10:01+00:00",
+"summary": "We've talked plenty of times about the dangers of space debris, and that problem is continuing to get worse as we launch more and more payloads into orbit. But the details matter, and while there are plenty of plans for dealing with the larger pieces of junk, like spent rocket fairings, dealing with smaller pieces comes with its own challenges. A new paper by F. Ruiz Vincueria and his co-authors, posted as a preprint on arXiv, describes a project called STRATOLASER, which is essentially exactly as advertised in the name—a giant laser in the stratosphere. Space Exploration",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html": {
+"source": "Phys.org – Astronomy",
+"title": "MeerKAT maps the Milky Way's heart and finds new pulsars",
+"link": "https://phys.org/news/2026-12-meerkat-milky-heart-pulsars.html",
+"doi": "",
+"date": "2026-12-08T15:40:07+00:00",
+"summary": "The center of the Milky Way is a place of extremes: some 27,000 light-years away from Earth, it hosts the supermassive black hole Sagittarius A*, dense star clusters, molecular clouds and strong magnetic fields, all close together. Because dense dust blocks the view of optical telescopes, this region is one of the most important targets of radio astronomy. At the same time, the complex structure of the area makes it one of the most challenging regions to observe. Galaxies & Cosmology",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-astronomers-refine-fast-radio-energy.html": {
+"source": "Phys.org – Astronomy",
+"title": "Astronomers refine estimates of how often fast radio bursts occur and how much energy they release",
+"link": "https://phys.org/news/2026-12-astronomers-refine-fast-radio-energy.html",
+"doi": "",
+"date": "2026-12-08T03:20:04+00:00",
+"summary": "Deep in the cosmos, something like lightning flashes past: a burst lasting only a few milliseconds, yet releasing in that instant as much energy as the sun pours out over hours or even years (estimated as isotropic-equivalent emission). These are fast radio bursts (FRBs). Since the first event was discovered in 2007, astronomers have recorded thousands of sources and more than 10,000 bursts, yet many questions remain about how they form and how they radiate. Galaxies & Cosmology",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html": {
+"source": "Phys.org – Astronomy",
+"title": "Webb finds signs that hot Jupiters swallowed asteroid-like debris as they formed",
+"link": "https://phys.org/news/2026-12-webb-hot-jupiters-swallowed-asteroid.html",
+"doi": "",
+"date": "2026-12-07T08:00:02+00:00",
+"summary": "\"Hot Jupiters\"—massive exoplanets that orbit their stars at really short distances—pose something of a challenge for models of planet formation. Planets form within a protoplanetary disk of gas and dust that surrounds the young star. Dust within the disk clumps, forming larger and larger structures and, eventually, rocky objects similar in size to our Earth. Exoplanets & Astrobiology",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth": {
+"source": "Universe Today",
+"title": "Shenzhou-23 Crew Returns Safely to Earth",
+"link": "https://www.universetoday.com/articles/shenzhou-23-crew-returns-safely-to-earth",
+"doi": "",
+"date": "2026-12-08T22:47:57+00:00",
+"summary": "The Shenzhou-23 return capsule, carrying Chinese astronauts Zhang Zhiyuan and Li Jiaying and Pakistani astronaut Muhammad Zeeshan Ali, reentered Earth's atmosphere on Nov. 30th, 2026. Medical personnel confirmed that the three astronauts were in good physical condition.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.universetoday.com/articles/shooting-space-junk-with-lasers-from-high-altitude-balloons": {
+"source": "Universe Today",
+"title": "Shooting Space Junk With Lasers From High-Altitude Balloons",
+"link": "https://www.universetoday.com/articles/shooting-space-junk-with-lasers-from-high-altitude-balloons",
+"doi": "",
+"date": "2026-12-08T16:51:08+00:00",
+"summary": "We’ve talked plenty of times about the dangers of space debris, and that problem is continuing to get worse as we launch more and more payloads into orbit. But the details matter, and while there are plenty of plans for dealing with the larger pieces of junk, like spent rocket fairings, dealing with smaller pieces comes with its own challenges. A new paper, released as a preprint on arXiv from F. Ruiz Vincueria and his co-authors, describes a project called STRATOLASER, which is essentially exactly as advertised in the name – a giant laser in the stratosphere.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data": {
+"source": "Universe Today",
+"title": "Taming the Chaos in Low-Earth Orbit With Better Data",
+"link": "https://www.universetoday.com/articles/taming-the-chaos-in-low-earth-orbit-with-better-data",
+"doi": "",
+"date": "2026-12-07T16:50:20+00:00",
+"summary": "Researchers working with data from the ESA's Swarm satellites reveal how three different types of geomagnetic storm affect Earth’s upper atmosphere. Each type injects heat into the atmosphere, creating drag for satellites. Each type has different characteristics, and understanding them helps protect the satellite fleet.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1038/s41550-026-03020-3": {
+"source": "Nature Astronomy",
+"title": "No recent long-lived habitable states on Venus due to spin–climate interaction",
+"link": "https://www.nature.com/articles/s41550-026-03020-3",
+"doi": "10.1038/s41550-026-03020-3",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "Nature Astronomy, Published online: 07 December 2026; doi:10.1038/s41550-026-03020-3 Coupled spin–climate simulations suggest that Venus could not have remained habitable for long because its atmosphere would accelerate the planet’s rotation and weaken the protective cloud cover needed to maintain a habitable climate.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"url:https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites": {
+"source": "Space.com",
+"title": "Pollution and collision risks: Opponents look to overturn approval of 1 million SpaceX data-center satellites",
+"link": "https://www.space.com/space-exploration/satellites/pollution-and-collision-risks-opponents-look-to-overturn-approval-of-1-million-spacex-data-center-satellites",
+"doi": "",
+"date": "2026-12-07T13:00:00+00:00",
+"summary": "Opponents in the U.S. and abroad are looking for ways to overturn the Federal Communications Commission's decision to grant SpaceX a license to deploy one million orbital data centers. Satellites Space Exploration",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aee1951": {
+"source": "Science Advances",
+"title": "Super-resolution optical near-field electron microscopy for biology and materials science",
+"link": "https://doi.org/10.1126/sciadv.aee1951",
+"doi": "10.1126/sciadv.aee1951",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Microscopy has been key to tremendous advances in science, technology, and medicine, revealing structure and dynamics across time and length scales. However, combining high spatial and temporal resolution in a noninvasive, label-free imaging technique remains a central challenge in microscopy. Here, we introduce optical near-field electron microscopy (ONEM), a method that converts optical near-field intensity patterns into photoelectron emission, enabling nanometer-scale imaging using low-energy electron microscopy. ONEM achieves 31-nanometer spatial resolution on a nanofabricated structure and subsecond temporal resolution upon imaging dynamic processes without exposing the sample to electrons, thus preserving structural and functional integrity. We demonstrate ONEM across three distinct domains: imaging polarization-dependent plasmon modes in metal nanostructures, visualizing live Escherichia coli in liquid with orientation-resolved contrast in three dimensions, and capturing real-time electrodeposition of copper nanoclusters from solution. These results establish ONEM as a versatile platform for damage-free super-resolution imaging of interface dynamics in both vacuum and liquid, with broad implications for biology, electrochemistry, and nanophotonics.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aeg4021": {
+"source": "Science Advances",
+"title": "A reversible surface engineering strategy for converting biomass into strong and tough structural materials",
+"link": "https://doi.org/10.1126/sciadv.aeg4021",
+"doi": "10.1126/sciadv.aeg4021",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Petroleum-based plastics are widely used, but their fossil dependence and environmental burdens remain a major challenge. Lignocellulose nanofibrils (LCNFs) are ideal building blocks for strong and tough structural materials; however, the highly charged, strongly hydrated fibrils are hard to dewater, creating a long-standing trade-off between efficient nanofibrillation and rapid densification. We develop a reversible surface engineering strategy resolving this contradiction, enabling rapid upcycling of wood waste into dense lignocellulosic structural materials (LCSM). Esterification with maleic anhydride introduces temporary carboxyl groups that facilitate deconstruction into LCNFs, and alkaline saponification restores hydroxyl-rich surfaces, enabling fast dewatering before hot-press densification. LCSM features a laminated architecture and plastic-competitive mechanical performance, including high tensile strength, flexural strength, shore hardness, and fracture toughness. LCSM also exhibits superior thermal stability, flame retardancy, recyclability, biodegradability, and reduced environmental impact compared with common plastics. This work provides a general and scalable route for manufacturing sustainable, high-performance structural materials from lignocellulosic biomass.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aeh8250": {
+"source": "Science Advances",
+"title": "Dopamine D2 autoreceptors gate cocaine abuse vulnerability with discriminative marker of risk",
+"link": "https://doi.org/10.1126/sciadv.aeh8250",
+"doi": "10.1126/sciadv.aeh8250",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "A defining feature of substance use disorder is that repeated drug use does not always lead to addiction, motivating the search for biomarkers of vulnerability. Reduced striatal dopamine D2/3 receptor availability is a robust positron emission tomography correlate of problematic stimulant use, but the signal may reflect high endogenous dopamine level, and it conflates presynaptic D2 autoreceptors on dopamine axons with postsynaptic D2/3 heteroreceptors on striatal projection neurons. We dissociated these contributions using cell type–specific Drd2 haploinsufficiency in dopamine neurons (autoD2KD), D2-expressing medium spiny neurons (MSN-D2KD), or both. Autoreceptor haploinsufficiency (autoD2KD) weakened presynaptic control of dopamine release, enhanced phasic gain, and prolonged cocaine-evoked dopamine elevations. This was accompanied by a hyperexploratory trait and altered cocaine adaptation. Specifically, autoD2KD mice showed greater cocaine-seeking behavior, despite intact responses to sucrose reward and punishment. Although all genotypes showed graded reductions in striatal D2/3 binding, D1-like compensations diverged, resulting in different D1:D2/3 ratio in the striatum. The clinical implication is that striatal D1 density and D1:D2/3 balance may emerge as critical biomarkers for distinguishing cell type–specific D2 reductions relevant to addiction vulnerability.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aei4001": {
+"source": "Science Advances",
+"title": "Hydrothermally durable and reactivatable adhesive networks from unfractionated lignocellulosic biomass",
+"link": "https://doi.org/10.1126/sciadv.aei4001",
+"doi": "10.1126/sciadv.aei4001",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Formaldehyde-based adhesives underpin modern wood and bamboo manufacturing but remain difficult to reconcile with low-emission, low-carbon, and circular production. Bio-based alternatives are attractive, yet they commonly face a trade-off between hydrothermal durability and reprocessability. Here, using bamboo as a representative feedstock, we show that unfractionated lignocellulosic biomass can be converted directly into a hydrothermally durable yet water-reactivatable adhesive through a pretreatment–oxidation–amination strategy that activates the major lignocellulosic components without prior polymer fractionation. During hot pressing, the activated biomass forms a multicomponent network stabilized by aldehyde–amine-associated covalent interactions, extensive hydrogen bonding, lignin-associated interactions, and physical interfacial consolidation. The resulting adhesive achieves strong bonding on both wood and bamboo, reaching a dry bonding strength of 4.31 MPa on bamboo and retaining 0.84 MPa after stringent boiling–drying–boiling aging. Notably, cured adhesive can be mechanically fragmented, water-activated, and re-hot-pressed to recover substantial dry, wet, and boiling-water bonding performance. Stress-relaxation, spectroscopic, and water-extraction analyses indicate that this recovery arises predominantly from water-assisted reorganization and hot-press reconsolidation of an established network rather than from continued curing or readily water-extractable species. This state-dependent response enables the consolidated network to resist hydrothermal disruption while allowing reactivation after fragmentation. The adhesive further exhibits a cradle-to-gate carbon footprint of 0.56 kg CO 2 -eq kg −1 and an ultralow formaldehyde emission of 0.004 mg m −3 from bonded plywood. These results establish a whole-biomass strategy for designing durable yet reprocessable adhesive networks directly from heterogeneous lignocellulosic feedstocks.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aej1637": {
+"source": "Science Advances",
+"title": "Confined charge diffusion in lead-free perovskite heterojunction for high-resolution helical CT imaging",
+"link": "https://doi.org/10.1126/sciadv.aej1637",
+"doi": "10.1126/sciadv.aej1637",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "The direct-type perovskite computed tomography (CT) detector offers a feasible solution to overcome the inherent limitations of traditional scintillators. However, large charge spreading in thick absorbers can cause interpixel cross-talk and reduce image resolution. Moreover, current perovskite X-ray detectors are primarily based on lead-containing compositions, raising environmental and biocompatibility concerns. Here, we report a lead-free perovskite CT detector based on a gradient heterojunction (GHJ). The graded junction supports through-thickness charge collection, while its high operating electric field reduces lateral charge-cloud broadening. When integrated onto a 256 × 256 thin-film transistor (TFT) array, this system achieves a spatial resolution of 118 lp/cm at a modulation transfer function (MTF) = 0.1 and resolves 5% density difference in axial CT. Furthermore, the shared elemental composition of the GHJ suppresses disordered ion migration, enhancing operational stability. We further demonstrate high-resolution helical CT using a perovskite direct-conversion detector, successfully reconstructing a large object and resolving its complex internal structure.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aej7778": {
+"source": "Science Advances",
+"title": "Ultrasound-controlled nanohybrid probiotic alleviates T cell exhaustion and metabolic dysfunction for synergistic immunotherapy",
+"link": "https://doi.org/10.1126/sciadv.aej7778",
+"doi": "10.1126/sciadv.aej7778",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "T cell exhaustion and metabolic suppression within the tumor microenvironment greatly impair the efficacy of cancer immunotherapy. Herein, we developed an ultrasound-responsive nanohybrid probiotic (M/L-EcN) featuring ultrasound-mediated dual spatiotemporal control for synergistic immune regulation. Upon external acoustic stimulation, M/L-EcN promoted P tcl42 -dependent l -arginine biosynthesis to enhance CD8 + T cell metabolic fitness. Ultrasound also activated its surface-tethered nanoparticles to locally release Tim-3 inhibitors, blocking the Tim-3/T cell receptor /signal transducers and activators of transcription 5 axis and alleviating T cell exhaustion. In vitro, M/L-EcN increased intracellular adenosine 5′-triphosphate content in sorted CD8 + T cells, increased the CD8 + T cell proportion, and reduced exhaustion-associated markers. We further developed multimodal strategies for therapeutic delivery. Microneedle-delivered M/L-EcN@MN combined with adoptive T cell transfer significantly suppresses B16 melanoma growth, and this system also exerts synergistic antitumor effects with anti–PD-L1 therapy in 4T1 breast cancer models. In azoxymethane/dextran sulfate sodium–induced colorectal cancer models, orally administered enteric-coated M/L-EcN@Cap mitigated intestinal inflammation, reshaped gut microbiota and transcriptomes, enhanced antitumor immunity, and reduced tumor incidence. Overall, this M/L-EcN system serves as a robust platform for multimodal precision cancer treatment.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aek2611": {
+"source": "Science Advances",
+"title": "Molecular heterogeneity of the transition zone defines cilia states in mammalian multiciliated cells",
+"link": "https://doi.org/10.1126/sciadv.aek2611",
+"doi": "10.1126/sciadv.aek2611",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Cilia are conserved organelles with essential sensory and motile functions. The transition zone (TZ) at the cilia base acts as a diffusion barrier and structurally connects the basal body to the axoneme. How TZs accommodate diverse ciliary functions remains unclear. Here, we combine expansion microscopy, stimulated emission depletion microscopy, and in situ cryo–electron tomography to map the molecular signatures of TZ in four types of mammalian multiciliated cells (MCCs) in situ. Our data reveal that peripheral TZ filter proteins are broadly expressed. Contrary to expectations, the microtubule-associated TZ components differ between sensory and motile MCCs. Motile cilia TZs feature a distinct inner scaffold, the microtubule inner protein CAPSL, as well as the TZ linker ECT2L. In contrast, sensory cilia lack these components and exhibit an expanded CEP131 region at the cilia base. Collectively, our findings establish the ciliary TZ as an intrinsically heterogeneous scaffold and directly link its architecture to tissue-specific cilia functions and the pleiotropic manifestations of ciliopathies.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aed2225": {
+"source": "Science Advances",
+"title": "Intrinsically rigid polymeric membranes enhance crude oil fractionation",
+"link": "https://doi.org/10.1126/sciadv.aed2225",
+"doi": "10.1126/sciadv.aed2225",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Compared to conventional thermal distillation, fractionation of crude oils using membranes presents a transformative, energy-saving alternative. Developing ultra-rigid membranes capable of sustaining continuous and efficient fractionation of crude oil is essential for advancing this transformation. Here, we report a liquid microenvironment-confined strategy that directs the in situ growth of rigid, traditionally unprocessable polymers within nanoscale liquid domains on porous polymeric supports, enabling the formation of continuous nanomembranes. The robust 3D framework interlocked by rigid ─C≡C─ bonds endows these nanomembranes with exceptional structural stability and precise molecular separation capabilities, exhibiting consistent molecular weight cutoff range in diverse organic mixtures. Further, when processing real crude oils, they demonstrate a threefold increase in permeance and a 10- to 20-fold increase in light hydrocarbon yield compared to state-of-the-art membranes, while maintaining ∼90% permeate purity with no notable selectivity decline. This superior membrane performance represents a substantial advancement toward sustainable crude oil processing, decreasing energy consumption, and minimizing carbon emissions.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1126/sciadv.aeh6184": {
+"source": "Science Advances",
+"title": "Paleoproterozoic continental breakup triggered REE-rich Mt. Weld carbonatite magmatism",
+"link": "https://doi.org/10.1126/sciadv.aeh6184",
+"doi": "10.1126/sciadv.aeh6184",
+"date": "2026-12-04T00:00:00+00:00",
+"summary": "Carbonatites host most of the world’s rare earth elements (REE), critical for net-zero emission goals. However, the geodynamic controls on carbonatite magmatism, in particular the rare known complexes of Paleoproterozoic age, remain debated. In this study, high-precision baddeleyite geochronology of the REE-mineralized Mt. Weld carbonatite (Yilgarn Craton) dates emplacement at 2074.7 ± 0.3 million years ago. Paleomagnetic data from the Mt. Weld carbonatite fill a gap in the Yilgarn craton record and indicate that the Yilgarn and Kaapvaal cratons were drifting apart during the carbonatite magmatism. Combined, geochronologic and paleogeographic data preclude a genetic link between the plume responsible for the Bushveld LIP (large igneous province) and the Mt. Weld carbonatite magmatism. Instead, our study suggests that continental breakup generated convective mantle instabilities that triggered partial melting, resulting in carbonatite magmatism channeled along transcrustal shear zones. This establishes that regional structures relatively far from the rifting system can facilitate carbonatite emplacement.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1073/pnas.2600851123": {
+"source": "PNAS",
+"title": "Half of atoll land becomes unsafe under half a meter of sea level rise due to wave-driven flooding",
+"link": "https://doi.org/10.1073/pnas.2600851123",
+"doi": "10.1073/pnas.2600851123",
+"date": "2026-12-07T00:00:00+00:00",
+"summary": "Small Island Developing States (SIDS), including low-lying atolls, are particularly vulnerable to the impacts of climate change. For 162 atolls across 12 SIDS nations, we here combine regional sea level rise (SLR) projections, a wave runup meta-process model, and a coastal digital elevation model to assess three types of coastal exposure, namely permanent SLR-driven inundation, chronic wave-driven flooding, and episodic wave-driven flooding under extreme sea levels. We find that exposure to wave-driven flooding increases more than twice as fast as exposure to permanent SLR-driven inundation alone, underscoring the importance of resolving wave contributions to total water levels in atoll exposure assessments. By 2100 and under emissions reflecting current climate policies (SSP2-4.5) and very low emissions consistent with the Paris Agreement (SSP1-1.9), 45% and 35%, respectively, of atoll land currently unexposed to episodic wave-driven flooding and permanent SLR-driven inundation (hereafter “safe land”) would be lost relative to the 1995–2014 baseline period. We find that for each cm in global mean SLR, approximately 1% of safe atoll land would be lost relative to 1995–2014, a linear relationship that holds until approximately half of all safe land has been lost. Our results demonstrate that even under ambitious emissions mitigation, a substantial fraction of currently safe atoll land will be lost before the end of this century, with profound implications for the long-term habitability of atoll islands. Near-term emissions reductions can meaningfully reduce the pace and magnitude of these losses, particularly beyond 2100.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1073/pnas.2628740123": {
+"source": "PNAS",
+"title": "Increased US tropical cyclone risk in the wake of a “super” El Niño event",
+"link": "https://doi.org/10.1073/pnas.2628740123",
+"doi": "10.1073/pnas.2628740123",
+"date": "2026-12-08T00:00:00+00:00",
+"summary": "The El Niño-Southern Oscillation (ENSO) is among the most influential modes of climate variability on Earth, dramatically reshaping global weather patterns. It is therefore a driver of regional extremes and has been recognized as a key risk predictor for a wide range of natural hazards, from drought to wildfire to extreme rainfall. Considerable attention has been paid to the role El Niño plays in suppressing same-season North Atlantic hurricane activity, but relationships at longer lead times have been less studied despite substantial preparedness and planning implications. In June 2026, forecasts indicate a high likelihood of an exceptionally strong El Niño event by boreal autumn, offering a rare opportunity to deliver new insights regarding multiyear hurricane risk with near real-time relevance. Here, we report findings drawn from a tropical cyclone probabilistic event set conditioned by large ensemble climate model simulations (CESM2-LENS). We find that strong El Niño events more than double the baseline likelihood (+120%) of La Niña conditions in the subsequent year and are therefore a year-ahead indicator of increased United States hurricane risk. Based on June 2026 operational ENSO forecasts, we further find that US major hurricane landfall risk in 2027 may be considerably higher than baseline (+23%), following decreased risk in 2026 (−28%) owing to El Niño. These are actionable findings across both public and private sectors, which have expressed growing interest in physically grounded, multiyear risk estimates to inform timely decisions.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1073/pnas.2629795123": {
+"source": "PNAS",
+"title": "Quantifying AI data center nitrogen oxide (NO x ) emissions from space",
+"link": "https://doi.org/10.1073/pnas.2629795123",
+"doi": "10.1073/pnas.2629795123",
+"date": "2026-12-08T00:00:00+00:00",
+"summary": "AI data center power demand is spurring rapid deployment of on- and near-site natural gas turbines. The resulting nitrogen oxide (NO x ) pollution is a growing concern but has not previously been quantified with atmospheric observations. Here we demonstrate space-based detection and quantification of NO x emissions from the SpaceXAI Colossus 2 power plant in Southaven, Mississippi. Using observations from the geostationary Tropospheric Emissions: Monitoring of Pollution (TEMPO) satellite instrument, we detect a strong increase in local mean NO2 column concentrations after the plant began operations in late 2025. We then use TEMPO to estimate two-week-average NO x source rates from August 2025 to August 2026, calibrating against continuous emission monitoring system data from US power plants. TEMPO first detected NO x emissions in December 2025 at 530 ± 220 kg h −1 . We find that emissions increased through August 2026, averaging 870 ± 165 kg h −1 after February 2026, roughly 19 ± 4 times higher than expected from the facility’s March 2026 permit for 41 turbines operating under best available control technology requirements (∼47 kg h −1 ). Emissions at the expected level would be undetectable by our TEMPO analysis.",
+"first_seen": "2026-12-09T05:42:26.827963+00:00"
+},
+"doi:10.1016/j.jaerosci.2026.106923": {
+"source": "Journal of Aerosol Science",
+"title": "Personal Exposure to Diesel Particulate Matter and Its Associations with Atherogenic Biomarkers and Oxidative DNA Damage: A Study at a Heavy-duty Vehicle Testing Center Jakarta, Indonesia",
+"link": "https://doi.org/10.1016/j.jaerosci.2026.106923",
+"doi": "10.1016/j.jaerosci.2026.106923",
+"date": "2026-12-01T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-09T05:42:34.611430+00:00"
+},
+"doi:10.1016/j.jaerosci.2026.106930": {
+"source": "Journal of Aerosol Science",
+"title": "Study on Aerosol Pool Scrubbing Characteristics with Two-Phase Mixture Level",
+"link": "https://doi.org/10.1016/j.jaerosci.2026.106930",
+"doi": "10.1016/j.jaerosci.2026.106930",
+"date": "2026-12-01T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-09T05:42:34.611430+00:00"
+},
+"doi:10.1016/j.jaerosci.2026.106931": {
+"source": "Journal of Aerosol Science",
+"title": "Ammonium Nitrate Governs Hygroscopic Phase Transitions of Mixed Secondary Aerosol: Evidence from Online Particle Rebound Measurements",
+"link": "https://doi.org/10.1016/j.jaerosci.2026.106931",
+"doi": "10.1016/j.jaerosci.2026.106931",
+"date": "2026-12-01T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-09T05:42:34.611430+00:00"
 }
 }
