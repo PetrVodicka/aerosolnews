@@ -18329,7 +18329,7 @@
 "link": "https://www.newscientist.com/article/2604536-will-new-incentives-finally-force-oil-and-gas-producers-to-plug-methane-leaks/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
 "doi": "",
 "date": "2026-12-14T18:12:33+00:00",
-"summary": "Methane is responsible for about a third of global warming, but proposals backed by King Charles aim to put a premium on fossil fuels produced without leaking the powerful greenhouse gas Climate change Environment",
+"summary": "Methane is responsible for about a third of global warming, but proposals backed by King Charles III aim to put a premium on fossil fuels produced without leaking the powerful greenhouse gas Climate change Environment",
 "first_seen": "2026-12-15T05:50:50.501648+00:00"
 },
 "url:https://www.newscientist.com/article/2600325-kim-stanley-robinson-on-antarcticas-crucial-role-this-century/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
@@ -18464,7 +18464,7 @@
 "link": "https://www.nature.com/articles/s41467-026-80386-y",
 "doi": "10.1038/s41467-026-80386-y",
 "date": "2026-12-15T00:00:00+00:00",
-"summary": "Nature Communications, Published online: 15 December 2026; doi:10.1038/s41467-026-80386-y Light-use efficiency represents the capacity of plants to convert light into organic matter, yet its global variation remains unclear. Using data from 510 flux sites, this study suggests that light interception capacity drives much of the large global variation in light-use efficiency.",
+"summary": "Abstract Ecosystem light use efficiency (LUE) is a critical determinant of carbon sequestration, but its spatial variability and drivers remain poorly constrained. Here, we provide a global quantification of the biogeographical controls of LUE, focusing on three principal variants: maximum, incident, and actual LUE. Using 510 eddy-covariance sites across biomes, we demonstrate that they range from 0.55-4.84, 0.07-1.24, and 0.44-2.54 gC MJ⁻¹, respectively. Maximum and incident LUE peak in the tropics, while actual LUE maximizes in subtropical and temperate croplands. Light and interception capacity—represented by diffuse radiation fraction, leaf chlorophyll content, and canopy structure captures 70-83% of variations, contrary to prior hydrothermal controls. Crucially, maximum and incident LUE varied across climatic gradients, whereas actual LUE showed less climatic sensitivity. Maximum LUE was dependent on canopy physiology, while incident and actual LUE were synergistically regulated by canopy structure and physiology. Notably, we identify trade-offs between maximum LUE and growing season length, and between actual LUE and vegetation density, consistent with Eco-evolutionary Optimality principles: ecosystems compensate for shorter seasons or fewer leaves by enhancing LUE. Our findings reveal how environmental adaptations shape LUE and underscore the importance of incorporating LUE dynamics into LUE-based models to improve projections of the terrestrial carbon cycle.",
 "first_seen": "2026-12-15T05:50:50.501648+00:00"
 },
 "doi:10.5194/acp-26-17861-2026": {
@@ -18520,5 +18520,968 @@
 "date": "2026-12-13T11:00:00+00:00",
 "summary": "Simulations suggest that PDS 70, a young star 370 light-years away, may offer a glimpse of what our solar system looked like as its planets formed. Exoplanets Astronomy",
 "first_seen": "2026-12-15T05:50:50.501648+00:00"
+},
+"url:https://phys.org/news/2026-12-river-coincide-europe.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Heat waves and low river flows increasingly coincide across parts of Europe",
+"link": "https://phys.org/news/2026-12-river-coincide-europe.html",
+"doi": "",
+"date": "2026-12-16T20:20:11+00:00",
+"summary": "Hot summers and low water levels in rivers are becoming increasingly common in Europe, as last summer also demonstrated. A study by researchers at the Climate Service Center Germany (GERICS), an institution of the Helmholtz-Zentrum Hereon, now shows that compound extreme events occur more frequently today, last longer, are more intense, and affect larger areas than in the past. In particular, Central and Eastern Europe are affected. The findings were recently published in the journal Communications Earth & Environment. Weather & Climate",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-deep-ocean-began-oxygenating-million.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Deep ocean began oxygenating 600 million years ago, ancient seafloor rocks reveal",
+"link": "https://phys.org/news/2026-12-deep-ocean-began-oxygenating-million.html",
+"doi": "",
+"date": "2026-12-16T20:00:06+00:00",
+"summary": "Deep-ocean oxygenation began around 600 million years ago, tracking a rise in atmospheric oxygen, according to a study published in PNAS on Dec. 14. Oceanography",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html": {
+"source": "Phys.org – Earth sciences",
+"title": "Bubble breakthrough: Solution to cold water pollution will help protect fish populations",
+"link": "https://phys.org/news/2026-12-breakthrough-solution-cold-pollution-fish.html",
+"doi": "",
+"date": "2026-12-16T16:00:47+00:00",
+"summary": "A major engineering project involving UNSW's Water Research Laboratory could transform how Australia manages one of its most damaging—and least understood—river health problems. Pollution & Waste",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-wildfires-destructive.html": {
+"source": "Phys.org – Environment",
+"title": "As US wildfires become more destructive, research helps to protect and repair water systems",
+"link": "https://phys.org/news/2026-12-wildfires-destructive.html",
+"doi": "",
+"date": "2026-12-17T04:40:02+00:00",
+"summary": "Over the past decade, dozens of wildfires across the U.S. have damaged public water systems, leaving many towns with undrinkable water for months or years. At the sites of the most destructive of these fires, Purdue University professor Andrew Whelton and his students have helped communities identify water contaminants and determine the best way to restore their water systems. Pollution & Waste",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-ai-million-acres-western-canada.html": {
+"source": "Phys.org – Environment",
+"title": "AI helps map 180 million acres of Western Canada to test farming practices",
+"link": "https://phys.org/news/2026-12-ai-million-acres-western-canada.html",
+"doi": "",
+"date": "2026-12-17T03:20:02+00:00",
+"summary": "At the University of Saskatchewan (USask), researchers at the Nutrien Digital Agriculture Centre are mapping 180 million acres (73 million hectares) of Western Canada in increments of just three meters (10 feet). They're capturing detailed information not only about where crops are grown but also about the soils, vegetation, water tables, weather patterns and surrounding ecosystems, including wildlife and plants, that influence agricultural productivity and sustainability. Agriculture & Food",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html": {
+"source": "Phys.org – Environment",
+"title": "How environmental concern has reshaped tourism research over three decades",
+"link": "https://phys.org/news/2026-12-environmental-reshaped-tourism-decades.html",
+"doi": "",
+"date": "2026-12-17T01:40:01+00:00",
+"summary": "When we book a hotel, choose a vacation destination or decide how to travel, environmental considerations can influence our decisions. We may look for accommodations that use renewable energy, avoid activities that harm natural ecosystems or choose businesses that support local communities. But how has environmental concern become such an important part of the debate surrounding tourism? Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-underground-storage-effects-skew.html": {
+"source": "Phys.org – Environment",
+"title": "Underground CO₂ storage models can miss mixing effects that skew predictions",
+"link": "https://phys.org/news/2026-12-underground-storage-effects-skew.html",
+"doi": "",
+"date": "2026-12-16T23:20:06+00:00",
+"summary": "If we succeed in capturing CO₂, what do we do with it? This is one of the big questions for the future of our planet's climate. Can CO₂ be stored safely underground over geological time scales? Many numerical models have been developed to address this question—but Marco De Paoli from TU Wien has shown that many of them can yield inaccurate results. They rely on simplifications and approximations that can significantly affect the outcome. Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html": {
+"source": "Phys.org – Environment",
+"title": "Semiconductor technology heads into space aboard new European weather satellite",
+"link": "https://phys.org/news/2026-12-semiconductor-technology-space-aboard-european.html",
+"doi": "",
+"date": "2026-12-16T23:10:02+00:00",
+"summary": "The European weather satellite Metop-SGB1 is set to launch in the coming days, carrying advanced semiconductor components developed and manufactured at Chalmers University of Technology. The technology will help collect vital data about Earth's atmosphere, contributing to more accurate weather forecasts and a better understanding of climate change. Space Exploration",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-ai-global-emissions.html": {
+"source": "Phys.org – Environment",
+"title": "AI could increase global emissions by 11% by 2040, study finds",
+"link": "https://phys.org/news/2026-12-ai-global-emissions.html",
+"doi": "",
+"date": "2026-12-16T22:20:01+00:00",
+"summary": "Artificial intelligence could increase cumulative global carbon dioxide emissions by 11% by 2040 or help reduce them by 1.4%, depending on how the technology develops and the policies that guide it, according to new research published in Nature Climate Change co-authored by Dr. Hamish Beath, Professor Joeri Rogelj and Dr. Robin Lamboll, from Imperial College London's Center for Environmental Policy (CEP). Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-nature-shorten-15c-climate-overshoot.html": {
+"source": "Phys.org – Environment",
+"title": "New research shows how nature can shorten 1.5°C climate overshoot",
+"link": "https://phys.org/news/2026-12-nature-shorten-15c-climate-overshoot.html",
+"doi": "",
+"date": "2026-12-16T21:20:01+00:00",
+"summary": "The world is now on course to exceed 1.5°C of global warming, but new research finds that accelerating efforts to protect and restore nature and better manage working lands—including forests, farmlands and grazing areas—could significantly shorten the time spent above that critical threshold. Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-microplastics-children-tonsils-body-gatekeeper.html": {
+"source": "Phys.org – Environment",
+"title": "Microplastics in children's tonsils: What the body's 'gatekeeper' can tell us about exposure risks",
+"link": "https://phys.org/news/2026-12-microplastics-children-tonsils-body-gatekeeper.html",
+"doi": "",
+"date": "2026-12-16T21:10:02+00:00",
+"summary": "Your tonsils tell the story of what you eat, drink and inhale. For many children, that story includes a wide range of plastic pollutants, according to a new Stanford-led study. The paper, published in npj Emerging Contaminants on Nov. 23, is the first to analyze microscopic plastic particles in children's tonsils, the body's front line for detection of germs, bacteria and other contaminants. Pollution & Waste",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-solar-geoengineering-complement-emissions-temporarily.html": {
+"source": "Phys.org – Environment",
+"title": "Solar geoengineering could complement emissions cuts by temporarily offsetting methane warming",
+"link": "https://phys.org/news/2026-12-solar-geoengineering-complement-emissions-temporarily.html",
+"doi": "",
+"date": "2026-12-16T20:50:01+00:00",
+"summary": "Solar geoengineering is the idea of deliberately reflecting a small share of incoming sunlight back to space to cool the planet. Its best-studied form, stratospheric aerosol injection (SAI), would release tiny sulfur particles in the stratosphere, roughly 20 km (12 miles) above the ground. These particles fall back down within about two years, so injections must continue for as long as the warming they are meant to cancel. Although increasingly discussed as a possible additional tool alongside emission cuts, SAI remains highly controversial. Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html": {
+"source": "Phys.org – Environment",
+"title": "Wildfires drove a record rise in atmospheric carbon dioxide in 2024",
+"link": "https://phys.org/news/2026-12-wildfires-drove-atmospheric-carbon-dioxide.html",
+"doi": "",
+"date": "2026-12-16T19:22:19+00:00",
+"summary": "A surge in wildfire emissions drove a record jump in atmospheric carbon dioxide in 2024, the hottest year on record, even as fossil fuel emissions stayed relatively flat, a new study in Science Advances said. Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html": {
+"source": "Phys.org – Environment",
+"title": "Agricultural insurance policies dissuade U.S. farmers from adapting to climate change, study finds",
+"link": "https://phys.org/news/2026-12-agricultural-policies-dissuade-farmers-climate.html",
+"doi": "",
+"date": "2026-12-16T19:00:12+00:00",
+"summary": "Risk management programs in the U.S. agricultural sector reward unsustainable behaviors rather than climate adaptation, leaving taxpayers—and the environment—more vulnerable in a warming world, according to a study by Silvia Secchi from the University of Iowa and colleagues, to be published in PLOS Climate. Agriculture & Food",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-fifths-metal-recycling-emissions-countries.html": {
+"source": "Phys.org – Environment",
+"title": "Up to two-fifths of metal recycling's emissions end up on other countries' books",
+"link": "https://phys.org/news/2026-12-fifths-metal-recycling-emissions-countries.html",
+"doi": "",
+"date": "2026-12-16T16:00:06+00:00",
+"summary": "Up to two-fifths of the emissions behind recycled metal are released in countries other than those where the metals are reprocessed, finds a new study led by University College London researchers. Sustainability",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-unintended-numerical-climate-amplify-atlantic.html": {
+"source": "Phys.org – Environment",
+"title": "Unintended numerical mixing in climate models can amplify projected Atlantic current slowdown",
+"link": "https://phys.org/news/2026-12-unintended-numerical-climate-amplify-atlantic.html",
+"doi": "",
+"date": "2026-12-16T16:00:01+00:00",
+"summary": "The Atlantic meridional overturning circulation (AMOC) plays a central role in the global climate system. A substantial weakening could have major consequences for the climate of Europe and other regions. Predicting its future evolution as reliably as possible is therefore of great societal importance. Oceanography",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-economic-losses-natural-disasters-fall.html": {
+"source": "Phys.org – Environment",
+"title": "Economic losses from natural disasters fall again in 2026: Swiss Re",
+"link": "https://phys.org/news/2026-12-economic-losses-natural-disasters-fall.html",
+"doi": "",
+"date": "2026-12-16T15:26:50+00:00",
+"summary": "Economic losses from natural catastrophes worldwide fell again this year, reinsurance giant Swiss Re said Wednesday, warning, however, that it still expects more people to be exposed to such disasters over the long term. The estimated losses from storms, wildfires and drought reached $210 billion, compared with $228 billion in 2025, when losses also declined, the company said. Economics & Business",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-california-landmark-plastics-law-millions.html": {
+"source": "Phys.org – Environment",
+"title": "California's landmark plastics law could prevent millions of tons of waste",
+"link": "https://phys.org/news/2026-12-california-landmark-plastics-law-millions.html",
+"doi": "",
+"date": "2026-12-16T12:00:07+00:00",
+"summary": "Plastic has become nearly impossible to avoid. It covers our food and fills our homes and businesses. But the sheer amount we use has consequences that extend well beyond what we see in our trash cans or on our beaches. The growing amount of plastic we produce and consume contributes to greenhouse gas emissions, strains waste systems and can leave lasting pollution burdens for communities and the environment. Pollution & Waste",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html": {
+"source": "Phys.org – Environment",
+"title": "Machine-learning models peek behind the veil into the microphysics of clouds",
+"link": "https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html",
+"doi": "",
+"date": "2026-12-16T03:00:04+00:00",
+"summary": "The scene deep within a cloud is like a crowded subway station. Tiny liquid droplets jostle like passengers as they get shoved by updrafts, yanked by turbulence and body-slammed by other droplets. These chaotic microscopic processes lead to rain—and they also create some of the biggest sources of uncertainty in Earth system models. Weather & Climate",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-australia-longer-seasons-heavier-downpours.html": {
+"source": "Phys.org – Environment",
+"title": "Australia faces longer fire seasons and heavier downpours as climate warms, report finds",
+"link": "https://phys.org/news/2026-12-australia-longer-seasons-heavier-downpours.html",
+"doi": "",
+"date": "2026-12-16T01:30:01+00:00",
+"summary": "Australia's climate will only become more extreme, according to the latest State of the Climate report. Weather & Climate",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-climate-billions-uk-food-bills.html": {
+"source": "Phys.org – Environment",
+"title": "Climate shocks could add billions to UK food bills",
+"link": "https://phys.org/news/2026-12-climate-billions-uk-food-bills.html",
+"doi": "",
+"date": "2026-12-16T01:20:01+00:00",
+"summary": "A new report warns that disruption to domestic food production caused by climate change and nature loss could add more than £3 billion per year to the grocery bills of U.K. households in the next decade, with those on the lowest incomes the hardest hit. Agriculture & Food",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/": {
+"source": "Scientific American",
+"title": "California’s ocean is turning tropical amid a devastating heat wave",
+"link": "https://www.scientificamerican.com/article/californias-ocean-is-turning-tropical-amid-a-devastating-heat-wave/",
+"doi": "",
+"date": "2026-12-16T11:30:00+00:00",
+"summary": "The massive spike in water temperatures is already warping local ecosystems and could get worse",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem": {
+"source": "Live Science",
+"title": "Ancient cave bear graveyard uncovered in the Alps could reveal lost ice-age ecosystem",
+"link": "https://www.livescience.com/animals/ancient-cave-bear-graveyard-uncovered-in-the-alps-could-reveal-lost-ice-age-ecosystem",
+"doi": "",
+"date": "2026-12-17T10:17:27+00:00",
+"summary": "Hundreds of bones belonging to extinct ice-age bears have been discovered in a cave high in the Alps. Animals",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave": {
+"source": "Live Science",
+"title": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
+"link": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave",
+"doi": "",
+"date": "2026-12-16T17:39:56+00:00",
+"summary": "NASA's Earth Observatory has released a map of sea surface temperature anomalies off California, where the unprecedented El Niño is warming waters that were already in the grip of a marine heat wave and long-term ocean warming. Climate change Planet Earth",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.livescience.com/planet-earth/rivers-oceans/one-of-the-worlds-highest-lakes-is-disappearing-and-an-entire-thriving-ecosystem-could-vanish-along-with-it": {
+"source": "Live Science",
+"title": "One of the world's highest lakes is disappearing — and an entire thriving ecosystem could vanish along with it",
+"link": "https://www.livescience.com/planet-earth/rivers-oceans/one-of-the-worlds-highest-lakes-is-disappearing-and-an-entire-thriving-ecosystem-could-vanish-along-with-it",
+"doi": "",
+"date": "2026-12-15T11:00:00+00:00",
+"summary": "Lake Titicaca is facing a long-term decline that could permanently alter the fragile high-Andes ecosystem around it. Rivers & Oceans Planet Earth",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "Cleaning up ships’ pollution caused even more warming than we thought",
+"link": "https://www.newscientist.com/article/2604702-cleaning-up-ships-pollution-caused-even-more-warming-than-we-thought/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-15T18:00:00+00:00",
+"summary": "Climate models may have severely underestimated how much warming was unmasked when shipping fleets cut their sulphur emissions by 80 per cent Climate change Environment",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "Intense heat and rolling catastrophes became increasingly normal in 2026",
+"link": "https://www.newscientist.com/article/2604095-intense-heat-and-rolling-catastrophes-became-increasingly-normal-in-2026/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-15T13:00:00+00:00",
+"summary": "Earth's superheated climate was made even more extreme by the arrival of a monster El Niño this year, resulting in record temperatures, thousands of deaths and rising seas Climate change Environment",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965": {
+"source": "The Conversation – Environment",
+"title": "NZ companies have big climate ambitions. How many match what science demands?",
+"link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
+"doi": "",
+"date": "2026-12-16T22:36:10+00:00",
+"summary": "New research explores why some of NZ’s largest companies embrace ambitious emissions reduction targets while others are reluctant to commit to them.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.popsci.com/environment/giant-pirarucu-amazon-fish-study/": {
+"source": "Popular Science",
+"title": "To track an elusive 10-foot-long Amazon fish—listen closely",
+"link": "https://www.popsci.com/environment/giant-pirarucu-amazon-fish-study/",
+"doi": "",
+"date": "2026-12-16T21:03:00+00:00",
+"summary": "Scientists adapted a device used to identify birds to eavesdrop on the pirarucu. The post To track an elusive 10-foot-long Amazon fish—listen closely appeared first on Popular Science . Environment Animals Climate Change Conservation Fish Wildlife",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.popsci.com/gear/levoit-air-humidifier-purifier-amazon-deals/": {
+"source": "Popular Science",
+"title": "Amazon has deep discounts on Levoit humidifiers and air purifiers to make your home more comfortable this winter",
+"link": "https://www.popsci.com/gear/levoit-air-humidifier-purifier-amazon-deals/",
+"doi": "",
+"date": "2026-12-15T18:59:01+00:00",
+"summary": "Winter is brutal on your skin, eyes, and lungs. Improving the air quality in your home will help. These deals will save you money in the process. The post Amazon has deep discounts on Levoit humidifiers and air purifiers to make your home more comfortable this winter appeared first on Popular Science . Gear Home",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=earth&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Earth",
+"title": "Explosive volcano may have caused ancient AMOC shutdown",
+"link": "https://www.newscientist.com/article/2604869-explosive-volcano-may-have-caused-ancient-amoc-shutdown/?utm_campaign=RSS|NSNS&utm_content=earth&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-17T09:00:00+00:00",
+"summary": "Modelling research backs up the idea that a volcano eruption could have caused an ice sheet to collapse, setting off a major disruption to the global climate about 12,900 years ago Earth Climate change",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/": {
+"source": "Inside Climate News",
+"title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+"link": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+"doi": "",
+"date": "2026-12-17T10:00:00+00:00",
+"summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming. If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively unregulated, casually and […] Fossil Fuels greenhouse gas greenhouse gas emissions Methane Texas Trump Administration",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/": {
+"source": "Inside Climate News",
+"title": "We Can Pull Off Climate Solutions",
+"link": "https://insideclimatenews.org/news/15122026/we-can-pull-off-climate-solutions/",
+"doi": "",
+"date": "2026-12-15T13:30:00+00:00",
+"summary": "The Earth is heating up, species are going extinct and floods and fires are more destructive now than ever before. It can be hard to keep up with all of the novel ways in which climate change is mutating and the millions of lives it impacts. It’s understandable that some would get tired of trying […] Clean Energy Fossil Fuels Science Today's Climate alternative energy Climate Change nature-based solutions restoration Solutions",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/d41586-026-03982-4": {
+"source": "Nature",
+"title": "The UN loses a science-focused leader at a time of peril",
+"link": "https://www.nature.com/articles/d41586-026-03982-4",
+"doi": "10.1038/d41586-026-03982-4",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Nature, Published online: 16 December 2026; doi:10.1038/d41586-026-03982-4 António Guterres, who championed climate action and other Sustainable Development Goals, will leave the United Nations at the end of December — at a point when countries are openly challenging the body’s principles.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/": {
+"source": "Big Think",
+"title": "The 8 scientific hazards that Santa Claus faces",
+"link": "https://bigthink.com/starts-with-a-bang/scientific-hazards-santa-claus/",
+"doi": "",
+"date": "2026-12-17T07:00:00+00:00",
+"summary": "Many of us think we have it rough at our own workplaces, with injuries, physical and mental stresses, and health and safety hazards of many different varieties. Just imagine how hard it must be for Santa Claus! Over the course of the year, he has to oversee the creation of billions of toys and presents for children all across the world. Then, in one Herculean night, he must travel to hundreds of millions of households across six continents (seven, if there happen to be children in Antarctica at the time), delivering over one billion kilograms of presents in the process. In addition to that, he must contend with worker safety, his own physical and mental health, as well as the hazards of heat stress and sleigh riding during his annual global journey. For too long, there has been a paucity of research into the occupational health and safety hazards that come along with being Santa Claus, as few resources were devoted to understanding both the long-term and short-term risks associated with his unique occupation. But all of that began to change back in 2015, as a landmark paper written by Sebastian Straube and Xiangning Fan in the Journal of Occupational Medicine and Toxicology kicked off a fruitful field of inquiry by investigating the occupational health of Santa Claus. In today’s competitive job market, you may find yourself considering a job at the North Pole, too. If so, here’s what you should be thinking about. Although, at a surface level, it might seem that there are only a large number of perks that come along with being Santa Claus, a more sober assessment of the situation reveals a number of occupational health and safety hazards that, to the best knowledge of modern science, have yet to be sufficiently addressed. Credit : J&R Music World/flickr The perks It’s important to recognize there are many reasons that one might be envious of Santa’s job, as there are a great many luxuries he enjoys that most of us would be happy to experience. Schedule flexibility . Santa largely makes his own schedule throughout the overwhelming majority of the year, as other than the long overnight from Christmas Eve to Christmas morning, there are no external obligations on when his work gets accomplished. Job satisfaction . He runs the world’s largest toy shop, which is certainly a joyous occupation that toymakers across the globe can attest to. Daily interaction with rare and special animals . Do you like cute animals? Well Santa has the rarest of all animals at his disposal: flying reindeer, of which there are at least 8 of the brown-nosed variety and 1 of the red-nosed variety. Stylish workplace attire . His company uniform is iconic in the fashion world, and has been cumulatively imitated by millions around the globe over the years and decades. Santa sports a soft, fur-trimmed tunic and trousers, a belt with a prominent buckle, and a hat that thousands upon thousands of impostors don every holiday season. Travel perks . He gets to journey all over the world, to even the most remote destinations: wherever there’s a child who believes in Santa, you can guarantee he’ll visit your household before dawn arrives on Christmas morning. Joy is part of the job . And he clearly enjoys his work, as Santa is always seen smiling and laughing, bringing a holly, jolly Christmas to all who are fortunate enough to encounter him. And yet, despite all of this, Santa’s workplace activities carry with them major occupational hazards and health issues that demand future research. Here are the major problems that all future Santa researchers should consider. In depictions of Santa Claus aboard his sleigh going back to the early 20th century, the number of reindeer may vary, but he alone can be seen driving the sleigh. There is no copilot, no radio operator, and not even a radio present, indicating a dire lack of failsafes. Credit : public domain Sleigh safety If you’re involved in the transportation industry in any way, shape, or form, you must be keenly aware of the hazards inherent to your work. Unlike pilots, truckers, and captains, there’s a long tradition of households leaving a cup of brandy for Santa , which must be regarded as a hazard even if Santa is only a passenger, leaving the reindeer to operate the sleigh on their own. Sleighs in general suffer from a lack of safety features: belts, airbags, crumple zones, etc., and Santa would be well-served by upgrading his vehicle to modern, 21st century safety standards. This is particularly important, as sleigh driving is known to carry a high risk of injury . Finally, one must wonder about the lack of both a copilot and a radio operator aboard the sleigh, especially considering the congested airspaces above major cities that Santa must contend with as he embarks on his present-delivering journey. However, it must be noted that NORAD, the North American Aerospace Defense Command, does have a dedicated Santa tracker and has for many decades, and so it is possible that the lack of a copilot and a radio operator is in no way a hindrance to creating the clear airspace (or groundspace, given that his sleigh is a dual-use vehicle) required to perform his duties. Many countries across the world have joined the United States in tracking the path of Santa along his epic, annual journey. Here, Colonel Pierre Ruel and Brigadier General Christian Barabé of Canada check the radar screen in preparation for tracking Santa Claus. No direct radio communications from Santa have ever been received. Credit : Cpl Pierre Theriault, Canadian Forces Work scheduling Although many of us might look at an uneven work schedule throughout the year as a benefit, touting time off, slow seasons, and large amounts of vacation as the reasons why this would be a desirable set of conditions. However, research does not bear this out; it turns out that worker health and wellbeing suffers whenever routine work schedule instability arises . Psychological distress, lower sleep quality, and increased unhappiness are all associated with worker schedule instability, and given the seasonal nature of Santa’s work, this seems like an unavoidable, but significant, problem that everyone in his industry must face. It’s also well-known that working a large amount of seasonal overtime, as Santa ought to be considered a shift worker whose workload peaks in the time leading up to Christmas, carries with it a significant number of elevated health risks . Even working low amounts of “extra hours,” 10 hours or more per day, can increase your heart attack risk by as much as 60%. Additionally, workplace injuries, incidence of high blood pressure, raised levels of alcohol and tobacco consumption, stress, mental health disorders, obesity, and depression, all correlate with increased overtime. In addition, personal problems, workplace accidents due to fatigue, low morale at work, and high turnover rates all plague industries that work their workers more than the recommended 8-10 hours per day maximum. Some of these deserve further attention. The enormous question of “how healthy is Santa” has an obvious answer if you consider his known diet versus his largely sedentary lifestyle. Many behaviors strongly associated with Santa put him at an elevated risk of ill cardiovascular health. Credit : JillWellington/Freerangestock Cardiovascular health As we all know from the depictions of Santa in popular media, he suffers from a number of cardiovascular risk factors. He generally is shown to have a high body mass index, with a large, rotund belly and an associated high percentage of body fat: the telltale signs of classic obesity. Santa also is a known drinker of alcoholic beverages: not just brandy. Sometimes, according to legend, Santa even drinks in herculean quantities, and has also been caught smoking more than once. It is very likely that his adverse work conditions play a role in these health factors, and also his penchant for late night snacking on unhealthy foods — such as cookies — only raise his cardiovascular health risks. Because Christmas comes at the time of year that the northern hemisphere experiences winter, with Christmas falling very close to the northern hemisphere’s winter solstice, Santa is likely doing the bulk of his work during the holiday season in total darkness. Roughly 87-90% of the human population lives in the northern hemisphere, and hence that places a greater burden on Santa than work during daylight hours would. Research has shown that “increased snacking has been seen in night shift workers, who are furthermore hampered in their efforts to maintain a healthy exercise balance,” and hence one must truly begin to worry for Santa’s cardiovascular health. Add to that the fact that Santa’s work demands that a large volume of tasks be accomplished in a limited period of time, and you’ve got yourself a recipe for a heart attack or stroke. This map of the world’s time zones, as well as which regions are in which time zones, reveals a total of 24 zones, 23 of which are inhabited by humans. In order to meet his Christmas obligations, Santa must travel through them all during the night between Christmas Eve and Christmas morning. Credit : UnaitxuGV, Heitordp and others/Wikimedia Commons Travel-related issues “See the world by sleigh!” What a delightful advertisement that would be, were one to apply for Santa’s unique employment position! But believe it or not, this may actually come along with more cons than pros. Jet lag is a very real health concern, as Santa has to traverse all 24 time zones on Earth (and yes, nearly all of them — 23 out of 24 — are inhabited ) from sundown on Christmas Eve on one side of the International Date Line to sunup on Christmas morning on the opposite side of that same line. As that leaves him approximately 36 hours to complete that trip, working one enormous shift to do so, it seems unrealistic to expect him to end his shift in the same tip-top condition that he began it. How does Santa manage these temporal transitions? Does the fact that 100% of his stops must occur during the night, without any daylight, further hinder his health? And if he needs to take some sort of medicinal supplement to help him cope with these transitions, are there negative side effects? Stimulants, such as caffeine or amphetamines, may keep him awake, but can cause anxiety, depression, seizures, headache, and psychosis, plus withdrawal often has negative side effects as well. Over-the-counter (melatonin) and prescription pharmaceutical agents (such as temazepam, zolpidem, or zopiclone) can help reduce sleep loss during and after travel, but do not necessarily help with regulating circadian rhythms or recovery in the aftermath of getting a lack of sleep. The more one experiences jetlag, the more likely one is to see an increase in mortality rates, particularly in older populations. ( At least, and this is a big caveat, in mice .) Santa must be careful. If you lived at the North Pole but wanted to acclimatize yourself to high levels of exertion under warm conditions, how would you approach such a task? It’s unknown whether Santa takes appropriate measures, but candid photos, particularly from the Australian continent, indicate that certain measures may indeed have already been taken. Credit : Greg Clarke/flickr Heat stress It cannot be denied that, when living at the polar regions of Earth, people acclimatize to the colder temperatures they typically experience. Living at extreme northern latitudes, Santa is likely very acclimated to the cold weather there, and therefore would be expected to experience heat stress when he visits equatorial and southern (during their summer) latitudes. Wearing his traditional fur-lined suit would seem to only exacerbate that issue. If Santa truly enters households through their chimneys, as legend has it, then one must also consider the risk of work in hot and confined spaces, which sadly has not been well-quantified and deserves further study, according to NIOSH . What sort of opportunities exist for some sort of heat acclimatization training for someone who will be suffering significant levels of exertion (e.g., carrying and unloading a heavy sack of presents) in a variety of weather conditions, from polar to equatorial latitudes, all in the same ~36-hour stretch? Whatever they are, there is no way they are sufficient to provide the necessary protective effects from heat stress. Heat exhaustion, or even heat stroke , must be considered a necessary occupational risk associated with performing the traditional duties of Santa Claus. Depictions of Santa Claus, such as the one shown here, have been consistent since at least the late 1920s/early 1930s, suggesting that Santa is perhaps an older man rather than a young one. With increased age comes increased health concerns, and there’s no reason to believe Santa is an exception. Credit : Public Domain Age-related concerns Sure, in popular media, Santa might be considered to be around 70-something years old, but the original Santa Claus, better known as St. Nicholas, can trace his birth all the way back to the year 280, making him more than 1700 years old! Now, it’s possible that there has been a large amount of succession planning when it comes to Santa Claus, as his depictions have been relatively consistent as an older gentleman since at least the 1930s, however there exists no record of this. Older workers often struggle to remain productive and contributing members of the workforce, not only due to age-related discrimination but also due to the fact that many of them have difficult jobs that put them at risk of workplace-related injury. It’s hard to imagine a more difficult job than the one Santa performs each year in terms of what places you at risk for a workplace-related injury, and as Sebastian Straube and Xiangning Fan note: “It is unclear whether Santa has ever been offered a workplace health promotion program geared toward helping older workers…” and therefore, we can only conclude that being told not to worry about Santa’s age, and health status, is at best an unsupported platitude. This 2011 photo shows Santa visiting with children at Fort Leonard Wood. Allegedly, the purpose of Santa’s visit was “to check his list and check it twice,” a possible indicator of underlying mental health issues dealing with obsessiveness. Credit : Defense Visual Information Distribution Service Mental health issues We all know about Santa’s legendarily jolly disposition, even under the most dire of circumstances. Santa’s mental acuity, wherever it’s put to the test, is beyond reproach, as he appears to be gifted with : near-omniscience, as he knows when you’re awake and whether you’ve been bad or good, unparalleled vision, as he sees you when you’re sleeping, and remarkable detective skills, as we’ve been told since childhood that “he’s gonna find out who’s naughty or nice.” One might not think, on first pass, that Santa’s mental health is worth fussing over. But on closer inspection, if he’s as nearly-omniscient as one would conclude, why is he so meticulous about record keeping? You would think he wouldn’t need to keep written records if his knowledge base was so thorough, and yet he not only needs to check his naughty-and-nice records, but that he checks them twice when determining one’s niceness or naughtiness! Is Santa simply behaving in accord with the standard operating procedures for his industry? Perhaps, or perhaps this is an indication of compulsive behavior on Santa’s part. As recent evidence shows, work stress is linked to many common mental disorders , including obsessive compulsive disorder. Additionally, Santa has been operating under scrutiny from the US Government since at least 1955 , and it’s possible that the many decades of government surveillance have taken a mental health toll on him as well. A quick image search is all you need to confirm the notion that, within Santa’s workshop, the majority of workers inside are Santa-sized, not elf-sized. As is often the case for outliers in the physical size distribution of workers, Santa likely faces ergonomic issues in his workplace. Credit : GoToVan/flickr Workshop ergonomics When you see Santa’s workshop, who is it who’s making toys inside? Is it Santa-sized humans, like the Claus himself? No, of course not: it’s elves. Although there’s a lack of published data on the average size of elves, it can be concluded, based on numerous documentary films , that they are in fact most commonly diminutive in stature compared to Santa. Being an outlier in height, weight, limb length, and other physical characteristics, Santa would likely require a dedicated ergonomic assessment of this famed “shared work environment” in order to avoid the health hazard of progressive-onset musculoskeletal disorders. And yet, Santa appears to be a late adopter of evidence-based behavior change in nearly all regards. His lifestyle, outside of the 36-hour delivery season, appears to be largely sedentary. In fact, there exists little evidence that Santa has ever even undergone a routine medical checkup by a board-certified doctor. The closest we have is hearsay that he must have undergone a pre-employment drug screening, but even that assertion lacks a reputable citation. It would be unfair to single out Santa, however, for occupational health and safety hazards among the Christmastime creatures, as no peer-reviewed studies exist to quantify the hazards faced by reindeer, elves, or gingerbread men. In conclusion, the unique occupational hazards that exist for Santa Claus must be quantified, reckoned with, and mitigated, otherwise we all run the risk of having to face a true Christmas disaster . This article was first published in December of 2023. It was updated in December of 2026. This article The 8 scientific hazards that Santa Claus faces is featured on Big Think . human body medicine Public Health & Epidemiology wellness",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://bigthink.com/science-tech/empty-until-proven-otherwise/": {
+"source": "Big Think",
+"title": "Is a universe “teeming with life” our greatest self-delusion?",
+"link": "https://bigthink.com/science-tech/empty-until-proven-otherwise/",
+"doi": "",
+"date": "2026-12-16T17:00:00+00:00",
+"summary": "Are we alone in the universe? It is one of humanity’s oldest and deepest questions, and for most of history, the subject lay primarily in the realm of religion and philosophy. Then, in 1960, the astronomer Frank Drake began sweeping the skies with a radio telescope, hoping to pick up a message from an alien civilization. This was the first modern experiment in the search for extraterrestrial intelligence (SETI), and it brought the hunt for life beyond Earth into the domain of experimental science. My youthful enthusiasm was rapidly dashed. Searching for ET? I might as well have professed an interest in looking for fairies. I was a high school student at that time, and I soon became hooked on SETI. I still held this interest when I became a professional scientist at the University of Cambridge’s Institute of Theoretical Astronomy in 1970. But my youthful enthusiasm was rapidly dashed. Searching for ET? I might as well have professed an interest in looking for fairies. My fellow scientists thought alien life was the stuff of science fiction. Life on Earth was, by most reckoning, a stupendous fluke, and it was unlikely to happen anywhere else in the universe. Nobel Prize winner Jacques Monod captured the prevailing view in 1970’s Chance and Necessity : “Man at last knows that he is alone in the universe’s unfeeling immensity, out of which he emerged only by chance.” That sentiment was echoed by fellow Nobelist Francis Crick, co-discoverer of the structure of DNA. Given the many special conditions necessary for life to get going, “the origin of life appears at the moment to be almost a miracle,” Crick wrote in 1981. The fundamental problem, as seen at the time, concerned life’s immense complexity combined with its exquisite specificity. Even the simplest living cell contains a vast network of highly customized chemical processes allocated to a sprawling array of specialized molecules, each performing specific interlocking functions. Although life’s molecular building blocks form easily and are likely widespread throughout the universe, assembling a tightly constrained selection of them into a living thing is another matter entirely. It plainly could not have arisen through the random assembly of all those elements at once. In 1981, Fred Hoyle, a well-known scientist and the director of the Institute of Theoretical Astronomy when I was there, famously compared the odds of life emerging by chance to those of a tornado sweeping through a junkyard and assembling a Boeing 747 from its contents. Then the pendulum swung, and it suddenly became fashionable to declare that the universe is teeming with life. Such was the mood at the time. But roughly two decades later, the pendulum swung, and it suddenly became fashionable to declare that the universe is teeming with life. The new sentiment was summed up by yet another Nobelist, the biologist Christian de Duve. “Life is a cosmic imperative!” he declared poetically, adding that it is almost bound to occur when conditions are favorable. In 1998, NASA established its Astrobiology Institute, and searching for ET became OK. This complete reversal in thinking about life beyond Earth didn’t result from a major scientific advance: There is no confirmed evidence that the universe contains extraterrestrial life. Today, the search has expanded to looking for traces of nonhuman technology in the cosmos. These “technosignatures” could take the form of radio signals, engineered megastructures, or anything else suspicious enough to suggest a non-natural origin. There is also optimism about finding life at the other end of its complexity range — perhaps microorganisms on one of the icy outer moons of the Solar System, such as Saturn’s Enceladus. You might suppose that this complete reversal in thinking about life beyond Earth resulted from a major scientific advance, such as a solution to the enigma of how nonlife turns into life. But it was not so. There was not (and still is not) any confirmed evidence that the universe contains extraterrestrial life, let alone intelligent life. Some cite the recent discovery of thousands of planets outside our Solar System as evidence of life beyond Earth. While it is true that no exoplanets had been detected when I was a student, that was only because no instruments were powerful enough to detect them. Astronomers already believed that most stars would have planets, so the lack of concrete evidence for their existence did not factor significantly into the doubts about extraterrestrial life. Scientists have now confirmed the existence of more than 6,000 exoplanets, and our galaxy alone is estimated to contain at least 100 billion. However, only a tiny fraction of those discovered so far are “Earth-like,” with conditions potentially suitable for life as we know it. The discovery of exoplanets and extremophiles doesn't affect the basic calculus: The odds of life emerging on an Earth-like planet might be anywhere from a near-inevitability to one in trillions upon trillions. Another reason astrobiologists grew more enthusiastic about the possible existence of extraterrestrial life was the discovery of new extremophiles, microbes that inhabit places on Earth previously assumed to be beyond the reach of life. In the 1980s, for example, researchers found microorganisms that flourish near underwater volcanic vents at temperatures above 100 degrees Celsius — the boiling point of water at ordinary atmospheric pressure. This discovery was a real surprise, and it extended the range of planetary environments congenial to life by a factor of a few. None of this affects the basic calculus, though. Let us say there are now 10 times as many potentially habitable planets as we once thought. We still have no real clue how nonlife turned into life, and in the absence of a well-defined chemical pathway, or the discovery of some law of nature that fast-tracks matter to life, the odds of life obligingly popping into existence on an Earth-like planet might be anywhere from a near-inevitability, as de Duve surmised, to one in trillions upon trillions. If the latter is the case, that extra factor of 10 hardly makes a dent in the staggering improbability of life elsewhere. As to my own current attitude toward SETI, I consider myself a skeptical well-wisher. It is not Hoyle’s junkyard argument that bothers me most, though the problem of assembling the hardware for life — all those special molecules — is daunting. My unease centers on the fact that life is distinct from other naturally occurring complex systems in that it stores, processes, and replicates information. Furthermore, complex assignments are required to code that information. Life has hardware and software. Consider a library. Books need a lot of paper, but they also need a script: The pages must contain information in the form of sequences of letters. But random arrangements will not do. Only an infinitesimal subset of all possible sequences of letters forms meaningful words and sentences. When it comes to the book of life, DNA provides the paper — the structural substrate — but the information itself is encoded using the four molecular letters that make up the alphabet of life. Pairs of these molecules are strung together in specific sequences along the DNA polymer, and only a minuscule subset of such sequences is meaningful (i.e., has biological functionality). The arguments used to disparage my student enthusiasm for SETI are just as valid today, even if they are not deployed as often. Given that life is chemistry plus encoded information, a deep conceptual problem arises: How, without invoking a miracle, did stupid, blundering molecules simply following the laws of physics find a way to write code and thereby unleash a domain of semantics in which a molecule such as DNA is not merely a database but encodes instructions that mean something and have biological functionality? I sincerely hope there is a “life principle” at work in nature — something that channels complex molecular activity toward the exquisite encoded semantic information processing that is the hallmark of life. I would also like to live long enough to witness the discovery of an unambiguous technosignature. But I am not holding my breath. The arguments used to disparage my student enthusiasm for SETI are just as valid today, even if they are not deployed as often. Cynics might retort that astrobiologists could hardly expect to be funded if they expressed disbelief in their own subject matter, and the media frenzy surrounding any hint of possible alien life certainly keeps astrobiology in the public eye. But I think there is a deeper reason for the change of heart about SETI. The issue of whether we are alone has a quasi-religious element to it. Scientists, even atheistic ones, are not immune to the emotional need to believe in something beyond the mundane daily toil. The prospect of our planet being nothing more than an isolated fluke in a vast, sterile, and uncaring universe is less inspiring than the possibility that our humble existence on Earth might form one part of a grander scheme — and that our rich and glorious biosphere is one among many in a cosmos teeming with life. This article Is a universe “teeming with life” our greatest self-delusion? is featured on Big Think .",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://bigthink.com/science-tech/live-wire/": {
+"source": "Big Think",
+"title": "Two-headed worms, eyes growing on tails, and cells learning Atari: Inside the strangest lab in biology",
+"link": "https://bigthink.com/science-tech/live-wire/",
+"doi": "",
+"date": "2026-12-16T17:00:00+00:00",
+"summary": "Patrick McMillen was a biology undergraduate at Tufts University when he attended a lecture in which the iconoclastic developmental biologist Michael Levin discussed the mystery of memory in deer antlers. Deer shed their antlers annually and grow a new set. When an antler is damaged, the deer sheds it as usual, but the following year, bizarrely, the replacement antler grows an extra branch at the location corresponding to the previous injury. McMillen kept puzzling over the antler problem while completing his doctorate at Yale. Mainstream biology, with its focus on molecular pathways, gene regulatory networks, and chemical gradients, seemed to have no way of explaining why new antlers should “remember” something that had happened to a discarded appendage. McMillen invited Levin to talk at Yale. “When Levin comes to talk, it is very polarizing,” he told me. “Half the people are outraged, and half the people want to hire him.” McMillen wanted to be hired, so he joined Levin’s eponymous lab at Tufts in Medford, Massachusetts, right after earning his doctorate. Michael Levin has spent decades testing a radical, paradigm-shifting theory: that cells and even molecules are capable of cognition and learning, and that bioelectricity is central to those capabilities. McMillen is far from the only ambitious researcher to vie for a chance to join the Levin Lab. Many of the 40 or so scientists there speak of Levin in almost reverential terms, and some share stories of contacting him cold via email or social media because they were inspired by a radical, paradigm-shifting theory he has spent decades testing: that cells and even molecules are capable of cognition and learning, and that bioelectricity — the electrical signals cells use to coordinate with one another — is central to those capabilities. If Levin’s theory is right, cracking life’s bioelectric code could enable us to manipulate cells in unprecedented ways, revolutionizing medicine — and potentially putting us on the path toward immortality. By manipulating bioelectricity in organisms, scientists at the Levin Lab have already achieved remarkable feats. They have found, for instance, that by altering bioelectric patterns in frog embryos, they can cause tadpoles to grow functional eyes on their tails. The team has also analyzed bioelectric signals to detect cancer early in tadpoles and used bioelectricity to suppress tadpole tumors and undo brain damage in frog embryos. And they have built a device that enables a frog to regrow a severed leg . If Levin’s theory is right, cracking life’s bioelectric code could enable us to manipulate cells in unprecedented ways, revolutionizing medicine — and potentially putting us on the path toward immortality. This summer, I met Levin at a park close to his home in Beverly, Massachusetts, to learn more about his life’s work and explore why some find his ideas inspirational and others find them completely crazy. *** Levin is in his late 50s, with intense green eyes and a helmet of dark, gray-flecked hair. As he approached me for our interview, he stopped for a moment to commune with a goose in the park. “Oh, you’re coming to listen, too,” he said at one point, addressing a squirrel that appeared to be watching us. He later fixed a quizzical, what-are-you-looking-at stare on a curious seagull. Perhaps that’s what happens when you see intelligence everywhere: It changes how you look at the natural world. “Intelligence is baked into the material that evolution works with, that genetics works with,” Levin told me. Consider your own origins. Before you were you — a complex, feeling being with hopes and fears and likely at least a passing interest in where we came from — you were a cluster of cells. But how does that happen? How does a human transform from mere chemistry into a being worthy of psychoanalysis? To Levin, you are, and always were, a form of collective intelligence: many layers of intelligent beings — from molecules to cells to organs — working together. Molecular biology struggles to trace this chain of events. The conventional explanation is that your embryonic cells divided and specialized in a cascade of biochemical reactions mediated by your genes. The process unfolded like clockwork until — ta-da! — you had a brain and a nervous system from which your intelligence and selfhood emerged. But to Levin, you are, and always were, a form of collective intelligence: many layers of intelligent beings — from molecules to cells to organs — working together. Bioelectricity is key to coordination within and between those layers. Using bioelectricity to instruct a tadpole to grow an eye on its tail was much more efficient than if researchers attempted to construct an eye by themselves, cell by cell. This would mean the body is not just assembled cell by cell but also guided by bioelectric patterns that span the whole organism and help it take the shape it is working to achieve. In one striking 2011 study, Tufts researchers observing frog embryos found that bioelectric signals created a pattern on the embryos’ surfaces outlining where the eyes, nose, and mouth would appear — all before the frogs developed faces. Levin often uses the analogy that life’s foundational elements are less like Lego bricks — inert blocks — and more like dogs: things with agency and intelligence that will do as you tell them if you can formulate the right command. Using bioelectricity to instruct a tadpole to grow an eye on its tail, for instance, was much more efficient than if researchers attempted to construct an eye by themselves, cell by cell. The Levin Lab also learned something unexpected from this project: The eyes grown on tails were functional, even when they were not connected to the tadpoles’ brains — during an experiment, some tadpoles whose only eyes were on their tails responded to light the same way as tadpoles with eyes in the standard location. This suggests organisms are much more plastic and adept at problem-solving than previously realized. The cell does many things its parts don’t do … I think life is what we call systems that channel much more impressive patterns than their parts can. To Levin, there isn’t a sharp boundary between living and nonliving things or between intelligence and nonintelligence. He defines intelligence as the ability to pursue goals even in the face of novel challenges. To spot the lowest level of this, he has said he looks for autonomy: Can a system do anything on its own? Based on this definition, even a rock displays some small degree of intelligence. If he placed one at the top edge of a hill, it would reach the bottom without him having to do anything — it would move in response to a stimulus (gravity). Its level of autonomy is greater than zero. But a rock, unlike a living organism, has no way to scale up its cognitive ability — stick more rock to your rock, and you have a bigger but equally dumb rock. Living things are far better at working with others to scale up their cognitive powers and pursue more ambitious goals. “The rock doesn’t do anything that its particles don’t already do, so we call it dead and not part of biology,” Levin wrote in a 2025 blog post . “The cell does many things its parts don’t do … I think life is what we call systems that channel much more impressive patterns than their parts can.” *** Levin insisted several times during our talks that he is no smarter than most people. But why, then, has he always been such an original thinker, one able to challenge established science? He mused that it might have started when, as a child growing up in Russia, he suffered from bad asthma, and, to keep him calm during attacks, his father would take the back off the family television so Levin could study how it worked. He had a friend who was crazy about insects, and together they would dissect bugs for the same reason — trying to figure out their mechanics, as well as the possible similarities between a dead bug and an unplugged TV. At age 17, Levin found a copy of The Body Electric . He tracked down every paper in the bibliography and so learned about the work of scientists who, in the 1930s, began uncovering how bioelectricity shapes plant and animal development. Levin’s father was an engineer and stoked his son’s interest in science and computers. His mother was a holistic healer who encouraged his unencumbered curiosity. Levin admired her aptitude for seeing the world from different perspectives and her ability to connect with people, even when they were in the throes of psychosis, and to put herself in their shoes. When he was about 10 years old, Levin’s family emigrated to the United States. They settled in Swampscott, Massachusetts, just outside Boston. School was “a disaster,” he recalled. He was completely uninterested in everything he was being taught. At home, he taught himself to code and set up his own lab, conducting experiments with magnets and various small sea creatures. “I had a list in my head of a thousand things I wanted to do,” Levin said, and being stuck at his school desk felt like an “incredible waste of time.” At age 17, Levin found a copy of The Body Electric by Robert O. Becker and Gary Selden at a book fair. He tracked down every paper in the bibliography and so learned about the work of scientists who, in the 1930s, began uncovering how bioelectricity shapes plant and animal development. Those researchers’ work was eclipsed by the rush of funding and enthusiasm for genetics and molecular biology after James Watson and Francis Crick discovered the structure of DNA in 1953. For decades, research into bioelectricity would be the preserve of neuroscientists and cardiologists — but the topic stayed at the front of Levin’s mind. “My love of computer science made me very suspicious of things I heard in biology class, like ‘It’s a dumb machine.’ I don’t know that there are any dumb machines.” As an undergraduate studying computer science and biology at Tufts, Levin found himself frustrated that his biology textbooks skirted the questions that most interested him. He thought it was natural for an undergraduate observing how a salamander regenerates a leg to wonder how the stump knew to grow until it was just the right size and structure and then stop. But bringing up such a question in biology class would earn a reprimand for using “bad terminology.” The prevailing dogma was that “knowledge” played no role — everything could be explained in terms of mechanistic chemical reactions, with no purposeful action involved. “That’s an unstated assumption,” Levin said. “My love of computer science made me very suspicious of things I heard in biology class, like ‘It’s a dumb machine.’ I don’t know that there are any dumb machines.” Levin went on to complete a doctorate in genetics at Harvard. On his first day of graduate school, he told one of his professors, an eminent cell biologist, that his background was mostly in computer science. “There’s no way you should be here,” the professor responded. “You should leave.” Levin stayed, but he never shook the feeling that his thinking was so unorthodox that he might get ejected from academia at any time. “I assumed pretty much until the day I got tenure — and even past the day — that ‘this is the day that I get kicked out,’” he said. “But I just figured I’ll go as far as I can and see what happens.” For his doctorate, Levin studied asymmetry in chick and frog embryos, uncovering the genes and electric circuits that enable developing embryos to distinguish left from right. The journal Nature celebrated his asymmetry work as a “milestone in developmental biology in the last century.” Levin said that he was even then developing his ideas about basal cognition — intelligence in cells and molecules — but he did not yet talk about them. “Nobody wanted to hear me saying weird stuff at that point,” he said. “Postdoc is pretty much the same thing: Keep your mouth shut.” Through many eye-catching experiments, researchers at the Levin Lab are decoding bioelectricity and building a case for recognizing intelligence in new places. In 2000, Levin began running his own developmental biology lab at the Harvard-affiliated Forsyth Institute. Eight years later, he moved the lab to Tufts, where it has attracted high-level funding, including $10 million from Microsoft cofounder Paul Allen in 2016 and $16 million from the Defense Advanced Research Projects Agency to support joint research with the University of California into improving wound healing . *** These days, the Levin Lab spreads across two buildings in Medford. Its researchers borrow techniques from cognitive psychology to measure cognition in things conventionally thought of as mindless — such as cells, molecular networks, and simple organisms — and use tools developed by neuroscientists to study how all cells, not just neurons, use bioelectricity to communicate, store information, and direct embryo formation. Through many eye-catching experiments, they are decoding bioelectricity and building a case for recognizing intelligence in new places. Levin working in the Levin Lab at Tufts University. Levin hopes that one day a cell will ask him a question or tell him a joke. He wants to build a robot to communicate with pi. He explained this robot twice to me, but I still did not understand — it sounded nuts. This is another communication problem he often encounters. “I have very thick skin, and I don’t mind it when people think it’s crazy what I’m proposing,” Levin said. “I’ve always felt pretty free to think how I want to, and the fact that everything was a constant mismatch with what everybody was telling me didn’t really bother me very much.” Before every unorthodox experiment his lab has conducted, “everybody has said it was ridiculous, impossible, couldn’t happen,” Levin told me. But he has always had a “different kind of intuition.” After all, why attempt the weird stuff if you do not think it could work out? “I have very thick skin, and I don’t mind it when people think it’s crazy what I’m proposing.” Levin said many of the scientists he recruits for the lab are attracted by his wilder experiments, but they sometimes balk when he assigns them their first project. “People often say, ‘I’m here because I love all the crazy stuff you’ve done in the past. Let’s do it. But this thing you’re asking me to do, it’s completely crazy,’” Levin told me. “I’m like, ‘Well, that’s kind of why you’re here, so let’s see how it goes.’ And usually it’s worked out.” The Levin Lab has found that you can use bioelectricity to make a flatworm grow the head of an entirely different species without altering its genomic sequence. The Levin Lab has found that a planarian flatworm can retain memories even after its head has been cut off and that you can use bioelectricity to make a flatworm grow the head of an entirely different species without altering its genomic sequence. They’ve also discovered that they can use bioelectricity to cause flatworms to grow two heads and no tail. When the two-headed worms are cut up, one might expect the new individuals to regenerate into one-headed worms because their DNA is unchanged. Instead, they regenerate into more two-headed worms. This is an example of the same phenomenon that attracted McMillen, the postdoc intrigued by deer antlers, to Levin’s lab. Just as a deer’s body seems to store a memory of its antler injury, a flatworm’s seems to store a memory of its two-headed state. Levin’s team suspects that bioelectric signals among non-neural cells play a role in this. Lately, McMillen has been spending his days at the Levin Lab imaging bioelectric signaling between cells using a combination of cutting-edge equipment and creative problem-solving: He once fixed an $800,000 ultrapowerful microscope with a single staple, and he uses a knife made from his own eyebrow hairs to cut thin slices of cells. He described himself self-deprecatingly as “more like a wildlife photographer than an experimental scientist.” It really goes to the core of this lab: listening to the data even when what the data tells you is weird. McMillen told me he loves the open-mindedness that prevails at the Levin Lab. Once, an undergrad studying bioelectric patterns in amputated frog legs noticed that the unharmed leg mirrored the pattern changes of the wounded limb quickly after amputation. Many labs might assume such a counterintuitive finding must be a mistake, but the Levin Lab’s senior researchers wanted to know more. The undergrad’s findings were ultimately published in the journal Development and opened a new avenue for understanding regeneration. “It really goes to the core of this lab: listening to the data even when what the data tells you is weird,” McMillen said. “It’s an absolute joy to be here because you never know what you’re going to find around the corner,” echoed Vaibhav Pai, a senior research scientist who works down the hall from McMillen. For his doctorate, Pai studied electrical resistance in breast cells, and he wanted to do postdoctoral research in bioelectric signaling beyond the nervous system. When he emailed Levin unprompted, he received a response 20 minutes later inviting him to send in a research proposal. “People who are attracted to these kinds of fringes always find each other,” Pai told me. In 2009, when he joined the lab, the team would get “a lot of letters, a lot of really nasty comments” accusing them of pseudoscience, tadpole torture, or attention-seeking, but these have “subsided” with every successful experiment, Pai said. He thinks today’s skeptics simply have “unrealistic expectations” for how quickly the lab should be able to make progress. “Look at how many years molecular biology has taken to get to where it is right now,” he told me. The \"living robots\" are helping researchers better understand cellular communication, biological development, and the possible forms life on Earth could take outside the constraints of evolution. Pai led me to Worm World, a small lab near his office, and opened a humming fridge to remove a petri dish of xenobots skating on agarose. Hailed as the “ first living robots ,” xenobots are programmable organisms made from living cells extracted from frog embryos. Levin co-led the development of these new life-forms, which could someday be used for drug delivery, industrial monitoring, or environmental cleanup. For now, the robots are helping researchers such as Pai better understand cellular communication, biological development, and the possible forms life on Earth could take outside the constraints of evolution. To the naked eye, xenobots resemble miniature sesame seeds or lice eggs. Under the microscope, though, they are lumpy, mottled blobs that jiggle and loop about, the cells having naturally clumped together and grown tiny hairs, or cilia, which the xenobots use like paddles to propel themselves. The frog cells seem to have searched through their evolutionary history to upregulate genes that might now serve them in novel environments. These include genes responsible for perceiving sound, making the cells particularly responsive to acoustic vibrations. The metabolism of a xenobot, meanwhile, is completely different from that of a frog. “They’ve reconfigured how they use energy to make it most efficient for their form and function,” Pai explained. The researchers believe these developments are evidence of cells’ innate ability to problem-solve and adapt to new environments. “We’ve had a number of scientific paradigms that have ripped up things we used to depend on. Physics tells you the universe is cold and dead, and neuroscience [says] that there’s no free will. Evolutionary theory tells you that everything just turns up.” As I peered at them through a microscope, the xenobots reminded me that in addition to demystifying the world, science can sometimes help us appreciate its magic. *** Levin enjoys a cult following that is unusual for a university professor. Many of his talks and interviews have hundreds of thousands of views online. He wondered if his work resonates because it helps address “the crisis of meaning” brought about by modern science. “We’ve had a number of scientific paradigms that have ripped up things we used to depend on,” he explained. “Physics tells you the universe is cold and dead, and neuroscience [says] that there’s no free will. Evolutionary theory tells you that everything just turns up.” Perhaps Levin’s work helps to reanimate the natural world with a sense of wonder and purpose. If our cells are intelligent, finding ways to communicate with them could unlock new options for addressing health issues. The key to making that happen, Levin said, is to build the right interface. That said, Levin realizes his ideas are not the easiest sell. Those most open to his theories of bodily intelligence — “all the alternative health practitioners and hippies” — are the most resistant to his insistence that machines have minds, too. He receives around 600 emails a day. Some are from aspiring researchers; others are from people who sound as if they could be insane. Sometimes he gets asked who his alien handlers are. “I wish I had alien handlers,” he joked. Sometimes he gets asked about his psychedelic stack. “This is all factory setting,” he clarified. “I don’t know what [would happen] if I did psychedelics. Maybe I would become very mundane.” Then there are the emails that haunt and motivate him, the desperate requests for help from people who want him to cure their cancer, heal their serious injuries, or undo their children’s severe birth defects. If our cells are intelligent, finding ways to communicate with them could unlock new options for addressing health issues. The key to making that happen, Levin said, is to build the right interface. One project at his lab has researchers building an interface to teach cells how to play Atari video games. Cells ought to be good at these games, Levin told me. After all, Pac-Man requires navigating a maze, and cells can navigate to targets through tissues. Meanwhile, Lunar Lander is an exercise in maintaining stability — in cells, we call this process homeostasis. Levin estimates those researchers are about a year away from a usable interface. Atari games are just the start. Levin believes it is “pretty much inevitable” that scientists will figure out how to harness bioelectricity to regrow human limbs, repair damaged tissue, fix birth defects, and effectively switch off cancer cells. Once researchers crack the body’s bioelectric codes, he posits, they will find ways to communicate with human organs to better identify what ails them and what they need. In theory, research such as Levin’s might eventually help humans become more like planarians — capable of endless regeneration and practically immortal. He envisions people one day developing platforms that translate these codes into natural language, leading to chats that currently sound impossible: “What’s going on with you, liver?” one could ask. The platform could then relay a response: “Well, your potassium levels have been out of whack, and I’m really stressed out. And I know what you’ve been eating, so I talked to the fridge …” In theory, research such as Levin’s might eventually help humans become more like planarians — capable of endless regeneration and practically immortal. But there is an unexpected, understudied barrier to immortality that he calls the “boredom theory of aging.” What does a goal-seeking system do after it meets its objective? Computer models of development seem to spontaneously fall apart once they exhaust their goals. Flatworms cheat death by constantly breaking themselves up and regenerating. Perhaps you could interpret the boredom theory of aging as a moral challenge: What would humans hope to accomplish with their endless lives? Levin sees things more pragmatically. “If you want to live forever, I think you can, but maybe not in the same format,” he said. “Maybe if you want to live forever, you can be a standard human for 500 years, but if you want to keep going, you have to change things out. You might need some wings, or you might need some gills.” Until then, Levin lives with a sense of urgency. He wakes up at 4:30 a.m. daily, and as I discovered during our time in the park, he speaks fast and walks faster. He knows there is so much physical suffering in the world, and he believes he might be able to help alleviate it. He just needs more time, and yet time is fleeting. He is a being with God-sized goals, trapped — at least for now — in an all-too-mortal body. This article Two-headed worms, eyes growing on tails, and cells learning Atari: Inside the strangest lab in biology is featured on Big Think .",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://bigthink.com/science-tech/aliens-under-the-microscope/": {
+"source": "Big Think",
+"title": "The Stanford scientist fighting for access to the government’s UFO files",
+"link": "https://bigthink.com/science-tech/aliens-under-the-microscope/",
+"doi": "",
+"date": "2026-12-16T17:00:00+00:00",
+"summary": "Around 2014, Garry Nolan, a professor of pathology at the Stanford University School of Medicine, was at a bar with a friend from the National Cancer Institute. The friend offered a warning to Nolan: That UFO stuff you’re interested in could ruin your reputation. Garry Nolan By then, Nolan was an established Stanford scientist — a full professor who had started a handful of biotech companies, secured dozens of patents, published more than 100 papers, and, in 2011, helped pioneer CyTOF, a single-cell analysis technique used in labs across the world today. By all accounts, he had built a distinguished career as a scientist. But a couple of years prior, Nolan had volunteered his scientific expertise for an unusual project: analyzing the mummified remains of a 6-inch humanoid discovered in Chile’s Atacama Desert in 2003. Some people claimed that the body, which had a large head and other odd features, was an alien. After Nolan and his team studied X-rays and genetically analyzed a bone sample from the remains, they concluded, to the protests of some in the UFO community, that it was not an alien but rather a human preterm female displaying several mutations. As a scientist, he felt there was no reason to take open questions off the table, even ones that sound far out. The results of the Atacama study didn’t quash Nolan’s interest in the idea that extraterrestrial life may have visited Earth — an interest grounded in close encounters he said he experienced in childhood — nor did his friend’s concern make him think he should stop studying it. As a scientist, he felt there was no reason to take open questions off the table, even ones that sound far out. So, to his friend’s warning, he replied: You sound more like a priest than a scientist. “If I had slapped him in the face, it would have been less damning,” Nolan recounted before acknowledging the combativeness in his defense of inquiry. “Maybe I’m the dogmatic one in saying that this is the contract that we basically signed when we got our PhDs: to be open-minded. “But, as the saying goes, not so open-minded that your brains fall out.” A shift in the conversation The idea that aliens might be visiting our planet has fascinated the American public since 1947, when pilot Kenneth Arnold reported seeing a series of strange shimmering objects over Mount Rainier in Washington; newspapers called them “flying saucers,” coining the term. That same year, the U.S. Army Air Forces made global headlines by claiming it had recovered a “flying disc” that crashed in Roswell, New Mexico. Officials retracted the claim within a day, saying it was a weather balloon. Lenticular clouds, like these over Mount Sumbul, are often mistaken for UFOs; similar formations appear over Mount Rainier. Credit: Getty Images Since then, the belief that UFOs — or, as they’ve recently been rebranded, unidentified anomalous phenomena (UAPs) — have visited Earth has largely been considered fringe. It is seen as the stuff of Hollywood blockbusters but not worth serious study or media coverage. That arguably changed in 2017, when The New York Times published an article about a “shadowy” Pentagon program that had been collecting information on UFO sightings, including reports from U.S. military members. Since 2022, the U.S. Congress has held several public hearings during which U.S. military personnel and scientists testified about UFO sightings, UFO-related government programs, and even the alleged retrieval of “nonhuman biologics.” The UAP Science Advisory Council — launched to make sense of UAP sightings and determine whether they could pose national security threats — comprises nearly a dozen scientists, including Nolan. In May 2026, the Trump administration began publishing a series of files on UFOs, including some formerly classified images, videos, and documents. So far, neither the files nor the congressional testimonies have produced decisive evidence for extraterrestrial life. The following month, the administration launched the UAP Science Advisory Council to make sense of UAP sightings and determine whether they could pose national security threats. The council comprises nearly a dozen scientists, including Nolan, whose path to becoming a federal UFO adviser started long before the Atacama study. Nolan’s family moved from the United Kingdom to Connecticut in 1963, when he was 2 years old. His parents saw a predilection for science and bought Nolan a microscope, an electronics kit, and a Gilbert chemistry set. “That would never be allowed today,” he told me. “I mean, I could have poisoned myself 20 times over.” By the age of 5 or 6, he knew he wanted to be a biologist. At 8, he saw a star map in National Geographic that inspired him to picture distant civilizations. As soon as he could, Nolan began reading “hard” science fiction, a subcategory that emphasizes scientific logic, and he gravitated toward stories with aliens. He liked imagining nonhuman perspectives and alternate evolutionary pathways. Over time, he moved from Isaac Asimov and Larry Niven to Neal Asher and Iain M. Banks, and he began to wonder about futuristic artificial intelligences and nanotechnologies. Today, he credits science fiction with making him a better scientist by expanding his sense of the possible. Years later, Nolan saw an alien face with big, black eyes on a book cover. He recognized it as the same figure he had seen in his bedroom at age 6. Around the same time he was discovering his love for biology and science fiction, Nolan had two profound experiences. When he was about 6 years old, he said he woke up at night to see creatures staring at him; this happened several times over the course of a few weeks. Then, while delivering newspapers around the age of 12, he saw a large object hovering over him at the height of the trees, illuminated and blocking out the stars. At the time, he told me, he wasn’t thinking that these were encounters with aliens, but years later, he saw the cover of the 1987 book Communion: A True Story , which depicted an alien face with big, black eyes, and he recognized it as the same figure he had seen in his bedroom. Today, Nolan runs his own lab at Stanford where students and fellows conduct research in genetics, immunology, computational biology, and more. Nolan studied genetics at Cornell. He followed that with a doctorate at Stanford, where he worked with Leonard and Leonore Herzenberg, a husband-and-wife team best known for developing a method that uses fluorescent tags to sort and quantify cells. In 1990, he became a postdoc in the MIT lab of David Baltimore, who had won a Nobel Prize for his work on tumor viruses. “When I came from the Herzenberg Lab, they were basically hippies from Brooklyn,” Nolan told me with a laugh. “Their lab was basically a commune, and then when I went to David Baltimore’s lab at MIT, it was much more traditional science. … But to a one, all of my mentors taught me open-mindedness.” In his career, Nolan has codeveloped a cell line that’s been adopted by thousands of labs and invented a new way to mass-produce retroviruses, a subset of viruses that have become useful vectors for gene therapy. Today, he runs his own lab at Stanford — the Nolan Lab — where students and fellows conduct research in genetics, immunology, computational biology, and more. More broadly, he is interested in identifying what new types of data are required to answer open questions, as well as what tools or techniques are needed to collect and analyze that data. “In a way that’s different from anybody else I’ve met, [Garry] is able to work across domains, which is a big deal,” Michael Angelo, a pathologist who joined Nolan’s lab as a postdoc in 2012 and now runs his own lab at Stanford, told me. “He’s also able to attract really talented people.” At any given time, the Nolan Lab might include biochemists and developmental biologists alongside computational scientists developing new ways to analyze data and engineers building fluidics platforms. “It was a very lively environment with a lot of really bright people that share this common interest of wanting to do something at the intersection of all that stuff,” Angelo said of the lab. It was all guided by Nolan’s “tremendous amount of vision for knowing where things need to go and drawing in the people to make it happen.” Nolan’s work would eventually draw in some unexpected people, ones with high-level security clearances. ET-curious The documentary publicly signaled that Nolan was up for objectively exploring the weird, and after its release, he received a visit from an ex-CIA official and an aerospace executive. In 2012, Nolan was browsing the internet when he stumbled across an image of the 6-inch humanoid found in Chile. It reminded him of the creatures he had seen in his bedroom as a child. He had offered to analyze the remains after learning that filmmakers were producing a documentary, Sirius (2013), that would present the specimen as possibly alien. The documentary publicly signaled that Nolan was up for objectively exploring the weird, and after its release, he received a visit from an ex-CIA official and an aerospace executive. They came bearing case studies of pilots and intelligence officers who suffered from odd cognitive and neurological conditions. The men showed Nolan MRI scans of the sufferers’ brains and asked him to test their blood using instruments he had codeveloped. In most of the cases, Nolan saw similarities with people appearing to suffer from Havana syndrome, a controversial condition associated with headaches and hearing loud sounds, allegedly caused by exposure to energy weapons. However, 10 or so cases stood out to him. These sufferers had reported anomalous encounters, and many had an unusual density of neural connections in a part of the brain associated with intuition and higher cognitive functions. The work inspired him to publish several papers linking brain anatomy to cognition in other populations. “I went after the so-called debunkers. I said, ‘If you wear the word debunker as a badge of honor, you’re not a scientist.'” Other people with top-secret clearance came to Nolan with projects. Meanwhile, he waded into UFO debates on Twitter (now X), where he urged participants to think more logically. “I realized these guys are going around in circles,” he said. “Frankly, I went after the so-called debunkers. I said, ‘If you wear the word debunker as a badge of honor, you’re not a scientist.’” He’d approached the Atacama skeleton not as a debunker but as someone genuinely wondering what it was. His visibility in the UAP community rose, and he met Jacques Vallée. Vallée — who is now 87 and was the real-life inspiration for the character Claude Lacombe in Steven Spielberg’s Close Encounters of the Third Kind (1977) — worked as an astronomer and computer scientist in France before becoming a venture capitalist in Silicon Valley. He’s written many books about UAPs and proposes they come from other dimensions. Vallée recalls hearing about Nolan and inviting him to lunch. “It didn’t go well,” he told me. Nolan wanted to talk about advanced life on Mars, but Vallée had mapped Mars early in his career and thought any life there would be primitive. “We started on the wrong foot entirely,” Vallée said. They got over the rough start and learned more about each other’s work. Vallée said he found Nolan’s research to be “extraordinary.” At some point, Vallée got his hands on a sample from a 1977 UFO sighting in Council Bluffs, Iowa. Witnesses had reported seeing a reddish ball fall from the sky near an airport in the city. The impact left a pool of molten metal and provoked many questions. Vallée gave Nolan a solidified fragment of material found at the site to analyze in his lab. In 2022, they published their findings in Progress in Aerospace Sciences , reporting nothing extremely out of the ordinary but vaguely hinting at nonhuman engineering: “Could liquid metal be part of some propulsion or power generation system?” (That wasn’t the only possible extraterrestrial explanation for the material. “For all I know, they’re flushing the toilet,” Nolan told podcaster Joe Rogan in 2025.) Artist’s rendering of a reported UAP incident near a sensitive U.S. site, Oct. 2023, per a federal agent’s account. Credit: War.gov Peer-reviewed scientific journals such as Progress in Aerospace Sciences very rarely publish papers related to UAPs, but Nolan believes his approach to the subject is what led to this exception. He was able to get the paper published in a mainstream journal “because I didn’t have any conclusions,” he told me. “I just said, ‘Here’s the data. I don’t know what it means. Here are some speculations about what it could mean.’ But that’s it.” Nolan has since analyzed materials taken from two other UAP events: 1947’s Roswell incident and a 1957 incident in Ubatuba, Brazil. I just said, ‘Here’s the data. I don’t know what it means. Here are some speculations about what it could mean.’ But that’s it.” Skeptical of skeptics Part of running a lab is teaching others how to think. Nolan said sometimes grad students will pick his brain over lunch, asking about the source of his creative ideas. His answer to them is twofold. “One, you have to imagine the inevitable,” he said. Researchers must understand where the field is heading and get there first. “The other thing that makes one a good scientist,” he said, “is being able to mentally iterate all the possibilities of what might explain the data that you see.” The explanations should then be categorized: scientifically reasonable and provable, scientifically reasonable and unprovable given current instruments, and formally possible but unlikely (for example, that “micro elves run the universe”). He believes aliens fall into the second category given the cumulative evidence so far, including the alignment of witnesses’ stories. “I’m still looking for that final bit of evidence that turns my suspicions into proof that another scientist, and even a layperson, could look at and agree,” he told me. Nolan said he is good at this and, with apologies for bragging, that he’s also good at “seeing when data off the curve needs to be answered.” Such data could be just a technical hiccup or a sign pointing toward a Nobel Prize. He will often ask his students to go a few slides back in their PowerPoint presentations to address an ignored data point. He wants to give people permission to ask about outliers, in his lab and elsewhere. “I’ve now created a bunch of mini-mes, for better or worse,” he told me. I think his predisposition to look at [UAPs] with an unbiased eye and decide for himself if there’s anything to it, that’s the same skill set that’s made him really good at conventional science. Vallée has seen Nolan’s incisiveness and inquisitiveness in action. He sometimes takes Nolan to visit companies in his investment portfolio. “I’ve seen him say ‘back up’ very nicely and politely, then say, ‘There’s a different way of thinking about your problem,’ and take it to a different level,” Vallée said. “Even to engineers who are Silicon Valley veterans, leaving them stunned with a new idea that Garry would just propose in free conversation.” Nolan is drawn to data off the curve no matter what the domain is. I asked Angelo if he saw a contradiction between Nolan the established scientist and Nolan the UAP chaser. “I actually see a contradiction in not investigating both,” Angelo said, later adding, “I think his predisposition to look at that with an unbiased eye and decide for himself if there’s anything to it, that’s the same skill set that’s made him really good at conventional science.” “If you actually look at any of my 350-plus papers, very rarely do we ever come to a conclusion. We leave ourselves zillions of diplomatic exits because one of my modi operandi is: Science is right today, it’s wrong tomorrow, but it’s righter the next day.” “I think it’s an extension of his curiosity,” Padmanee Sharma, an immunologist at the University of Texas MD Anderson Cancer Center who collaborates with Nolan, said of his interest in UAPs. “That’s what I love about Garry. You say, ‘How can we do this?’ and Garry’s like, ‘Huh, that’s an interesting question. Let’s try to figure that out. What’s the tool that we need? How do we build that tool?’” Though Nolan has said he’s 100% certain on a personal level that aliens have visited, he knows that doesn’t meet the threshold of science. “If you actually look at any of my 350-plus papers, very rarely do we ever come to a conclusion,” he said. “We leave ourselves zillions of diplomatic exits because one of my modi operandi is: Science is right today, it’s wrong tomorrow, but it’s righter the next day.” I have been told time and time again in my career that something I wanted to build or something I wanted to do was ridiculous and wouldn’t work. Just as he teaches students to think like scientists about biology, Nolan feels the need to teach scientists to think like scientists about UAPs. While his friends describe him as warm and funny, he can be prickly toward those he considers closed-minded, to the point of discouraging open discussion. He’s called out debunkers by name, describing Neil deGrasse Tyson as a “bully.” (Tyson declined to comment.) When I interviewed Nolan for The New Yorker a few years ago, he refused to be included in the article if I also planned to interview Mick West, a prominent UAP skeptic. At the first meeting of the UAP Science Advisory Council, Nolan preemptively put Michael Shermer, cofounder of the Skeptics Society, on notice. “I made the insistence that it’s fine to have somebody who is skeptical by nature, but I’m a scientist,” he told me. “I’ve been trained to be skeptical, so I don’t need to be taught skepticism.” He likes Shermer, by the way. (Shermer confirmed this account with me and added, “I am hoping that my colleagues on the council who are less skeptical than I am are right!”) I got another peek at Nolan’s prickliness while writing this story. When I emailed some follow-up questions regarding his stated belief that aliens have visited Earth, he said “belief” was the wrong word, threatened to discredit me online if the piece insinuated such belief, and told me to apologize for even asking about it. Nolan told me he sometimes reflects on where he gets the confidence to be so outspoken in the face of stigma and criticism. He has identified a couple of influences. One is that he’s openly gay. “I think being open to myself and being confident about that helped my science,” he said. Another is his academic track record. “I have been told time and time again in my career that something I wanted to build or something I wanted to do was ridiculous and wouldn’t work,” he said, but he saw a path and did it anyway. We want answers The study of UAPs might still be considered fringe within the scientific community, but Nolan likes to think he’s opened the door for other scientists to start taking them seriously. In 2022, he started the Sol Foundation with Peter Skafish, an anthropologist, and David Grusch, a former Air Force officer. (Vallée is an adviser.) They aim to create an arena for serious discussion of UAPs. The foundation has held three symposiums and published several white papers on orbital threats, health risks, religious concerns, government disclosure, and reverse engineering. As for what would constitute scientific proof of alien life to Nolan, he said multisensory recordings of apparent alien craft would move the needle, as would obtaining engineered materials that humans cannot make. Nolan said that the UAP Science Advisory Council is fighting for access to data to discuss. Members have clearance at different levels, but no one has top-secret clearance, and that is not easy to get. “They visited every one of my neighbors nearby,” Nolan said. “I couldn’t make that special agent crack a smile. At all.” We still don’t know whether aliens even exist, though. Nolan has worked with an organization called Skywatcher that has been sending electromagnetic “dog whistles” into the skies for years. It claims to be able to summon and film UAPs on command. (Nolan has been there and seen “interesting” things happen but said they need “more validation.”) Rep. Eric Burlison, R-Mo., who serves on a House task force that investigates UAPs, recently said that he was briefed on an event during which the intelligence community did something similar and saw glowing orbs or “plasmoids,” but added that he could not obtain the full report. When I joined one Zoom meeting with Nolan, he was finishing a call with someone on the council about trying to get access to that report. As for what would constitute scientific proof of alien life to Nolan, he said multisensory recordings of apparent alien craft would move the needle, as would obtaining engineered materials that humans cannot make. That could require new instruments that examine them at the atomic level — tools he’d love to invent. Here he is inspired by biology. “The machines that are made of the proteins, RNA, etc., in our body are all multifunctional,” he said. “Every atom in every protein has multiple functions. Every protein has dozens of functions. … In my estimation, anything that is going to design advanced materials is going to build at the atomic level.” Short of that, Nolan is most influenced by consistency among witnesses’ reports and by the people he’s talked to who say they have worked on reverse-engineering alien artifacts. He knows that he can’t take these reports as proof. What he can do, though, is use his standing to help push the world of UFO research — currently a Wild West of shaky videos, anecdotal experiences, and unconstrained speculation — closer to the world of reputable science and, perhaps, closer to answers. This article The Stanford scientist fighting for access to the government’s UFO files is featured on Big Think .",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://bigthink.com/history-society/living-in-a-dead-universe/": {
+"source": "Big Think",
+"title": "How humanity discovered that the universe is (mostly) dead",
+"link": "https://bigthink.com/history-society/living-in-a-dead-universe/",
+"doi": "",
+"date": "2026-12-16T17:00:00+00:00",
+"summary": "What would happen if the Sun went out? That question found its way into Frenchman Benoît de Maillet’s mind sometime around 1700, when he was serving as a diplomat in Cairo. Perhaps influenced by the endurance of the nearby Pyramids of Giza, de Maillet concluded that human beings would similarly endure. Even if the Sun’s fire were extinguished, people should not be alarmed, he argued in his manuscript Telliamed . Humans would need only to stockpile crops and patiently wait for the deorbited Earth, careening through space’s void, to find itself within the gravitational embrace of another star. The only challenge during this interstellar jaunt would be practicing “restraint” before new harvests could be nurtured under the rays of an unfamiliar Sun. And if Earth’s orbital inclination shifted in the process, meaning previously temperate nations suddenly found themselves at the poles, their residents would simply migrate, de Maillet helpfully explained. In 1821, another Frenchman, Éléonor-Jacques-François de Sales Guyon de Montlivault, was captivated by another question: Why do deeper strata abundantly contain skeletons of unfamiliar beasts but zero human remains? The best explanation he could find, which he then published in a pamphlet, was that Earth originally housed beasts alone and humans were aboriginal to the Moon. Montlivault suggested that catastrophic tidal waves, precipitated by the Moon’s close approach with Earth, extinguished all those Earth-born beasts now only found as fossils, while also whisking our ancestors from their lunar abode to a new terrestrial one. This transpired through gravitational sloshing of ocean and atmosphere, transfused from Moon to Earth, as the celestial bodies grazed past each other. Montlivault envisioned our ancestors being thrown through space’s void like shipwrecked sailors. These conjectures, lunatic though they now seem, reveal something profound: Only very recently have people grasped the fact that complex organisms, unshielded, cannot survive beyond Earth’s atmosphere. For most of history, there was little reason to assume that life wasn’t omnipresent, eternal, and therefore cosmically indestructible. Whatever it is that “life” ultimately turns out to be, we know one thing for sure: Both the emergence and the persistence of biological complexity depend on conditions that are far from universal in time and space. Life could well be cosmically rare — and, perhaps, also cosmically special. Coming to apprehend this stands out as one of science’s most epochal, albeit underappreciated, discoveries. What follows is the story of how humans began grappling with the realization. § According to science’s current picture of the universe, almost all of it is dead. That is, it’s inorganic, mostly hydrogen and helium. Life is highly localized in space and time: Earth over the past 4 billion years or so. It may exist — or have existed — elsewhere, but we simply do not know. When scientists look deep into space, sterility scowls back. The only confirmed place life exists is within a thin film coating Earth, occupying roughly 1/367 of the globe’s entire diameter, and our planet didn’t even begin hosting this life until nearly 10 billion years of apparently lifeless cosmic history had passed. This is a radical departure from the living universe most of our ancestors believed they occupied. Almost every place they could access was teeming with life, and so they understandably assumed life was everywhere . To these humans, life was not a unique or regionalized type of matter but an omnipresent, constituent fact of nature. The old mythologies did not envision gargantuan swathes of existence entirely devoid of all psychic or vital animation, as modern science does. The underworlds and afterlives of past humans were hardly places of insensate, unconscious inactivity, even if their denizens were envisaged as incorporeal or disembodied. Vitality, corporeal or not, suffused existence. For premodern peoples, there simply was no distinction between the organic and inorganic as we now understand it. Believing fully formed, complex organisms regularly emerged effortlessly from slime or dirt, rather than from wombs or eggs, they imagined the boundary between organized and unorganized matter as immensely porous. Speaking empirically, this is also understandable: The effort required to keep food unspoiled testifies to how readily organic superfluity — from mildew to maggots — seems to appear from nowhere. In medieval cosmologies, both Islamic and Christian, there was simply no region of the universe that wasn’t populated by some form of life. Again, life was not some specifiable or localizable phenomenon but a universal quality, coeternal with existence itself. Plato, indeed, granted it to the universe. Writing in the 4th century B.C., he deemed the cosmos a living organism, albeit one “unaging and untroubled by disease.” And what might a universe eat, given nothing is outside of it? Plato concluded it feeds “from its own waste.” Later notables, such as the Roman atomist Lucretius, echoed this view, claiming that the “aggregate of all things is constantly refreshed.” Put differently, nothing dies — it is only recycled and reborn. Engraving depicting Hildegard von Bingen’s first scheme of the universe, dated 12th century. Credit: Alamy Similar ideas percolated through the Middle Ages. From the writings of mystics such as Hildegard von Bingen to those of ecclesiastical titans including Thomas Aquinas, scholars remained convinced that creation is a purposive, organic unity in which everything somehow serves every other thing, like the cells and tissues of one larger body. What’s more, in medieval cosmologies, both Islamic and Christian, there was simply no region of the universe that wasn’t populated by some form of life. Existence was thought of as a series of nested orbs, each bustling with activity. Moving concentrically outward from Hell in the cosmic basement, up through Earth’s sin-laden slums, toward Heaven’s blisses at the outermost extremity, they imagined every one of the cosmos’s echelons as inhabited , whether by demon, human, or angel. The Quran, indeed, makes clear that divinity “has dispersed creatures” through all the “heavens and earth.” To peer into the night sky was to look not at a barren vacuum but at a vast, bristling hierarchy of nonhuman agencies. Angelic celestial beings impelled the planetary motions, just as we drive the motions of our limbs. As the 11th-century Persian philosopher Ibn Sina insisted, the firmament itself “is an animal.” § This amniotic cosmology — where all life is contained, without exception, by more encompassing and environing forms of life — only started to fade with the beginnings of modern science in the 16th century. The newly cavernous universe revealed by the telescope was, as the French philosopher Blaise Pascal put it in the 17th century, typified by “infinite spaces.” One might think that this new cosmology would have toppled the idea of omnipresent life, but it did not. In the history of human belief, old habits die hard. Engraving depicting elemental chaos, dated 17th century. Credit: Alamy In 1632, Galileo Galilei considered the possibility of an Earth void of organic change and growth, one converted into an immense, inorganic mass. However, he deemed such sterilization not only morally repugnant but also naturally impossible. The Tuscan telescopist extended the same reasoning to “other Globes of the World.” What, after all, would a planet exist for if not to host exquisite life? Fifteen years later, the Cambridge philosopher Henry More recycled Plato’s idea that the living universe is a perfect recycler. He argued that what appears like death or decay is, in every instance, merely nature making room for new life. Nature is “never-dying,” he wrote , because it conserves all its “spermatick life” to “infinitie.” There is no killing principle, for nature is throughout nothing but life. Throughout the Enlightenment, this viewpoint was repeated ad nauseam , to the point that it became unquestioned common sense. The poet Christopher Smart, lyricizing around 1760, encapsulated it well by declaring that “putrefying matter” is but the cradle of new “combinations of creatures.” In such a scheme, life is fundamental, and what’s dead or nonliving is a mere brief interlude of inactivity between organic resurrections. Moralists even claimed that the wanton destruction of entire solar systems, which they assumed were populated to the point of saturation, must somehow feed and therefore benefit the cosmic whole by enabling greater forms of life. As the German idealist Johann Gottlieb Fichte summarized in 1799: All death in nature is birth, and precisely in dying does the augmentation of life visibly appear. There is no killing principle, for nature is throughout nothing but life. It is not death which kills, but rather a more living life which, hidden behind the old life, begins and develops. This was not just allegory or poetic nicety. The century’s most influential naturalist, Georges-Louis Leclerc, Comte de Buffon, made this clear. In 1749, he argued that matter’s default state is organized. He arrived at this conclusion by first observing that the “quantity of living and vegetating things” is always reproductively increasing, whereas the same does not apply to the “quantity of stones or other raw materials.” “If matter is not entirely organized,” Buffon wrote, “it is only because organized beings kill one another.” Putting this into relief, he calculated that if all the offspring of one elm seed survived to produce their own offspring, which themselves survived and germinated, it would take only 150 years to convert the entire bulk of our planet into arboreal biomass. Using similar assumptions, he estimated it would take a mere 30 years to inundate Earth’s entire surface with hen’s eggs. From all this, Buffon concluded that all “brute matter” is made, ultimately, from the remains of dead organisms. In other words, there’s no partition of chemistry or matter that precedes living processes and requires no relation to biology. To support his conclusion, Buffon pointed to the recently apprehended fact that marbles, peats, and so many other “earths” are formed from anciently crushed organisms. § Such conclusions might seem outlandish now, but Buffon was far from alone in his beliefs. Throughout the 1700s, various naturalists assumed that the universe was pregnant with the indestructible seeds of latent life-forms. Like zygotes, all they required was a suitable substrate into which they could implant, and up would spring a fully adapted species. Adding to Buffon’s idea that biology precedes geology, naturalists could conjecture that somehow, in space’s void, life could germinate planets rather than planets germinating life. None other than Erasmus Darwin, grandfather of Charles, proposed such a view. Nodding to the ways coral polyps generate fresh islands, the English physician proposed in 1791 that Earth began as one universal ocean, swarming with zooplankton, protists, and other microorganisms. These, he claimed, thereafter “generated” the world’s solid body through “vegetative” processes: digesting nutrients, converting them to shell, and thereby precipitating a planet, layer by painstaking layer, from the cumulated carapace of eons of expiring microorganisms. Throughout the 1700s, various naturalists assumed that the universe was pregnant with the indestructible seeds of latent life-forms. From limestone to chalk, such biologically generated strata make up “the greatest part of the Earth’s crust, as far as it has yet been penetrated,” Darwin wrote before proclaiming it “probable that animal mucus” is the universal precursor to the solid parts of the globe. In other words, Darwin suspected that entire worlds are composted by slimy sea creatures secreting terra firma as a metabolic by-product. He gestured vaguely to an “original nucleus” of Earth that preceded such biotic processes, but commentators agreed that Darwin’s overarching vision implies planets are forged by “animalization” rather than the reverse. This is presumably why he added the Latin motto “ E Conchis Omnia ” — or, “everything from shells” — to the Darwin family coat of arms . Erasmus Darwin suspected that entire worlds are composted by slimy sea creatures secreting terra firma as a metabolic by-product. All this meant, for Erasmus Darwin, that even the mountain must have once partaken in life’s economy of accreted pleasures. England’s limestone peaks appeared to him as “mighty monuments of past delight.” For Darwin, planets were the graveyards of plankton. § Around 1830, the poet-philosopher Samuel Taylor Coleridge concurred with Erasmus Darwin. Scribbling in his notebook, he eagerly affirmed a “conjectural origin” for Earth’s continents “in the mighty power of Life.” However, the first cracks were beginning to form in the biocentric worldview that had held sway over so many generations of humans. The first cracks were beginning to form in the biocentric worldview that had held sway over so many generations of humans. Though an understanding that Earth is surrounded by an atmosphere coalesced earlier — polymaths such as Robert Hooke calculated how high the column of gases extended as early as 1662 — it was only in the early 1800s that its protective nature started to become undeniable. That’s when the mathematician Joseph Fourier, the first person to publicly note the heat-retaining effect of Earth’s atmosphere, became the first to attempt to assign a specific temperature to outer space, calculating its baseline to be minus 50 degrees Celsius . He was on the right track but underestimated how cold it was. (The cosmic microwave background radiation has a temperature of approximately minus 270 degrees Celsius.) More importantly, his work threw into crisp relief the fact that, without compensating protections against the universe’s “infinitely intense cold,” our “living world,” as Fourier put it, “could not survive.” As the 1800s opened, geologists began to agree that the hulking majority of Earth is inert rock, sprinkled only here and there at its surface with residues of previously living things. No longer would the wider cosmos seem so amniotic. The resulting thinness of life’s domain struck Fourier, who remarked that Earth’s organism-friendly surface is sandwiched between “an immense region” above, more frigid than the freezing point of most elements, and a “solid mass” below, the “central heat” of which would incinerate anything alive. Rather than peering outward into space, it was digging into the mineral mass of our own planet that finally buried the previous vision of an umbilically connected cosmos. § As the 1800s opened, geologists began to agree that, despite Erasmus Darwin’s earlier theorizations, the hulking majority of Earth is inert rock, sprinkled only here and there at its surface with residues of previously living things. As the Swiss geologist Jean-André Deluc put it in 1809, almost all our planet’s strata were “produced antecedental to the existence of organized bodies upon our globe.” Or, as the French naturalist Georges Cuvier wrote three years later, “Life has not always existed,” and it is easy, stratigraphically speaking, “to recognize the point at which it began to deposit its products.” The evidence proved that, by volume, most planetary matter preceded biology and required no living processes for its formation. In other words, most of the Earth is abiogenic and inorganic. What’s revealing is that, before this time, the word inorganic meant almost the opposite of what we now understand it to mean. Previously, it referred to incorporeal or discarnate beings, like angels or ghosts, whose life force was not confined to fleshy bodies like ours. The 18th-century theologian Thomas Burnet wrote that angels have “inorganical” bodies on account of their ethereal lack of fleshiness. But then, around 1800, the word stopped referring to “spirit” and started referring to “rock.” By then it was undeniable that many chemical elements and compounds required no life for their formation and, consequently, the word inorganic went from denoting the life of the nonphysical to denoting the physics of the nonliving. Writers began talking of that “assemblage of brute, inorganic bodies” comprising “the mineral kingdom,” to quote the British author Richard J. Sullivan. How telling that, before the disillusionment sparked by modern science, the English language contrasted life only with its own spiritual afterlife. But then, following the discoveries of the geologists, life instead became opposed to the insensate stuff that environs, precedes, and will outlast all living things. The “inorganic” went from describing angelic bodies to abiotic ones: The opposite of life was no longer the spiritual but the mineral. By discovering a time before life on Earth, geology undermined the cosmological idea that it is universal throughout space: If life has not always existed here, why assume it reliably exists everywhere else? It wasn’t long before influential scientists, such as the Belgian paleontologist Louis Dollo, were inventing terminology to refer to this shift: specifying an azoic period before all life, a euzoic period when conditions are conducive to life, and an apozoic period that follows the extinction of life. By discovering a time before life on Earth, geology undermined the cosmological idea that it is universal throughout space: If life has not always existed here, why assume it reliably exists everywhere else? Accordingly, by the mid-1800s, philosophers such as Arthur Schopenhauer were grumbling that it had been preposterous for anyone to have ever claimed the whole world itself is an organism, particularly when life constitutes a mere “moldy film” clinging to a spinning ball of dead minerals. Nonetheless, conviction in the eternity, omnipresence, and indestructibility of biology itself clung on — by going off-world. § Even if complex life could not survive in space’s void, the idea of indestructible seeds imbuing the cosmos remained available as a bastion from which to argue for the irreducibility of the organic to the inorganic. In the late 1800s, several prominent scientists endorsed the idea that life circulates through the universe in the form of hardy “spores” floating through space. Cosmic voids are vast, nearly empty regions of space that make up roughly 80% of the known universe. Credit: Andrew Pontzen / UCL Physics & Astronomy In the late 1800s, several prominent scientists endorsed the idea that life circulates through the universe in the form of hardy “spores” floating through space. Later called “panspermia,” this hypothesis enabled conjecture, as the Swedish scientist Svante Arrhenius put it, that “organic beings are eternal like matter itself.” That is, rather than ever beginning, life simply cycles endlessly from system to system, from planet to planet, and has always done so. The emergence of this view meant that, in 1871, the British physicist William Thomson could maintain that the catastrophic “blasting” of a planet “clothed” in organic matter is nothing but an opportunity for seed dispersal: causing innumerable “small fragments carrying seed” to be “scattered through space.” The denial of death, accordingly, remained very much alive. To Thomson, the detonation of a biosphere is not a tragedy or loss but, essentially, a spermatic explosion, like a puffball fungus. Linking it to the views of ancient cosmologies in 1899, the French philosopher André Lalande declared that “nothing rules out” the theory that Earth received a “seeding of germs” from interstellar space or that the planet itself has “scattered into space the seeds of terrestrial species capable of continuing their evolution elsewhere.” (Other panspermists rejoiced over the implication of their theory: that all life, everywhere, is biologically related and, thus, never truly alien.) Lalande cited the fact that “organic seeds” are known to endure extreme cold, and, in an echo of Buffon’s heady calculations concerning hen’s eggs and elm seeds, he marveled over his belief that “the smallest germ tends toward the conquest of the universe.” § As the 1900s opened, the field of high-energy radiation physics exploded in the wake of the shocking discovery of radioactivity, and the reality of a universe humming with deadly emissions bedded in: It isn’t just cold up there; it’s also filled with life-sterilizing rays. Illustration titled “Man and Universe” from Harmsworth History of the World, an encyclopedia published in 1907. Credit: Alamy By 1910, the French biologist Paul Becquerel, a nephew of the physicist who discovered radioactivity, was already testing these newly discovered conditions of outer space on microbes and spores. He demonstrated that, despite being able to withstand cold, microorganisms could not survive exposure to ultraviolet emissions. Accordingly, he announced, the interstellar expanses must be sterile and panspermia false. Becquerel further reasoned that this conclusively toppled any remaining conviction that life must be coeternal with inanimate matter and, thus, cannot be ultimately derived from what is inorganic. In other words, all life, no matter where or when, must have begun . The reality of a universe humming with deadly emissions bedded in: It isn’t just cold up there; it’s also filled with life-sterilizing rays With panspermia forced into retreat, the 1920s saw the formulation of the first scientific theories seriously conjecturing how the most rudimentary forms of life could have emerged from nonliving chemistry. No longer assuming complex animals easily and regularly coalesce from dirt, these theories innovatively proposed that atmospheric conditions early in Earth’s history may have enabled the gradual chemical evolution of complex organic molecules from inorganic ones. This outlook became known as “abiogenesis.” The physical conditions under which life is possible form only a tiny fraction of the range of physical conditions which prevail in the universe as a whole. Addressing London’s University College in November 1926, the English cosmologist James Jeans summed up the new view of life: Given recent breakthroughs in radiation physics, it had become clear that “the physical conditions under which life is possible form only a tiny fraction of the range of physical conditions which prevail in the universe as a whole.” More importantly, the study of radioactivity had also begun pointing the way to the shocking revelation that the universe itself has undergone an evolution, one in which the clement conditions permitting complex biology are highly localized in space and, at least on Earth, have only very lately coalesced in time. “Life is the end of a chain of by-products; it seems to be the accident, and torrential deluges of life-destroying radiation the essential,” Jeans stated . And so no longer was biology amniotically included within a universe that was itself interminably biological. Instead, life came to be seen as a special type of matter, a peculiar whirlpool of animacy that emerged from — and presumably must one day return to — surrounding oceans of otherwise abiotic inactivity. Rather than dead matter being a by-product of life, living matter became a temporary detour from death. § When faced with the prospect that all living things must eventually die, some chose to focus not on death but instead on making the most of life: Why not live it to the absolute fullest while we have the chance? In 1920, reeling from science’s recent statements on the cosmic placement of life, the neurologist and psychoanalyst Sigmund Freud formulated his theory of the “death drive,” positing that, because “inanimate things existed before living ones,” self-destructive urges linger within all of us. From this, Freud reasoned that “the aim of life is death.” Given science’s recent discoveries, the yearning, longing, and striving that define biological life could begin to seem like nothing but a transient, self-limiting errancy from the placid repose of inorganic indifference. The development of Freud’s theory hints at how destabilizing such a radically new view of life might have felt to some of those witnessing its emergence. Another reaction to the new view of life also took shape around this time. When faced with the prospect that all living things must eventually die and that biology is like a shipwrecked castaway buffeted by hostile forces, some chose to focus not on death but instead on making the most of life: Why not live it to the absolute fullest while we have the chance? The English philosopher and science fiction author Olaf Stapledon put this perspective into poetic words around 1926: When man holds in his all the diamonds of the sky, What shall he do with them? Brawling onward to the remote galaxies, shall we exploit them all, till the universes be spent? Or, germ-like in the cosmic egg, shall man render the wide yoke organic? In the century since, panspermia has been resurrected in various forms. So too has debate developed regarding the likelihood of abiogenesis occurring under favorable conditions elsewhere in the universe. These discussions continue, unresolved. From the 1960s onward, probes sent to our neighboring planets revealed, to the disappointment of many, a seemingly lifeless cosmic backyard. However, the detection of exoplanets starting in the 1990s has led to astrobiology, now a mature science, setting its sights increasingly farther afield. By embracing life’s flagrant inutility, we might make living art of ourselves as matter’s most exuberant expression and thereby beautify this otherwise lifeless cosmos in the process. That said, there remains no solid evidence for life beyond Earth. This means that there is perhaps truth in both Freud’s and Stapledon’s reactions. But even if the inevitability of death makes life technically pointless — in the sense that it is ultimately perishable — this doesn’t necessarily make it worthless. One enduring definition of beauty rests in a luxuriant lack of utility. It is by being superfluously useless that something exquisite elevates itself into being a work of art: appreciable entirely for its own sake, rather than as a tool or means to some extrinsic end. Indeed, by embracing life’s flagrant inutility, we might make living art of ourselves as matter’s most exuberant expression and thereby beautify this otherwise lifeless cosmos in the process. This article How humanity discovered that the universe is (mostly) dead is featured on Big Think .",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41558-026-02793-9": {
+"source": "Nature Climate Change",
+"title": "Artificial intelligence drives divergent emission futures",
+"link": "https://www.nature.com/articles/s41558-026-02793-9",
+"doi": "10.1038/s41558-026-02793-9",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Artificial intelligence (AI) may affect GHG emissions in beneficial or detrimental ways. These impacts are not represented in recent assessments of climate change mitigation. Uncertainty surrounding future AI capability and adoption, its effects on energy systems and limited data availability complicates the inclusion of AI impacts. We conduct an expert elicitation, ascertain plausible impacts and quantify ranges in their magnitude to 2040. We present a scenario framework for AI and climate change that considers interactions between AI growth, climate policy and AI policy. We translate elicited insights into illustrative scenarios and assess their energy and emissions implications using an integrated assessment model. Our illustrative modelling indicates cumulative global CO 2 emissions by 2040 range from 11% above a baseline to 1.4% below without AI impacts, depending on AI growth and policy intervention. Our results highlight emissions risks and opportunities from AI and the need for explicit representation in mitigation scenarios.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41558-026-02818-3": {
+"source": "Nature Climate Change",
+"title": "Climate models overestimate the spatial footprint of extratropical marine heatwaves",
+"link": "https://www.nature.com/articles/s41558-026-02818-3",
+"doi": "10.1038/s41558-026-02818-3",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Marine heatwave (MHW) spatial structure shapes ecological exposure, yet its representation in climate models remains poorly constrained. Standard-resolution configurations systematically overestimate extratropical MHW spatial scales, consistent with insufficiently resolved mesoscale fragmentation. Here we show that higher-resolution configurations shorten decorrelation scales for improved mesoscale dynamical representation, bringing simulations closer to observations and confirming that coarse-resolution models overstate the spatial extent of marine extremes.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1146/knowable-121026-1": {
+"source": "Knowable Magazine",
+"title": "The year’s top science stories: 2026 in environment and climate",
+"link": "https://knowablemagazine.org/content/article/food-environment/2026/top-stories-2026-environment-climate",
+"doi": "10.1146/knowable-121026-1",
+"date": "2026-12-10T00:00:10+00:00",
+"summary": "Despite record warming and its consequences, growing renewable energy use and various conservation efforts brought reasons for optimism Food & Environment",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months": {
+"source": "Carbon Brief",
+"title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+"link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+"doi": "",
+"date": "2026-12-16T23:01:00+00:00",
+"summary": "The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including… The post Climate change will drive ‘catastrophic’ mass coral bleaching over next six months appeared first on Carbon Brief . Uncategorized coral bleaching coral reefs corals marine life mass coral bleaching ocean heat Ocean temperatures Oceans",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions": {
+"source": "Carbon Brief",
+"title": "Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions",
+"link": "https://www.carbonbrief.org/qa-why-china-is-joining-corsia-and-what-it-means-for-aviation-emissions",
+"doi": "",
+"date": "2026-12-15T17:10:28+00:00",
+"summary": "China’s aviation regulator has announced that the country will participate in global efforts to offset international flight emissions in 2027-2029.… The post Q&A: Why China is joining ‘Corsia’ – and what it means for aviation emissions appeared first on Carbon Brief . Uncategorized aviation aviation emissions carbon offset China China emissions Emissions",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1126/sciadv.aei3367": {
+"source": "Science Advances",
+"title": "Climate shifts on the Chinese Loess Plateau modulate Yellow River sediment load",
+"link": "https://www.science.org/doi/abs/10.1126/sciadv.aei3367?af=R",
+"doi": "10.1126/sciadv.aei3367",
+"date": "2026-12-16T08:00:00+00:00",
+"summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1126/sciadv.aei3621": {
+"source": "Science Advances",
+"title": "Unprecedented role of tropical South American fires in the record atmospheric CO2 growth in 2024",
+"link": "https://www.science.org/doi/abs/10.1126/sciadv.aei3621?af=R",
+"doi": "10.1126/sciadv.aei3621",
+"date": "2026-12-16T08:00:00+00:00",
+"summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1126/sciadv.aei7816": {
+"source": "Science Advances",
+"title": "Atmospheric nanochar: A distinct form of brown and black carbon",
+"link": "https://www.science.org/doi/abs/10.1126/sciadv.aei7816?af=R",
+"doi": "10.1126/sciadv.aei7816",
+"date": "2026-12-16T08:00:00+00:00",
+"summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1126/sciadv.aej1957": {
+"source": "Science Advances",
+"title": "Biogeographic constraints structure ecological interaction outcomes across island ecosystems",
+"link": "https://www.science.org/doi/abs/10.1126/sciadv.aej1957?af=R",
+"doi": "10.1126/sciadv.aej1957",
+"date": "2026-12-16T08:00:00+00:00",
+"summary": "Science Advances, Volume 12, Issue 51, December 2026.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0021850226001977?dgcid=rss_sd_all": {
+"source": "Journal of Aerosol Science",
+"title": "Externally Wetted Dielectric Film Emitter for Stable Electrostatic Atomization of Deionized Water",
+"link": "https://www.sciencedirect.com/science/article/pii/S0021850226001977?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 15 December 2026 Source: Journal of Aerosol Science Author(s): Qingjiang Liu, Qiang Xie, Guoxin Zhang, Xinnuo Chen, Shengli Mi, Xinyan Zhao, Weiwei Deng",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026008058?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Gap filling and surface-informed adjustment of daily TROPOMI tropospheric NO 2 columns over Paris",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026008058?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: February 2027 Source: Atmospheric Environment, Volume 391 Author(s): Wanli Ma, Hugh Coe, David Topping, Grant Allen",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S135223102600806X?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Size-Fractionated Particulate-Bound Mercury in Northern Thailand: Size-dependent Reductions in Mercury Content During Biomass Burning Haze",
+"link": "https://www.sciencedirect.com/science/article/pii/S135223102600806X?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 16 December 2026 Source: Atmospheric Environment Author(s): Ly Sy Phu Nguyen, Le Quoc Hau, Thi Thuy Linh Do, Nguyen Thi Thuy, Nuttipon Yabueng, Radshadaporn Janta, Pavidarin Kraisitnitikul, Somporn Chantara",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026008071?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Coupling of Long-Range Transport and Local Pollution: Episode study during KPEx and ASIA-AQ campaign over Southwestern Taiwan",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026008071?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 16 December 2026 Source: Atmospheric Environment Author(s): Chuan-Yao Lin, Wen-Mei Chen, Yang-Fang Sheng, Ta-Chih Hsiao, Jose-Luis Jimenez, Jason M. St Clair, Alessandro Franchin, Changmin Cho, James H. Crawford, Neng-Huei Lin",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026008083?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Comparative Evaluation of Processing Methods and Filter Substrates: Implications for Airborne Microplastic Detection and Characterization",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026008083?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 15 December 2026 Source: Atmospheric Environment Author(s): Shreya Nandi, Ejaz Ahmad, Saifi Izhar",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026008095?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Efficient Ice-Nucleating Particles and Their Potential Biological Sources in Hailstones",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026008095?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 15 December 2026 Source: Atmospheric Environment Author(s): Zeyu Jia, Rui Du, Hua Zhao, Yongtao Zhang, Li Guo, Jiaxin Miao",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0019103526004987?dgcid=rss_sd_all": {
+"source": "Icarus",
+"title": "Examining the forcing of transient eddy signatures in brightness temperature in the Ensemble Mars Atmosphere Reanalysis System (EMARS) for Mars years 33–36",
+"link": "https://www.sciencedirect.com/science/article/pii/S0019103526004987?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 16 December 2026 Source: Icarus Author(s): Ryan P. McMichael, Steven J. Greybush, R. John Wilson, Hartzel E. Gillespie",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17981-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Rapid formation of gaseous benzoic sulfuric anhydride and its key role in urban-industrial sulfuric acid-ammonia nucleation",
+"link": "https://doi.org/10.5194/acp-26-17981-2026",
+"doi": "10.5194/acp-26-17981-2026",
+"date": "2026-12-17T07:36:23+00:00",
+"summary": "Rapid formation of gaseous benzoic sulfuric anhydride and its key role in urban-industrial sulfuric acid-ammonia nucleation Xiaokai Guo, Yaogeng Li, Rui Su, Yanlong Yang, Xueping Feng, Guane Wang, Yuan Zuo, Rui Wang, and Tianlei Zhang Atmos. Chem. Phys., 26, 17981–17995, https://doi.org/10.5194/acp-26-17981-2026, 2026 Benzoic sulfuric anhydride (BSA), predicted to reach 10⁷ molecules cm−3 in urban air, is a potential nucleation promoter, but its formation and role remain unclear. We show that benzoic acid rapidly reacts with sulfur trioxide to form BSA, competing with water-driven sulfuric acid formation in dry, polluted air. BSA stabilizes sulfuric acid–ammonia clusters through hydrogen bonding and proton transfer, promoting nucleation more effectively than benzoic acid despite its lower abundance.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17997-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Decadal transition in the source structure of PM2.5 at a coastal background site in North China: weakening combustion and nitrate amplification during high-PM2.5 conditions",
+"link": "https://doi.org/10.5194/acp-26-17997-2026",
+"doi": "10.5194/acp-26-17997-2026",
+"date": "2026-12-17T07:36:23+00:00",
+"summary": "Decadal transition in the source structure of PM2.5 at a coastal background site in North China: weakening combustion and nitrate amplification during high-PM2.5 conditions Yuchen Li, Zheng Zong, Xiaoping Wang, Xiaolan Shi, Zeyu Sun, Zhineng Cheng, Ziyang Zhang, Xuehua Yin, Zhifeng Lou, Rong Sun, Roland Kallenborn, Xiaojun Wang, and Chongguo Tian Atmos. Chem. Phys., 26, 17997–18010, https://doi.org/10.5194/acp-26-17997-2026, 2026 Measurements at Tuoji Island show that fine-particle pollution changed in composition over a decade. Combustion and sulfate signals weakened, while nitrate became more prominent in each period's most polluted samples. Continental and regional air masses dominated transport to the site. The findings support regional control of nitrate pollution, particularly in autumn and winter, alongside continued reductions in combustion emissions.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17949-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Mechanistic insights into nitric sulfuric acid formation and its enhancement of sulfuric acid-ammonia nucleation under severe urban pollution",
+"link": "https://doi.org/10.5194/acp-26-17949-2026",
+"doi": "10.5194/acp-26-17949-2026",
+"date": "2026-12-17T07:36:23+00:00",
+"summary": "Mechanistic insights into nitric sulfuric acid formation and its enhancement of sulfuric acid-ammonia nucleation under severe urban pollution Chengyan Zhang, Guanhua Wang, Xiaokai Guo, Yaogeng Li, Xueping Feng, Yuan Zuo, and Rui Wang Atmos. Chem. Phys., 26, 17949–17961, https://doi.org/10.5194/acp-26-17949-2026, 2026 How airborne particles form in polluted cities remains poorly understood. Using computer calculations and simulations, we investigated a previously overlooked reaction between two common air pollutants. We found that its product forms readily and can enhance the formation of new particles by up to 100 000 times compared with sulfuric acid and ammonia alone. This discovery reveals an overlooked pathway of particle formation and may help improve our understanding of urban air pollution.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17963-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Long-term evolution of stratospheric water vapor from the Hunga eruption",
+"link": "https://doi.org/10.5194/acp-26-17963-2026",
+"doi": "10.5194/acp-26-17963-2026",
+"date": "2026-12-17T07:36:23+00:00",
+"summary": "Long-term evolution of stratospheric water vapor from the Hunga eruption Kimberlee Dubé, William Randel, Adam Bourassa, Susann Tegtmeier, Xinyue Wang, Jun Zhang, Eilidh Hlady, Meghan Brehon, Ewa M. Bednarz, Simone Tilmes, Wandi Yu, Zhihong Zhuo, Sergey Khaykin, and Douglas Degenstein Atmos. Chem. Phys., 26, 17963–17980, https://doi.org/10.5194/acp-26-17963-2026, 2026 The Hunga volcanic eruption in January 2022 increased the total stratospheric water vapor (H2O) mass by 10 %. The study uses satellite observations and models to track the transport of the Hunga H2O. We find that there is substantially more H2O in the observations than the model during 2024 and 2025, suggesting that the modelled transport across the lower stratosphere is too fast. We also find evidence that some of the H2O that reaches the lower stratosphere is mixed back into the tropics.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17915-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Mass-constrained characterization of nitrate-containing particles in eastern China using single-particle aerosol mass spectrometry",
+"link": "https://doi.org/10.5194/acp-26-17915-2026",
+"doi": "10.5194/acp-26-17915-2026",
+"date": "2026-12-16T07:36:23+00:00",
+"summary": "Mass-constrained characterization of nitrate-containing particles in eastern China using single-particle aerosol mass spectrometry Wenfei Zhu, Yu Sun, Qinghong Wang, Qingsong Wang, Jialin Shi, Juntao Huo, Yi Sun, Jia Chen, Yue Zhao, Mei Li, Jun Chen, Shengrong Lou, and Hui Chen Atmos. Chem. Phys., 26, 17915–17929, https://doi.org/10.5194/acp-26-17915-2026, 2026 This study examines nitrate-containing particles during winter haze in eastern China. A framework combining single-particle mass spectrometry and statistical analysis was developed to better quantify nitrate sources. Results show that nitrate is mainly found in particles and strongly mixed with secondary formation and marine emissions.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17931-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Predicting aviation contrail occurrence using Bayesian population statistics from reanalysis data",
+"link": "https://doi.org/10.5194/acp-26-17931-2026",
+"doi": "10.5194/acp-26-17931-2026",
+"date": "2026-12-16T07:36:23+00:00",
+"summary": "Predicting aviation contrail occurrence using Bayesian population statistics from reanalysis data Daniel A. Williams, James M. Haywood, Ying Chen, and Cyril J. Morcrette Atmos. Chem. Phys., 26, 17931–17948, https://doi.org/10.5194/acp-26-17931-2026, 2026 Contrails (condensation trails) are ice clouds that form behind aircraft in a region of cold and moist atmosphere. If contrails persist for many hours or into the night, they warm the climate. A minority of flights produce persistent contrails, so the climate impact of aviation could be decreased if we can predict and avoid where contrails form in advance. Using statistics on climate model and satellite data, we developed a model to predict contrails and tested it against historical data.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17891-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "First field deployment of VIA-NO3-CIMS for molecular characterization and source apportionment of particle-phase oxygenated organic molecules in eastern China",
+"link": "https://doi.org/10.5194/acp-26-17891-2026",
+"doi": "10.5194/acp-26-17891-2026",
+"date": "2026-12-16T07:36:23+00:00",
+"summary": "First field deployment of VIA-NO3-CIMS for molecular characterization and source apportionment of particle-phase oxygenated organic molecules in eastern China Maoyu Cao, Chao Yan, Yuliang Liu, Dafeng Ge, Junchao Yin, Yuanyuan Li, Tao Xu, Ziqian Wei, Jinbo Wang, Ying Zhang, Zhenning Wang, Valter Mickwitz, Ziheng Chen, Bisen Han, Jianxun Wang, Caijun Zhu, Ximeng Qi, Qiaozhi Zha, Xuguang Chi, Zhe Wang, Jian Zhao, Mikael Ehn, Wei Nie, Jingkun Jiang, and Aijun Ding Atmos. Chem. Phys., 26, 17891–17914, https://doi.org/10.5194/acp-26-17891-2026, 2026 Fine airborne particles affect air quality, human health, and climate, yet their molecular composition is difficult to measure. Using a newly characterized instrument that detects these molecules in real time, we carried out the first such study in an eastern Chinese city. We find that particle composition is shaped not only by molecules condensing from the air, but also by chemical reactions within the particles, with natural and human sources and regional transport all contributing.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.5194/acp-26-17875-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Impacts of Arctic warming on ice nucleating particles over recent decades: distributions and contributions of dust, marine organic aerosols, and bioaerosols",
+"link": "https://doi.org/10.5194/acp-26-17875-2026",
+"doi": "10.5194/acp-26-17875-2026",
+"date": "2026-12-15T07:36:23+00:00",
+"summary": "Impacts of Arctic warming on ice nucleating particles over recent decades: distributions and contributions of dust, marine organic aerosols, and bioaerosols Zhaoyi Ren, Kei Kawai, Mingxu Liu, and Hitoshi Matsui Atmos. Chem. Phys., 26, 17875–17890, https://doi.org/10.5194/acp-26-17875-2026, 2026 This study uses a global climate-aerosol model to examine how Arctic-sourced dust, marine organic aerosols, and bioaerosols affect spatial and seasonal variability in ice nucleating particles in the Arctic. We also assess how these aerosols and their influence on ice nucleation change with Arctic warming. The findings highlight the need to represent multiple aerosol types and their temperature-dependent behavior when simulating ice formation in Arctic low-level clouds and their climate impacts.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.3847/psj/aec12c": {
+"source": "The Planetary Science Journal",
+"title": "Magnetic Field Asymmetries Mediate Enhanced High-energy Ion Precipitation in Neptune’s Inner Magnetosphere",
+"link": "https://iopscience.iop.org/article/10.3847/PSJ/aec12c",
+"doi": "10.3847/psj/aec12c",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "During its 1989 flyby of Neptune, Voyager II detected a magnetic field dominated by higher-order multipole contributions and a relatively low inner-field high-energy ion population. This study investigates whether magnetic field asymmetries mediate the measured reduction in ion counts. Using simulations, we show that field asymmetries cause particles to precipitate even when initialized with pitch angles outside their respective bounce loss cone, suggesting that ions drift into regions of greater local loss cone angle before subsequently precipitating, thus forming a drift loss cone. This process could lead to a spatially varying inner radiation belt where asymmetries enhance high-energy ion precipitation by narrowing the pitch angle distribution. We then compare our modeled precipitation profiles to Voyager II Ultraviolet Spectrometer (UVS) data and comment on their correspondence with recent JWST observations. We propose that pitch angle scattering may explain general UV emissions in areas that magnetically map onto inner-field regions, but more work is needed to explain the brightest emission locations.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.3847/psj/aec442": {
+"source": "The Planetary Science Journal",
+"title": "The Bode C Crater on the Moon: A Natural Probe to the Past Volcanic and Impact History",
+"link": "https://iopscience.iop.org/article/10.3847/PSJ/aec442",
+"doi": "10.3847/psj/aec442",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "The lunar Rima Bode region is a high-priority target for future in situ exploration owing to its diverse stratigraphic and lithological records. In this region, the Bode C crater excavated the Imbrium basin ejecta and Imbrian-aged pyroclastic deposits (PDs) buried by the Sinus Aestuum mare deposits; thus, its proximal ejecta serve as a natural probe of the geological past. However, the shock states of its ejecta remain poorly constrained, making it unclear whether information about their source materials survived after impact excavation. This study integrates spectral mapping, crater chronology, topographic reconstruction, and impact simulations to quantify the preimpact subsurface stratigraphy and shock states of Bode C’s proximal ejecta. Spectral analyses find that the PDs exposed by Bode C lack the diagnostic spinel-rich signature, suggesting an affiliation to the Rima Bode PDs. Bode C has a model age of ~3.64 Ga, enabling reconstruction of its original morphometry based on a topography degradation model. Constrained by the initial morphometry and the asymmetric ejecta distribution of Bode C, impact simulations show that the buried PDs in the preimpact target were ~50–60 and ≤30 m thick in the west and east, respectively. Most proximal ejecta of Bode C experienced peak shock pressures below the melting pressure, indicating minimal melt mixing. The results support a traverse route across Bode C’s proximal ejecta for future exploration, and in situ remote sensing and/or sampling along this route would provide a deep-time record of the volcanic and impact history dating back to the Imbrium impact.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-stone-amino-acids-titan.html": {
+"source": "Phys.org – Planetary sciences",
+"title": "Stepping stone to amino acids discovered on Titan",
+"link": "https://phys.org/news/2026-12-stone-amino-acids-titan.html",
+"doi": "",
+"date": "2026-12-15T09:33:58+00:00",
+"summary": "For the first time, astronomers have detected the prebiotic molecule methanimine in the atmosphere of Titan using the Atacama Large Millimeter/submillimeter Array (ALMA). The results have been published in The Astrophysical Journal Letters. Molecules like this were predicted to exist on Titan but not identified—until now. This reinforces the idea of a chemical environment on Titan where abiotic synthesis of organics essential for life—including amino acids and nucleotide bases—may naturally occur. Solar System",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html": {
+"source": "Phys.org – Astronomy",
+"title": "An unexpected radio signal from one of our nearest planet-hosting stars",
+"link": "https://phys.org/news/2026-12-unexpected-radio-nearest-planet-hosting.html",
+"doi": "",
+"date": "2026-12-16T17:20:04+00:00",
+"summary": "Astronomers have detected an unexpected radio signal from a nearby planet-hosting star, GJ 725A, just 11.5 light-years from Earth. The international team, led by the Dutch radio astronomy research institute ASTRON, observed the star at 45 megahertz using the LOFAR telescope. The researchers say this is the lowest-frequency confirmed detection of coherent radio emission from a stellar system beyond our solar system. Stellar Astronomy",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html": {
+"source": "Phys.org – Astronomy",
+"title": "Hubble reveals the darker side of star formation",
+"link": "https://phys.org/news/2026-12-hubble-reveals-darker-side-star.html",
+"doi": "",
+"date": "2026-12-15T21:40:06+00:00",
+"summary": "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it's inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image. Stellar Astronomy",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41612-026-01629-9": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Agreement in climate variability does not guarantee long-term trend fidelity",
+"link": "https://www.nature.com/articles/s41612-026-01629-9",
+"doi": "10.1038/s41612-026-01629-9",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 16 December 2026; doi:10.1038/s41612-026-01629-9 Agreement in climate variability does not guarantee long-term trend fidelity",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41612-026-01625-z": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Decadal climate modes shape spatial pattern of US extreme precipitation trends under global warming",
+"link": "https://www.nature.com/articles/s41612-026-01625-z",
+"doi": "10.1038/s41612-026-01625-z",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 15 December 2026; doi:10.1038/s41612-026-01625-z Decadal climate modes shape spatial pattern of US extreme precipitation trends under global warming",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.universetoday.com/articles/lightning-on-venus-good-question": {
+"source": "Universe Today",
+"title": "Lightning on Venus? Good Question",
+"link": "https://www.universetoday.com/articles/lightning-on-venus-good-question",
+"doi": "",
+"date": "2026-12-15T21:07:53+00:00",
+"summary": "When we think of hellish places in the solar system, the planet Venus comes to mind (along with the moon Io). It's often been called Earth's \"evil twin\" because it extremely high temperatures, volcanism that spews material out from beneath the surface under a heavy, smothering CO2 atmosphere. Not only that, somewhere in all the studies of Venus, scientists detected what they thought was the signature of lightning. Given the evidence consisting of whistler waves commonly associated with lightning on Earth, it kind of makes sense, since Venus appears to have the kind of weather that could spark such outbursts.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor": {
+"source": "Universe Today",
+"title": "Carbon-Rich Molecules Write the Rules of Enceladus’s Ocean Floor",
+"link": "https://www.universetoday.com/articles/carbon-rich-molecules-write-the-rules-of-enceladuss-ocean-floor",
+"doi": "",
+"date": "2026-12-15T19:51:38+00:00",
+"summary": "Enceladus has been a focal point of astrobiological research for years. Its liquid subsurface ocean is one of the most likely spots for life off of Earth in the solar system. But so far we’ve only been able to take a passing glance at it via flybys and remote sensing. To come up with a clearer picture of what we could expect on the seafloor of this icy moon, a new study by Laura Jenkins and her co-authors at the Diamond Light Source synchrotron facility in the UK tries to mimic the conditions at the bottom of Enceladus’s ocean, and what effect that environment might have on the organic molecules delivered to it by the asteroids it formed from.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space": {
+"source": "Universe Today",
+"title": "Satellites Can Detect AI Data Center Pollution From Space",
+"link": "https://www.universetoday.com/articles/satellites-can-detect-ai-data-center-pollution-from-space",
+"doi": "",
+"date": "2026-12-15T18:05:22+00:00",
+"summary": "Satellite monitoring shows that SpaceX's Colossus 2 AI data center and its natural gas powerplants emitted damaging levels of nitrogen oxides (NOx). These atmospheric pollutants create acid rain and smog, and are recognized causes of respiratory illness. SpaceX is in the process of elimination most of these emissions, but with the overall growth of power-hungry AI data centers, the risk from greater emissions is growing.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026": {
+"source": "Space.com",
+"title": "Astronaut captures rare red sprite from ISS | Space photo of the day for Dec. 16, 2026",
+"link": "https://www.space.com/stargazing/meteor-showers/astronaut-captures-rare-red-sprite-from-iss-space-photo-of-the-day-for-dec-16-2026",
+"doi": "",
+"date": "2026-12-16T15:00:00+00:00",
+"summary": "NASA astronaut Luke Delaney captured this moment from the ISS, which includes a Geminid meteor and a bright red sprite in the atmosphere. Meteors & Meteor Showers Stargazing",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"url:https://aasnova.org/2026/12/15/tis-the-season-to-lose-an-atmosphere/?utm_source=rss&utm_medium=rss&utm_campaign=tis-the-season-to-lose-an-atmosphere": {
+"source": "AAS Nova",
+"title": "’Tis the Season to Lose an Atmosphere",
+"link": "https://aasnova.org/2026/12/15/tis-the-season-to-lose-an-atmosphere/?utm_source=rss&utm_medium=rss&utm_campaign=tis-the-season-to-lose-an-atmosphere",
+"doi": "",
+"date": "2026-12-15T17:00:14+00:00",
+"summary": "Astrobites reports on what Christmas carols and exoplanets have in common, and how two atmospheric escape mechanisms can harmonize to remove the hydrogen-rich wrapping of sub-Neptune planets. The post ’Tis the Season to Lose an Atmosphere appeared first on AAS Nova . Astrobites Highlights atmospheres atmospheric loss exoplanets hydrodynamic simulations",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41586-026-11371-0": {
+"source": "Nature",
+"title": "Neglected carbon leakage across global metal recycling supply chains",
+"link": "https://doi.org/10.1038/s41586-026-11371-0",
+"doi": "10.1038/s41586-026-11371-0",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Recycling is recognized as an effective strategy for reducing primary resource extraction 1,2 , yet its reliance on globalized supply chains creates an overlooked carbon-leakage challenge 3 . Although secondary production generally emits less carbon than primary production 4–6 , tracing emissions to their geographic and sectoral origins across the globe might reveal substantial cross-border displacement 7,8 . Here we use data from 2017, the latest available data for global metal trade and recycling across 160 regions, and show that global metal recycling generates 1,171.1 Mt CO 2 -eq (90% uncertainty range 1,084.3–1,263.4) in 2017. Depending on the metal category, 23.9–40.8% of emissions occur outside the regions in which recycling is completed. On a per-tonne basis, carbon leakage is greater in recycling than in primary supply chains for most metals. European countries are major recycling hubs, whereas associated upstream emissions often occur elsewhere, with, for example, the materials sector of India supporting recycled iron and steel of Italy. Although the geography of metal trade and recycling is in flux, we use our 2017 results as a historical benchmark and project that by 2035, coordinated stakeholder-specific interventions, such as decarbonizing and improving recycling efficiency, alongside behavioural changes by firms and consumers, could reduce recycling-related carbon leakage by 62.0–63.8% across metals, compared with the 2035 baseline scenario (90% uncertainty ranges 56.3–69.1%). Our findings suggest that the climate benefits of recycling depend not only on replacing primary production but also on decarbonizing the global supply chains that support recycling.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41586-026-11395-6": {
+"source": "Nature",
+"title": "Spectral observations of Earth as a habitable exoplanet analogue",
+"link": "https://doi.org/10.1038/s41586-026-11395-6",
+"doi": "10.1038/s41586-026-11395-6",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Earth is routinely monitored by satellites and observatories to constrain atmospheric reflectance models 1,2 , but it is rarely observed as a distant object. Broad spectral observations of Earth at high Sun–Earth–observer (phase) angles have not been available, yet such data are essential for properly interpreting reflections from unresolved extrasolar planets, or exoplanets, as is planned for the Habitable Worlds Observatory 3 . To address this, in 2025, NASA’s APEX spacecraft obtained spectra of Earth from visible to near-infrared wavelengths at several phase angles above 90°. Here we show, using APEX data, that Earth’s visual-band phase curve agrees well with atmospheric scattering models 4 . At high phase angles, we find that Earth’s spectrum shows increasing reflectance towards longer infrared wavelengths, which can be partially attributed to ocean glint 5 . The presence of ocean glint is corroborated by near-simultaneous panchromatic and multi-band images acquired by APEX. These observations establish an analogue for interpreting disk-integrated spectra of exoplanets observed under similar geometries, as glint may serve as a detectable indicator of surface liquids, an ingredient for a habitable planet 6 .",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41561-026-02153-4": {
+"source": "Nature Geoscience",
+"title": "Surface warming amplified by observed diurnal cycle change in tropical deep convection",
+"link": "https://doi.org/10.1038/s41561-026-02153-4",
+"doi": "10.1038/s41561-026-02153-4",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "Abstract If clouds shift from day to night, this will amplify surface warming because the solar radiation absorbed by the surface increases, yet climate feedbacks associated with changes in the diurnal cycle of clouds have been largely overlooked. Recent idealized simulations predict a partial shift of tropical deep convection from daytime to night-time in response to surface warming, producing a previously unrecognized positive feedback. Here we test whether such a feedback is supported by observations. We analyse how the diurnal cycle of clouds produced by deep convection responds to surface warming using internal variability in 25 years of satellite observations and long-term trends in 45 years of reanalysis data. We find that clouds produced by deep convection partly shift from daytime to night-time over both land and ocean. The resulting reduction in daytime cloudiness constitutes a positive feedback that adds to previous estimates of the total cloud feedback. Overall, our results confirm that changes in the diurnal cycle of tropical deep convection amplify surface warming.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79858-y": {
+"source": "Nature Communications",
+"title": "Oligoquinane Hydrocarbons Display Dual Fluorescence & Phosphorescence Anti-Kasha Emissions",
+"link": "https://doi.org/10.1038/s41467-026-79858-y",
+"doi": "10.1038/s41467-026-79858-y",
+"date": "2026-12-10T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80209-0": {
+"source": "Nature Communications",
+"title": "Unlocking bacterial cellulose functionalisation: comparative genetic and co-culture strategies in Komagataeibacter",
+"link": "https://doi.org/10.1038/s41467-026-80209-0",
+"doi": "10.1038/s41467-026-80209-0",
+"date": "2026-12-11T00:00:00+00:00",
+"summary": "Abstract Bacterial cellulose (BC), produced by Komagataeibacter species, has emerged as a sustainable alternative to plastics and leather. Its rapid and scalable production can be enhanced through genetic modifications or co-culturing with other microbes. Here, we systematically evaluate BC functionalization strategies across four widely used species: K. rhaeticus , K. xylinus , K. medellinensis , and K. sucrofermentans . All tested strains are amenable to DNA transformation and capable of expressing heterologous genes from identical genetic constructs. However, species-specific differences exist in heterologous gene expression, cellulose production under varying environmental conditions, and co-culture compatibility with Escherichia coli . All strains successfully establish functional symbiotic co-cultures with yeast. Here, we show that BC modification through genetic engineering and co-culturing is achievable across all tested Komagataeibacter species and provide a comparative empirical framework to guide researchers in selecting species for specific Engineered Living Materials (ELM) requirements.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80449-0": {
+"source": "Nature Communications",
+"title": "Scalable intensification of CO2-to-methanol conversion in polymeric membrane reactors",
+"link": "https://doi.org/10.1038/s41467-026-80449-0",
+"doi": "10.1038/s41467-026-80449-0",
+"date": "2026-12-11T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80032-7": {
+"source": "Nature Communications",
+"title": "Natural sunlight drives substantial abiotic nitrous oxide emissions from the global ocean",
+"link": "https://doi.org/10.1038/s41467-026-80032-7",
+"doi": "10.1038/s41467-026-80032-7",
+"date": "2026-12-11T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80504-w": {
+"source": "Nature Communications",
+"title": "Tectonic controls on global plant biodiversity distributions",
+"link": "https://doi.org/10.1038/s41467-026-80504-w",
+"doi": "10.1038/s41467-026-80504-w",
+"date": "2026-12-11T00:00:00+00:00",
+"summary": "Abstract Tectonic and geomorphic processes generate biodiversity by creating new habitats through the creation of mountain relief, but this effect is difficult to distinguish from habitat fragmentation, which can also enhance speciation. We combine global observations and modeling to separate these mechanisms. Using occurrence data for 278,067 vascular plant species, we construct a global richness map at 1° resolution and partition richness into an environmental component, reflecting local resource availability and regional environmental variability, and a residual reflecting regional biogeographical history. Although topographic relief explains much of the global variation in plant richness, significant spatially coherent deviations from relief-driven expectations remain. Positive residual richness is concentrated in tectonically and geomorphically active regions, supporting a role for surface dynamics in promoting speciation and endemism, whereas negative residuals are associated with glaciations and negative climatic effects. These results identify tectonic and geomorphic activity as a fundamental control on global plant-diversity patterns.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80047-0": {
+"source": "Nature Communications",
+"title": "Private forest owners prefer public involvement in financing biodiversity conservation",
+"link": "https://doi.org/10.1038/s41467-026-80047-0",
+"doi": "10.1038/s41467-026-80047-0",
+"date": "2026-12-11T00:00:00+00:00",
+"summary": "Abstract Halting biodiversity loss requires substantial additional financing, yet fiscal pressures and competing priorities constrain public spending. We examine whether financing sources influence private forest owners’ willingness to supply conservation, using a discrete choice experiment with 1,674 Swedish forest owners. We test preferences for contract design, conservation measures, and financing sources in a high-productivity land-use setting where conservation entails substantial opportunity costs. Financing with public involvement is preferred to purely private financing. Depending on model specification, private schemes must offer USD30.5–77.3 more per hectare per year to match the acceptability of public financing. Preferences for public-only and blended financing do not differ significantly. In open-ended responses, owners associate public funders with trust and reliability. These findings suggest that public funds could be targeted toward costly, high-impact conservation practices, such as forest rewetting and enhancing bird diversity. Blended financing and government de-risking may also help scale conservation efforts.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80827-8": {
+"source": "Nature Communications",
+"title": "Upconversion luminescent metasurfaces for enhanced bidirectional chiral emission",
+"link": "https://doi.org/10.1038/s41467-026-80827-8",
+"doi": "10.1038/s41467-026-80827-8",
+"date": "2026-12-12T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80744-w": {
+"source": "Nature Communications",
+"title": "Molecular isomerization drives H-type dimeric π-π stacking and unlocks bright NIR-II emission for efficient photothermal therapy",
+"link": "https://doi.org/10.1038/s41467-026-80744-w",
+"doi": "10.1038/s41467-026-80744-w",
+"date": "2026-12-12T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80567-9": {
+"source": "Nature Communications",
+"title": "High-entropy-driven d-band modulation in single-atom catalysts for advanced water treatment",
+"link": "https://doi.org/10.1038/s41467-026-80567-9",
+"doi": "10.1038/s41467-026-80567-9",
+"date": "2026-12-13T00:00:00+00:00",
+"summary": "Abstract Single-atom catalysts (SACs) show great promise for advanced water treatment, yet simultaneously achieving high activity and long-term stability remains challenging. Conventional coordination-engineering strategies induce only local electronic perturbations, offering limited d -band tunability and often compromising structural integrity under oxidative conditions. Herein, we develop a high-entropy strategy to overcome the intrinsic locality of isolated M-N 4 sites by introducing statistically diversified metal environments. A high-entropy SAC (HESAC) with Fe, Co, Ni, Cu, and Mn atoms is synthesized on N-doped carbon, where high-entropy-driven electronic redistribution and d -orbital coupling via a p - π -conjugated framework, leading to a downshifted and broadened continuous-like d -state near the Fermi level. This enables balanced oxidant adsorption and accelerated electron transfer. A correlated relationship among configurational entropy, electronic structure, electron transfer, and catalytic performance is further elucidated. In peroxymonosulfate activation, HESAC exhibits a kinetic constant of 0.629 min −1 , 45-fold higher than Fe-SAC. We find that ~100% electron-transfer-dominated pathway can maintain a mild oxidation environment ensuring exceptional durability, showing continuous sulfamethoxazole removal for a total volume of about 10 L. This work proposes high-entropy-enabled d -band modulation as a general pathway toward electronically adaptive and durable SACs for sustainable oxidant activation.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-81134-y": {
+"source": "Nature Communications",
+"title": "Global dynamics of coastal reclamation and its impact on biodiversity and blue carbon",
+"link": "https://doi.org/10.1038/s41467-026-81134-y",
+"doi": "10.1038/s41467-026-81134-y",
+"date": "2026-12-13T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79853-3": {
+"source": "Nature Communications",
+"title": "MuScaRi: Multi-scale species richness estimation with deep learning",
+"link": "https://doi.org/10.1038/s41467-026-79853-3",
+"doi": "10.1038/s41467-026-79853-3",
+"date": "2026-12-13T00:00:00+00:00",
+"summary": "Abstract Species richness, the number of distinct species within a given area, is a fundamental indicator of ecosystem health, yet it remains difficult to assess. Biodiversity surveys typically sample areas far smaller than those relevant to ecosystem processes and biodiversity conservation, requiring upscaling methods. However, these methods fail to deliver reliable estimates in data-sparse regions or across spatial units of varying size, limiting their broader application. Here, we present a deep learning approach to estimating species richness across spatial scales from existing small-scale biodiversity surveys. Our model, MuScaRi, learns how species richness varies with sampling effort and environmental conditions, using information from well-sampled regions to improve richness estimates in environmentally similar but data-sparse ones. Once trained, MuScaRi can estimate total species richness under asymptotic sampling effort for spatial units of arbitrary size. We apply MuScaRi to ~350k vegetation plots across Europe. Validated against independent regional inventories, MuScaRi reduces estimation error of vascular plant richness by 55% relative to conventional estimators and delivers multi-scale richness maps alongside estimates of the local species accumulation rate, a key indicator for biodiversity conservation. By leveraging upscaling methods with deep learning, MuScaRi provides a unifying framework to map macroecological properties of ecosystems from sparse biodiversity data.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80363-5": {
+"source": "Nature Communications",
+"title": "Conserved candidate extracellular electron transfer machinery is widespread and transcriptionally active across deep peat profiles",
+"link": "https://doi.org/10.1038/s41467-026-80363-5",
+"doi": "10.1038/s41467-026-80363-5",
+"date": "2026-12-14T00:00:00+00:00",
+"summary": "Abstract Northern peatlands store approximately one-third of global soil organic carbon, yet the anaerobic respiratory pathways governing carbon turnover remain unclear. In ombrotrophic bogs, the scarcity of inorganic terminal electron acceptors (TEAs) and high CO 2 :CH 4 ratios indicate that methanogenesis alone cannot account for the observed CO 2 production. Peat particulate organic matter (POM) has been proposed as an alternative TEA, but the distribution and in situ expression of candidate extracellular electron transfer (EET) machinery required to use such extracellular TEAs remain unknown. Using depth-resolved metagenomics and metatranscriptomics across peat profiles from four ombrotrophic Swedish bogs, we identified conserved, structurally and transcriptionally supported candidate EET machinery in dominant yet uncultured Acidobacteriota and Verrucomicrobiota, comprising multiheme cytochromes and outer-membrane porins arranged in syntenic gene clusters. This machinery was transcriptionally active up to several meters depth, alongside broader anaerobic respiratory pathways, while methane-cycling processes were more prominent in the upper layers. These findings establish a molecular framework for investigating candidate EET machinery across peatland microbes and its broader role in carbon cycling.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79895-7": {
+"source": "Nature Communications",
+"title": "Proximity dominated synergy between Cu1 sites and Pd nanoclusters enables efficient CO2-to-C2H4 photoconversion",
+"link": "https://doi.org/10.1038/s41467-026-79895-7",
+"doi": "10.1038/s41467-026-79895-7",
+"date": "2026-12-14T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-81135-x": {
+"source": "Nature Communications",
+"title": "Increased deforestation and forest degradation counteract Brazil’s REDD+ results in 2022",
+"link": "https://doi.org/10.1038/s41467-026-81135-x",
+"doi": "10.1038/s41467-026-81135-x",
+"date": "2026-12-14T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79807-9": {
+"source": "Nature Communications",
+"title": "Natural temporal variation drives biodiversity and coupled ecosystem shifts in abyssal benthos targeted for mining",
+"link": "https://doi.org/10.1038/s41467-026-79807-9",
+"doi": "10.1038/s41467-026-79807-9",
+"date": "2026-12-14T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80358-2": {
+"source": "Nature Communications",
+"title": "Design principles for methane valorization catalysts from zeolite topology and aluminum siting",
+"link": "https://doi.org/10.1038/s41467-026-80358-2",
+"doi": "10.1038/s41467-026-80358-2",
+"date": "2026-12-14T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80478-9": {
+"source": "Nature Communications",
+"title": "Enhancing forest heterogeneity increases soil fungal diversity with variable responses among major functional groups",
+"link": "https://doi.org/10.1038/s41467-026-80478-9",
+"doi": "10.1038/s41467-026-80478-9",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "Abstract Soil fungi form the backbone of forest ecosystems through their high diversity and ecological functions. Yet, the mechanisms by which resources and climate shape fungal diversity across spatial scales remain poorly understood. In a landscape-scale experiment, we enhance structural heterogeneity between patches in 11 homogeneous production forests by creating gaps and adding deadwood, and compare them with 11 control forests across Germany. We hypothesize that variation in soil fungal diversity at the landscape scale (γ-diversity) is driven by local within-patch (α) diversity, influenced by resource availability due to deadwood amount, and by among-patch (β) diversity, associated with canopy-mediated microclimatic variability. Using a hierarchical meta-analytical framework, we find that structural enhancement increases taxonomic γ-diversity, mainly through higher α-diversity. This increase is associated with a canopy-mediated increase in resource quality (soil pH) rather than deadwood-related resource availability. Symbionts, saprotrophs, and parasites show contrasting responses, and their sensitivity to microclimate and resource quality differs, indicating that both factors play important but divergent roles. We provide insights for forest managers facing increasing tree mortality across Europe and support the goals of the UN Decade on Ecosystem Restoration, helping to shape future forests with a focus on soil fungi, a hyperdiverse yet cryptic kingdom.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80587-5": {
+"source": "Nature Communications",
+"title": "Surface segregation steers CO2 hydrogenation to methanol in Zr-based solid-solution catalysts",
+"link": "https://doi.org/10.1038/s41467-026-80587-5",
+"doi": "10.1038/s41467-026-80587-5",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "Abstract Zr-based solid-solution catalysts are promising for CO 2 hydrogenation, yet the role of local segregation at the outermost surface remains poorly understood. Herein, using ZnZrO x as a model, we employ the surface-sensitive time-of-flight secondary ion mass spectrometry (ToF-SIMS) to reveal that segregated [Zn-O-Zn] sites in the topmost layer critically promote CO 2 hydrogenation to methanol. Contrary to some previous reports suggesting that ZnO clusters were detrimental, we find that segregated top-layer [Zn-O-Zn] sites enhanced H 2 adsorption and promoted heterolytic dissociation. The resulting reactive H species subsequently hydrogenated CO 2 adsorbed at oxygen vacancies adjacent to [Zn-O-Zr] sites to form methanol. The [Zn-O-Zn] sites also strengthened CO adsorption, improving methanol selectivity. Electronic structure analysis indicated that elevated O- 2p and Zn- 3d states enhance orbital interactions between the electrons from the [Zn-O-Zn] segregation and the antibonding orbital ( σ* ) of H 2 , facilitating H-H cleavage and lowering barriers for subsequent hydrogenation steps. This segregation-enabled promotion extends to other solid-solution catalysts such as GaZrO x and InZrO x , providing a general strategy for optimizing CO 2 hydrogenation.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79709-w": {
+"source": "Nature Communications",
+"title": "Spring green-up in northern ecosystems is delayed under milder drought conditions when frost and drought co-occur",
+"link": "https://doi.org/10.1038/s41467-026-79709-w",
+"doi": "10.1038/s41467-026-79709-w",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-81092-5": {
+"source": "Nature Communications",
+"title": "Sunlight-driven closed-loop platform for simultaneous water remediation and microplastic management",
+"link": "https://doi.org/10.1038/s41467-026-81092-5",
+"doi": "10.1038/s41467-026-81092-5",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80669-4": {
+"source": "Nature Communications",
+"title": "Synthesis of an eight-coordinated phase of Mg2SiO4 at pressures of deep exoplanetary interiors",
+"link": "https://doi.org/10.1038/s41467-026-80669-4",
+"doi": "10.1038/s41467-026-80669-4",
+"date": "2026-12-15T00:00:00+00:00",
+"summary": "Abstract High-pressure phase transitions in minerals play a major role in determining the behavior of planetary interiors. For Earth, phase transitions in magnesium silicates define the major regions of the mantle, including the transition zone and the core-mantle boundary region. Phase transitions are also likely to be important in large, rocky exoplanets that can extend up to ~10 Earth masses in size, but the deep interior conditions of such bodies have been largely inaccessible to experimental study. Here, we use a high-powered laser at the National Ignition Facility to ramp compress forsterite, Mg 2 SiO 4 , a primary constituent of planetary mantles, to 1.04 terapascals (10.4 million atmospheres). Probing the atomic-level structure by nanosecond X-ray diffraction, we find that Mg 2 SiO 4 adopts a thorium phosphide-type structure at ultrahigh pressures in which, unlike all other known silicate minerals, silicon is in eight-fold coordination with oxygen. Our results are consistent with theoretical predictions based on density functional theory (DFT). The thermophysical and chemical properties of this phase may strongly influence the structure, dynamics, and evolution of large rocky exoplanet interiors.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79867-x": {
+"source": "Nature Communications",
+"title": "Prokaryotic insertion sequences of Earth’s biomes",
+"link": "https://doi.org/10.1038/s41467-026-79867-x",
+"doi": "10.1038/s41467-026-79867-x",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Insertion sequences (IS) are mobile genetic elements affecting prokaryotic evolution and adaptation. Most known IS have been identified in reconstructed genomes, which account for a small fraction of the genetic information in environmental DNA. Consequently, IS distribution, diversity, and impact on ecosystems remain enigmatic. Here, by screening 10,740 metagenomes from Earth’s major ecosystems, we uncover a vast diversity of 4.1 M IS (the Prokaryotic Atlas of Insertion Sequences, PAIS) shaped by highly specific founder effects. Conserved functions of IS cargo genes are typically associated with host lifestyle or gene expression, although some are implicated in biogeochemical cycling. IS are shown to mediate horizontal gene transfer even in the deep biosphere, especially during anthropogenic influence. To demonstrate the biotechnological potential of PAIS, we devised a neural network-based model trained on ecosystem-specific IS for estimating the spread of genetic material across environmental boundaries.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79964-x": {
+"source": "Nature Communications",
+"title": "Accelerated nature-based mitigation could re-open the window to 1.5 °C with reduced overshoot",
+"link": "https://doi.org/10.1038/s41467-026-79964-x",
+"doi": "10.1038/s41467-026-79964-x",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Limiting global warming to 1.5 °C is becoming increasingly challenging as the remaining carbon budget shrinks and emissions reductions lag behind international goals. Here we show that even a rapid decline in fossil fuel emissions, combined with engineered carbon dioxide removal, reaching net-zero carbon dioxide by 2050, is likely insufficient to avoid substantial and prolonged temperature overshoot unless mitigation from agriculture, forestry and other land uses is accelerated beyond levels represented in most 1.5 °C-aligned climate scenarios. We show that rapidly transforming land stewardship to achieve net-zero greenhouse gas emissions by 2035 and net removals of 6 gigatons of carbon dioxide equivalent per year by 2050 is consistent with recent, published estimates of cost-effective mitigation potential. Combined with fossil fuel phase-out and engineered carbon dioxide removal, this Carbon Law for Nature pathway could re-open the window to 1.5 °C, reducing overshoot magnitude and duration, and thereby the risk of crossing Earth system tipping points.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80168-6": {
+"source": "Nature Communications",
+"title": "Geographic alignment of biodiversity impacts and dependencies in global equity portfolios",
+"link": "https://doi.org/10.1038/s41467-026-80168-6",
+"doi": "10.1038/s41467-026-80168-6",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-81182-4": {
+"source": "Nature Communications",
+"title": "Hadal trenches as tectonic bioreactors: linking microbial ecosystems to Earth-system cycling",
+"link": "https://doi.org/10.1038/s41467-026-81182-4",
+"doi": "10.1038/s41467-026-81182-4",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80387-x": {
+"source": "Nature Communications",
+"title": "Stroma-targeted nanomedicine rewires cancer-associated fibroblasts subtypes through CHIP activation in pancreatic ductal adenocarcinoma",
+"link": "https://doi.org/10.1038/s41467-026-80387-x",
+"doi": "10.1038/s41467-026-80387-x",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract Cancer-associated fibroblast (CAF) heterogeneity is a major barrier to effective therapy in desmoplastic tumours such as pancreatic ductal adenocarcinoma. Selectively targeting of CAF subtypes, myofibroblastic CAFs and inflammatory CAFs, remains challenging. Here we show that our peptide-directed nanoparticles targeting the mechanoresponsive ITGA5 receptor can selectively deliver therapeutic cargo to both CAF populations in pancreatic tumours. Through drug screening we identify an activator of CHIP E3 ubiquitin ligase via the aryl hydrocarbon receptor that is capable of reprogramming both CAF states. Treatment with the CHIP activator incorporated into AV3-targeted nanoparticles leads to reduction in the dense stromal tissue and tumour-promoting signals, while improving immune cell access to tumours. Furthermore, combination of these nanoparticles with gemcitabine, alone or with anti-PD-L1, enhances therapeutic efficacy in subcutaneous and orthotopic pancreatic tumour models. These findings establish a strategy for simultaneously targeting distinct CAF populations and overcoming stromal barriers to improve efficacies of chemo- and immuno-therapy.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79916-5": {
+"source": "Nature Communications",
+"title": "Large volcanic eruption at the onset of the Younger Dryas constrained by Greenland ice cores",
+"link": "https://doi.org/10.1038/s41467-026-79916-5",
+"doi": "10.1038/s41467-026-79916-5",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "Abstract The Younger Dryas (YD; ~12,900‒11,700 years before A.D. 2000, b2k) is widely interpreted as the most recent stadial phase of Dansgaard-Oeschger climate variability; however, external perturbations may have influenced the timing of the YD transition. Here we present isotopic and geochemical data from Greenland ice cores to test whether volcanic eruption(s), including the Laacher See eruption (LSE, Germany), and/or an extraterrestrial impact influenced the YD onset. Ice-core evidence reveals a rapid decrease in δ 18 O within ~4 years of a major tropical volcanic eruption (~12,917 b2k) that injected sulfate into the stratosphere, indicating substantial multi-year radiative forcing. Systematic post-eruption increases in deuterium excess, Na + , and Ca 2+ are consistent with sea-ice expansion and atmospheric reorganization over the North Atlantic. These results suggest that volcanically induced cooling may have initiated sea ice-ocean feedbacks and thereby influenced the timing of the YD transition. In contrast, we find no evidence for LSE or impact signals near the YD onset.",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-80562-0": {
+"source": "Nature Communications",
+"title": "Rising heat under climate change undermines progress in reducing child mortality",
+"link": "https://doi.org/10.1038/s41467-026-80562-0",
+"doi": "10.1038/s41467-026-80562-0",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
+},
+"doi:10.1038/s41467-026-79345-4": {
+"source": "Nature Communications",
+"title": "Efficient and scalable atmospheric water harvesting in arid climate enabled by thin polyampholyte hydrogel layer",
+"link": "https://doi.org/10.1038/s41467-026-79345-4",
+"doi": "10.1038/s41467-026-79345-4",
+"date": "2026-12-16T00:00:00+00:00",
+"summary": "",
+"first_seen": "2026-12-17T10:55:38.473054+00:00"
 }
 }
