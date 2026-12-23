@@ -20687,7 +20687,7 @@
 "link": "https://doi.org/10.1038/s41561-026-02145-4",
 "doi": "10.1038/s41561-026-02145-4",
 "date": "2026-12-21T00:00:00+00:00",
-"summary": "",
+"summary": "Nature Geoscience, Published online: 21 December 2026; doi:10.1038/s41561-026-02145-4 Acute nitrogen dioxide exposure and its associated health risks are widespread worldwide, disproportionately affecting densely populated regions and nearly all megacities, according to a global daily surface nitrogen dioxide dataset developed using satellite observations and machine learning.",
 "first_seen": "2026-12-21T11:43:43.113053+00:00"
 },
 "doi:10.1038/s41467-026-80858-1": {
@@ -20914,5 +20914,527 @@
 "date": "2026-12-09T00:00:00+00:00",
 "summary": "",
 "first_seen": "2026-12-21T11:43:52.222970+00:00"
+},
+"url:https://www.sciencedaily.com/releases/2026/12/261220024128.htm": {
+"source": "ScienceDaily – Climate",
+"title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+"link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+"doi": "",
+"date": "2026-12-21T10:18:40+00:00",
+"summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedaily.com/releases/2026/12/261212075405.htm": {
+"source": "ScienceDaily – Climate",
+"title": "A single volcanic eruption could plunge Earth into centuries of cold",
+"link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+"doi": "",
+"date": "2026-12-19T13:30:03+00:00",
+"summary": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedaily.com/releases/2026/12/261212075351.htm": {
+"source": "ScienceDaily – Climate",
+"title": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+"link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+"doi": "",
+"date": "2026-12-22T11:51:55+00:00",
+"summary": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html": {
+"source": "Phys.org – Environment",
+"title": "El Niño–linked drought robbing Mozambican farmers of livelihoods",
+"link": "https://phys.org/news/2026-12-el-niolinked-drought-mozambican-farmers.html",
+"doi": "",
+"date": "2026-12-23T07:20:01+00:00",
+"summary": "It had not rained for three months in southern Mozambique's Guija district, where small-scale farmers watched their crops shrivel in intense heat that officials linked to the El Niño weather phenomenon. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html": {
+"source": "Phys.org – Environment",
+"title": "Testing a net-zero energy greenhouse concept for more sustainable agriculture",
+"link": "https://phys.org/news/2026-12-net-energy-greenhouse-concept-sustainable.html",
+"doi": "",
+"date": "2026-12-23T03:40:01+00:00",
+"summary": "Having fresh fruits and vegetables on grocery shelves during winter carries a hidden energy cost. While greenhouses enable farmers to grow crops under controlled conditions throughout the year, maintaining suitable temperatures and humidity levels during extreme weather often requires large amounts of energy. In Japan, where winter heating is particularly important for greenhouse horticulture, approximately 90% of heated greenhouses still rely on burning fuel oil. This not only generates substantial carbon dioxide (CO2) emissions but also leaves farmers vulnerable to fluctuations in fuel prices. Sustainability",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html": {
+"source": "Phys.org – Environment",
+"title": "U.S. tornadoes could become 30% more frequent by midcentury under high emissions",
+"link": "https://phys.org/news/2026-12-tornadoes-frequent-midcentury-high-emissions.html",
+"doi": "",
+"date": "2026-12-23T00:20:04+00:00",
+"summary": "A new climate simulation study found that tornado occurrence will increase by about 30% on average in the midcentury period of 2040–2059, with more storms popping up in the southeastern United States—away from the traditional focus of Tornado Alley. The study, led by University of Illinois Urbana-Champaign researchers Songning Wang and Robert Trapp, is published in the journal npj Natural Hazards. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-contrail-predictor-global-flights.html": {
+"source": "Phys.org – Environment",
+"title": "'Contrail predictor' could help reduce global warming from flights",
+"link": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html",
+"doi": "",
+"date": "2026-12-22T22:20:08+00:00",
+"summary": "A new \"contrail predictor\" could help reduce the amount of global warming caused by air travel. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html": {
+"source": "Phys.org – Environment",
+"title": "Rare cyclone pair straddles the equator, where tropical storms usually struggle to form",
+"link": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html",
+"doi": "",
+"date": "2026-12-22T22:10:04+00:00",
+"summary": "Dr. Shammi Akhter, postdoctoral research associate in Atmospheric, Oceanic and Planetary Physics at Oxford University's Department of Physics, explores why recent tropical cyclones have been so unusual, what we might expect over the coming months, and how a warming climate could change cyclone activity in the longer term. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-events-year-advance.html": {
+"source": "Phys.org – Environment",
+"title": "Record-breaking heat events can be predicted up to a year in advance, new study shows",
+"link": "https://phys.org/news/2026-12-events-year-advance.html",
+"doi": "",
+"date": "2026-12-22T21:40:02+00:00",
+"summary": "Extreme heat can severely affect health, ecosystems, crops and infrastructure. When temperatures exceed historical records, the impacts can be particularly severe because they subject human and natural systems to conditions they did not previously experience, testing their capacity to adapt. Global warming is increasing the probability of these events, which reinforces the need to anticipate them with sufficient reliability in order to prepare an adequate response. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-global-sustainable-private-capital-climate.html": {
+"source": "Phys.org – Environment",
+"title": "Can global sustainable finance initiatives turn private capital into climate action?",
+"link": "https://phys.org/news/2026-12-global-sustainable-private-capital-climate.html",
+"doi": "",
+"date": "2026-12-22T18:40:01+00:00",
+"summary": "Mobilizing private investment is increasingly important for achieving global climate and sustainable development goals. Since the adoption of the Paris Agreement, which recognizes the importance of aligning finance with climate goals, and the United Nations (UN) Sustainable Development Goals in 2015, numerous international initiatives have sought to encourage banks, investors, insurers and businesses to align their financial activities with environmental objectives. Sustainability",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-noctilucent-clouds-possibly.html": {
+"source": "Phys.org – Environment",
+"title": "Noctilucent clouds possibly already observed in 1884",
+"link": "https://phys.org/news/2026-12-noctilucent-clouds-possibly.html",
+"doi": "",
+"date": "2026-12-22T17:20:04+00:00",
+"summary": "Noctilucent clouds (NLCs) are the highest clouds in Earth's atmosphere. They form in the mesosphere at a height of approximately 83 kilometers (52 miles). As they float so high, their minute ice crystals still receive the sun's rays of light long after it has disappeared beyond the horizon for observers on the ground. They appear as glowing veils in the sky at dusk. These clouds are seen predominantly at high northern and southern latitudes during the summer months. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-simulations-drones-typhoons.html": {
+"source": "Phys.org – Environment",
+"title": "Simulations identify how drones could help during typhoons",
+"link": "https://phys.org/news/2026-12-simulations-drones-typhoons.html",
+"doi": "",
+"date": "2026-12-22T16:00:06+00:00",
+"summary": "During a typhoon, unmanned aerial vehicles (UAVs) can potentially be used to conduct necessary services, like delivering emergency supplies and medication or surveying damage, without putting humans in the path of danger. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-el-nio-peak-january-stay.html": {
+"source": "Phys.org – Environment",
+"title": "El Niño to peak in January, then stay strong: UN",
+"link": "https://phys.org/news/2026-12-el-nio-peak-january-stay.html",
+"doi": "",
+"date": "2026-12-22T15:09:00+00:00",
+"summary": "El Niño is expected to peak in January, the World Meteorological Organization said Tuesday, warning that the warming phenomenon will remain \"very strong\" over the next three months. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-carbon-earth-ice-ages.html": {
+"source": "Phys.org – Environment",
+"title": "Where did carbon go during Earth's ice ages?",
+"link": "https://phys.org/news/2026-12-carbon-earth-ice-ages.html",
+"doi": "",
+"date": "2026-12-22T14:20:01+00:00",
+"summary": "When Earth slipped into the last ice age, carbon dioxide levels in the atmosphere dropped, which helped the planet cool. Scientists have long argued the deep ocean was the main destination for all of that carbon—nearly 200 billion tons of it. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html": {
+"source": "Phys.org – Environment",
+"title": "Traffic NO 2 pollution has halved in UK cities in a decade",
+"link": "https://phys.org/news/2026-12-traffic-nosub2sub-pollution-halved-uk.html",
+"doi": "",
+"date": "2026-12-22T09:00:02+00:00",
+"summary": "Traffic-related nitrogen dioxide (NO2) in U.K. and western continental European cities has declined by roughly 5% per year relative to 2015 levels, according to new research. Pollution & Waste",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-el-nio-impacts-world-week.html": {
+"source": "Phys.org – Environment",
+"title": "El Niño watch: The impacts around the world this week",
+"link": "https://phys.org/news/2026-12-el-nio-impacts-world-week.html",
+"doi": "",
+"date": "2026-12-22T07:40:01+00:00",
+"summary": "This week's deadly floods in Ecuador and Tanzania, drought emergency in Fiji and unusual warmth in Thailand serve as another reminder of the destructive potential of this record-breaking El Niño. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html": {
+"source": "Phys.org – Environment",
+"title": "Snow crystals owe some of their intricate patterns to structures hidden beneath smooth surfaces",
+"link": "https://phys.org/news/2026-12-crystals-owe-intricate-patterns-hidden.html",
+"doi": "",
+"date": "2026-12-21T22:00:04+00:00",
+"summary": "If you have ever looked closely at a snow crystal, you might have been struck by its intricate, well-defined patterns, hexagonal shape and delicate, symmetrical branches. In a new study published in Communications Engineering, researchers led by a team at Hokkaido University discovered that the patterns of a snow crystal arise from a combination of visible surface features and hidden structures inside the crystal and on its opposite surface. The discovery was made using a new kind of microscope that combines optical and electron microscopy. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html": {
+"source": "Phys.org – Environment",
+"title": "Biochar is a surprise standout in lab tests to cut wetland methane emissions",
+"link": "https://phys.org/news/2026-12-biochar-standout-lab-wetland-methane.html",
+"doi": "",
+"date": "2026-12-21T21:10:02+00:00",
+"summary": "In summer 2025, Cornell researchers set out to test whether adding amendments to wetland soils could reduce methane emissions. They tested individual compounds that made sense for the microbial makeup of the soil—nitrate, iron, sulfate—and then threw in one wild card: biochar. Sustainability",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html": {
+"source": "Phys.org – Environment",
+"title": "Exploring the way methane sinks in Kyoto forests",
+"link": "https://phys.org/news/2026-12-exploring-methane-kyoto-forests.html",
+"doi": "",
+"date": "2026-12-21T19:40:06+00:00",
+"summary": "From their canopies to their soil, forests have been working overtime to keep pollution and the climate under control. Sustainability",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html": {
+"source": "Phys.org – Environment",
+"title": "Air pollution linked to faster biological aging in women",
+"link": "https://phys.org/news/2026-12-air-pollution-linked-faster-biological.html",
+"doi": "",
+"date": "2026-12-21T19:00:09+00:00",
+"summary": "Women living downwind of a coal-fired power plant in Farakka, eastern India, show signs of faster biological aging than men. One possible explanation is that women experience greater exposure to air pollution, both outdoors and while cooking indoors, according to a study by Swedish and Indian researchers. Pollution & Waste",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html": {
+"source": "Phys.org – Environment",
+"title": "Amazon deforestation can mean more rain locally but less across larger areas",
+"link": "https://phys.org/news/2026-12-amazon-deforestation-locally-larger-areas.html",
+"doi": "",
+"date": "2026-12-21T18:20:10+00:00",
+"summary": "The Amazon rainforest plays an important role in the regional water cycle. Trees absorb water from the soil and release it into the atmosphere through their leaves. Some of this moisture subsequently falls as rain, either in the same area or farther away. Deforestation disrupts this cycle and also alters land surface temperatures and air circulation. How these processes interact to influence rainfall depends strongly on the spatial scale at which deforestation is examined. Weather & Climate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-air-quality-offices-affect-employees.html": {
+"source": "Phys.org – Environment",
+"title": "Study finds air quality in offices may affect employees' mood",
+"link": "https://phys.org/news/2026-12-air-quality-offices-affect-employees.html",
+"doi": "",
+"date": "2026-12-21T16:40:07+00:00",
+"summary": "In open-plan offices across the world, workers spend most of their day under the same lights, in the same air. Lighting, temperature and noise are well-known influences on well-being, but something less visible may also be a factor at work: the chemistry between ozone and the people in the room. Pollution & Waste",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencealert.com/a-colossal-prehistoric-whale-reveals-one-of-the-oldest-known-whale-fall-ecosystems": {
+"source": "ScienceAlert",
+"title": "A Colossal Prehistoric Whale Reveals One of The Oldest-Known Whale Fall Ecosystems",
+"link": "https://www.sciencealert.com/a-colossal-prehistoric-whale-reveals-one-of-the-oldest-known-whale-fall-ecosystems",
+"doi": "",
+"date": "2026-12-22T14:00:00+00:00",
+"summary": "An 'extraordinary specimen'. ScienceAlert stories are written, fact-checked, and edited by humans, never generated by AI. Don't miss a story, subscribe here. Nature MSFT Content",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/": {
+"source": "Scientific American",
+"title": "Here are the stunning climate records Earth broke this year",
+"link": "https://www.scientificamerican.com/article/here-are-the-stunning-climate-records-earth-broke-this-year/",
+"doi": "",
+"date": "2026-12-22T11:00:00+00:00",
+"summary": "Global warming and a super strong El Niño pushed the world into dangerous new territory in 2026",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/": {
+"source": "Scientific American",
+"title": "Oil supplies will stay down in 2027—will CO2 emissions?",
+"link": "https://www.scientificamerican.com/article/oil-supplies-will-stay-down-in-2027-will-co2-emissions/",
+"doi": "",
+"date": "2026-12-21T12:00:00+00:00",
+"summary": "Supplies are crunched, and oil and gas demand is lagging, but whether future CO 2 emissions will decline is less certain",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://nautil.us/could-heavy-air-pollution-make-women-age-faster-than-men-1287801/": {
+"source": "Nautilus",
+"title": "Could Heavy Air Pollution Make Women Age Faster Than Men?",
+"link": "https://nautil.us/could-heavy-air-pollution-make-women-age-faster-than-men-1287801/",
+"doi": "",
+"date": "2026-12-21T19:00:00+00:00",
+"summary": "Scientists speculate an unequal division of labor could be to blame The post Could Heavy Air Pollution Make Women Age Faster Than Men? appeared first on Nautilus . Environment",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.popsci.com/science/cretaceous-mystery-birds-asteroid-dinosaurs/": {
+"source": "Popular Science",
+"title": "Cretaceous ‘mystery birds’ survived the asteroid that killed the dinosaurs",
+"link": "https://www.popsci.com/science/cretaceous-mystery-birds-asteroid-dinosaurs/",
+"doi": "",
+"date": "2026-12-21T20:00:00+00:00",
+"summary": "Palintropiformes lived in both Asia and North America The post Cretaceous ‘mystery birds’ survived the asteroid that killed the dinosaurs appeared first on Popular Science . Science Animals Biology Birds Dinosaurs Environment Evolution Wildlife",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "Batteries will soon be providing much of the power you use at home",
+"link": "https://www.newscientist.com/article/2601148-2027-will-be-the-year-batteries-start-providing-much-of-your-power/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-23T08:00:00+00:00",
+"summary": "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade Energy Environment 2027 news preview batteries Climate change Fossil fuels greenhouse gas emissions Renewable energy solar power",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.newscientist.com/video/2605711-a-fossil-a-black-hole-and-a-mysterious-cold-blob-our-biggest-stories-of-2026/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS": {
+"source": "New Scientist – Environment",
+"title": "A fossil, a black hole and a mysterious cold blob: Our biggest stories of 2026",
+"link": "https://www.newscientist.com/video/2605711-a-fossil-a-black-hole-and-a-mysterious-cold-blob-our-biggest-stories-of-2026/?utm_campaign=RSS|NSNS&utm_content=environment&utm_medium=RSS&utm_source=NSNS",
+"doi": "",
+"date": "2026-12-21T18:00:00+00:00",
+"summary": "Climate change Environment AI Black holes El Niño",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://cen.acs.org/environment/persistent-pollutants/la-wildfire-pfas-tfa-pollution/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen": {
+"source": "C&EN",
+"title": "How urban PFAS pollution is reshaped by wildfire",
+"link": "https://cen.acs.org/environment/persistent-pollutants/la-wildfire-pfas-tfa-pollution/104/web/2026/12?sc=230901_cenrssfeed_eng_latestnewsrss_cen",
+"doi": "",
+"date": "2026-12-22T15:19:33+00:00",
+"summary": "The forever chemicals were pervasive in ash from the 2025 fires in Los Angeles County",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://insideclimatenews.org/news/23122026/2026-year-in-climate/": {
+"source": "Inside Climate News",
+"title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+"link": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+"doi": "",
+"date": "2026-12-23T10:00:00+00:00",
+"summary": "There is a saying, often repeated in climate debates: When you’re in a hole, stop digging. In 2026, the hole got frighteningly deep. The planet crossed a threshold for average temperature that scientists have long warned would trigger a cascade of worsening climate impacts. But the Trump administration kept digging, rolling back climate-friendly regulations on […] Clean Energy Fossil Fuels Justice & Health Politics Science Batteries battery storage Climate Change COP31 Drought El Niño el nino electric vehicle Electric Vehicles energy transition EVs heat heat wave heat waves heatwave Solar Solar Energy solar power U.N. United Nations Year in Climate year in review",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/": {
+"source": "Inside Climate News",
+"title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+"link": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+"doi": "",
+"date": "2026-12-23T09:55:00+00:00",
+"summary": "Prisoners of Plastic: Third in a series about the health and environmental harms of open burning of plastic in low-resource countries like Guatemala. This story was supported by the Pulitzer Center. JALAPA, Guatemala—Néstor Rodriguez has big plans for managing the steady stream of plastic trash that inundates the long-neglected municipal dump he oversees on the […] Justice & Health Central America Environmental Justice Guatemala plastic plastic recycling plastic waste Plastics plastics fire plastics pollution Prisoners of Plastic",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/": {
+"source": "Inside Climate News",
+"title": "Making New York City’s Clean Energy Transition Affordable for All",
+"link": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
+"doi": "",
+"date": "2026-12-23T09:45:00+00:00",
+"summary": "New Yorkers pay some of the highest electricity prices in the country. As climate change intensifies cooling needs and winter brings increased demand for heating, many households struggle to afford the energy required to keep their homes at safe temperatures. This summer, Mayor Zohran Mamdani appointed Annel Hernandez as New York City’s first public utility […] Clean Energy affordable energy Annel Hernandez Climate Change Department of Health and Mental Hygiene Mayor Zohran Mamdani Mayor’s Office of Climate and Environmental Justice New York City Public utility advocate",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://insideclimatenews.org/news/21122026/environmental-advocates-cheer-as-congress-bans-mobile-bay-mud-dumping/": {
+"source": "Inside Climate News",
+"title": "Environmental Advocates Cheer as Congress Bans Mobile Bay ‘Mud Dumping’",
+"link": "https://insideclimatenews.org/news/21122026/environmental-advocates-cheer-as-congress-bans-mobile-bay-mud-dumping/",
+"doi": "",
+"date": "2026-12-21T20:08:48+00:00",
+"summary": "This story was updated on Dec. 22, 2026 to include comments from U.S. Sen. Katie Britt. Coastal Alabama residents, fishers, shrimpers, oystermen and environmental advocates celebrated Sunday as Congress passed a federal law banning the practice they came to call “mud dumping” in the waters of Mobile Bay. “We’re really excited,” said Cade Kistler of […] Politics Uncategorized Alabama Alabama Department of Conservation and Natural Resources Alabama Port Authority Brig. Gen. Zachary Miller Congress Mobile Bay Mobile Baykeeper panama canal President Donald Trump U.S. Army Corps of Engineers U.S. Senate Water Resources Development Act of 2026",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/": {
+"source": "Big Think",
+"title": "The strongest evidence against dark matter just evaporated",
+"link": "https://bigthink.com/starts-with-a-bang/evidence-against-dark-matter-evaporated/",
+"doi": "",
+"date": "2026-12-23T07:00:00+00:00",
+"summary": "Even if we combine everything we know about all the normal matter in the Universe — stars, planets, gas, dust, black holes, plasma, and more — the cosmos just doesn’t add up. If you only include that normal matter, and calculate what we expect to happen under our theory of gravity, all sorts of phenomena display a mismatch between theory and observation. Individual galaxies have their stars and gas revolving too quickly the farther you get from the galactic center. Galaxies within galaxy clusters are flying around at speeds that are too great for the galaxy cluster’s mass, even if you include the intracluster gas. Gravitational lensing produces signals that are far too great in magnitude to explain even with all the normal matter that’s present added together. And the observed large-scale clustering of galaxies across space and time doesn’t match our theoretical predictions. There are two ways to approach these (and other) puzzles. One is the most common and most successful way: to add a new ingredient to account for all of these mismatches in one fell swoop. By adding dark matter, all of these puzzles evaporate, and observations fall into line with what’s predicted, from the fluctuations in the cosmic microwave background to observations of internal motions of galaxies and everything in between. Most scientists have moved on from asking if dark matter is real to asking the deeper questions about dark matter’s nature . However, there are those who remain unconvinced about dark matter’s existence, and they devote themselves toward pushing an alternative approach: where the laws of gravity are modified instead. One particular modification, MOND (MOdified Newtonian Dynamics), has been very successful at explaining the internal motions of galaxies, although additional modifications are needed to explain what occurs on larger cosmic scales. Recently, MOND supporters have pointed to the gravitational effects on the extreme outskirts of isolated galaxies as evidence for MOND and against dark matter: a bold assertion that would be profound if it were true. However, a new analysis has just demonstrated a fatal flaw with that work , causing what some have been promoting as the strongest evidence against dark matter to simply evaporate. Here’s what the science is all about. This supercomputer simulation shows the emergence of a rotating disk after hundreds of millions of years of cosmic evolution from gas and dust; the simulation also includes stars and dark matter, which are not shown here. If the dark matter were visible, it would make an enormous halo much larger, in radius, than the entire size of the image shown here, and would exist irrespective of the stars, gas, and dust inside. Credit : R. Crain (LJMU) and J. Geach (U. Herts) If the Universe is full of dark matter, then the way galaxy formation should work is as follows. The Universe should begin with a set of seed fluctuations: overdense and underdense regions. From cosmic inflation, those fluctuations should occur on all scales, and as soon as gravity signals can propagate across those cosmic scales, gravitational attraction, contraction, and collapse should ensue on those scales. The small scales should grow and reach a critical value where they’ll begin forming structure first, followed by larger and still larger scales. This should lead to small structures — star clusters and small galaxies — embedded within dark matter halos forming first. Then, they should grow by both accretion and through mergers, where they draw in matter from the surrounding intergalactic medium and also join together to build up larger structures with larger dark matter halos. However, every dark matter halo should have a finite extent, and beyond the limits of that dark matter halo, the density of matter, and the gravitational potential of the galaxy, should fall off as the density tapers off to the background cosmic density of the intergalactic medium. In rich and complex environments, such as within galaxy clusters and galaxy groups, many galaxies exist in close proximity to one another, and so there are large, invisible dark matter halos that overlap. This will keep the gravitational potential high even at great distances. However, in pristine, isolated environments, where a galaxy has no close neighbors at all, that dark matter halo should indeed taper off beyond a certain distance: typically, according to simulations, a few million light-years. For those isolated galaxies, we should see their rotation curves (the rotational speeds around the galactic center) remain flat out to a certain distance, but then beyond that distance, they should taper off and rotational speeds should drop. According to models and simulations, all galaxies should be embedded in dark matter haloes, whose densities peak at the galactic centers. On long enough timescales, of perhaps a billion years, a single dark matter particle from the outskirts of the halo will complete one orbit. Without a massive dark matter halo, galaxies would be smaller, lower in mass, and unable to hold onto the ejecta from stellar cataclysms. Credit : NASA, ESA, and T. Brown and J. Tumlinson (STScI) Under a modified gravity scenario like MOND, however, the situation is very different. In the scheme of MOND, there is no dark matter at all, but rather the law of gravity gets modified. In particular, instead of the Newtonian (and it’s the same in the weak-field limit of Einstein’s general relativity) prediction that gravity operates as an inverse square force law — where the farther you are from a source of mass, the weaker the gravitational force gets, inversely proportional to your distance from the source squared — the force law sets a fundamental acceleration scale. If the Newtonian prediction falls below that acceleration scale, MOND says that there’s an “extra” acceleration that’s set by that scale, implying that accelerations at great distances (where the gravitational potential is weak) will decline more slowly than in the Newtonian case. Instead of an inverse square law, in MOND, the force law behaves as the equivalent of just an inverse law: 1/r , not 1/r² . On galactic scales, for the internal motions of stars and gas within galaxies, this prevents rotation speeds from gradually falling off as you move farther away from where the normal matter is located: toward the galactic center. Instead of falling rotation curves, which you’d expect under the standard law of gravity if there were no dark matter, it keeps rotation curves flat: in agreement with observations. However, unlike in the case of dark matter, where the halo has a finite extent and beyond that, rotational speeds should drop again, the rotation curves in MOND should remain flat no matter how far out you go. Therefore, by looking at isolated galaxies and measuring their rotational speeds out toward their outskirts, you should be able to tell dark matter and MOND apart. The extended rotation curve of M33, the Triangulum Galaxy. These rotation curves of spiral galaxies ushered in the modern astrophysics concept of dark matter to the general field. The dashed curve would correspond to a galaxy without dark matter or a modification of gravity. Vera Rubin’s work throughout the 1970s was essential in demonstrating that galaxies practically universally require an explanation for this unexpected but robustly observed behavior. Starlight and gas can give us measurements out to large distances, but to go beyond a few hundred thousand light-years, a separate method is required. Credit : Mario de Leo/Wikimedia Commons Now, it’s actually quite a tall order to go out and make those observations: too tall for what we can measure directly. In order to measure how fast something is revolving around a galactic center, you need some kind of normal matter to trace, because you need something to either emit or absorb light. Within a galactic disk, you have stars, gas, and dust, and measuring starlight is easy. Out beyond the galactic disk, in the galactic halo, you often have globular clusters, and in the plane of the disk beyond the reaches of luminous stars, you often have gas that rotates as well, which you can trace with techniques like radio astronomy. However, out at great distances away from the galaxy of many hundreds of thousands or even millions of light-years, you don’t have stars. You also don’t reliably have gas; you have gas in clouds, not in a coherently-moving disk. Moreover, the gas that you do have isn’t having its motion determined by the gravitational potential of the galaxy alone, but rather that gas is distributed in clouds that often move at high velocities: driven by forces other than the gravitational influence of the galaxy itself. Our standard techniques won’t work for inferring the gravitational potential of the galaxy from observations of the normal matter alone. Any configuration of background points of light, whether they be stars, galaxies, or galaxy clusters, will be distorted due to the effects of foreground mass via weak gravitational lensing. Even with random shape noise, the signature is unmistakable. The El Gordo galaxy cluster shows this effect (as do others) in a remarkably strong fashion, but large-area maps where mass, due to gravitational lensing, can be reconstructed to help understand the properties and distribution of dark matter on cosmic scales. Credit : TallJimbo/Wikimedia Commons But there is a technique that we can leverage very cleverly, even in the absence of coherently orbiting gas: weak gravitational lensing. In theory, what weak gravitational lensing does is, from the gravitational potential of the foreground mass (an isolated galaxy, in this case), it distorts the overall shape of the background sources of light from behind it. If all of the galaxies in the background were circular in shape, weak lensing would stretch those galaxies into ellipsoids that were compressed in the radial (in-and-out, away-from-the-galaxy) direction but stretched and extended in the tangential (around-the-galaxy) direction. In order to detect and measure a weak lensing effect, one isolated galaxy isn’t enough to do it; you need large numbers of statistics. So what you can do is the following: identify and collect a large sample of isolated galaxies, measure and stack the weak lensing signals from them all together, average them together to make a gravitational profile at a variety of distances, and infer the circular speed for the rotation curve that the gravitational signal corresponds to from that. Back in 2024, a team led by Tobias Mistele claimed to do exactly this , and published a result that showed that the inferred rotation curve remains flat out to 800 kiloparsecs, or nearly 3 million light-years. While a large dark matter halo and a modified law of gravity could both potentially explain why the rotation curve would be flat in the inner portion of the galaxy, a set of isolated galaxies should indeed see a fall-off if dark matter were correct. This result made it into a recent MOND review paper as a starring piece of evidence: the third overall figure in a 346 page paper. These graphs show the results from the Mistele study, using galaxies identified as isolated from photometric data in the KiDS survey, to measure the outer rotation curves as inferred from weak lensing. They show flat rotation curves (top 4 panels), and when all coadded and averaged together, suggest a flat rotation curve as summarized in a 2026 year-end MOND review paper (bottom panel). Credit : Mistele et al., Astrophysics Journal Letters, 2024 (top); Lelli et al., arXiv:2612.15663, 2026 (bottom) If this result were correct, it would indeed imply that dark matter’s predictions weren’t being borne out as expected when it came to isolated galaxies. But one must be careful that these results aren’t biased. In astronomy, there are many types of bias one can run into. There’s Malmquist bias, where when you look for a sample of objects, you’re biased toward finding the brightest, most prominent, most easily identifiable such objects. There’s method bias, where the type of method you use is more sensitive to a certain sub-class of objects, rather than equally sensitive to all objects that are representative in a sample. And — of great relevance here — there’s also selection bias, where you end up studying a sample of objects that isn’t representative of the underlying population. In this case, we have to consider the effect of selection bias for the isolated galaxies chosen, because they may not be representative of the true sample of isolated galaxies. In particular, just because these galaxies were chosen to represent “isolated galaxies” doesn’t necessarily mean that they’re actually all isolated. If, instead, we selected a mix of isolated and non-isolated galaxies, and then stacked their signals together, the non-isolated galaxies could be biasing the full sample toward indicating a result that doesn’t represent a true sample of isolated galaxies. This is important, because if you have a non-isolated galaxy — i.e., a galaxy with galactic neighbors, each with their own dark matter halos — the weak lensing signal that you measure is going to be sensitive to not only the main galaxy’s dark matter halo, but all of the neighboring galaxies’ halos as well. A 3D map of the dark matter distribution in the cosmos. By measuring the average shape of galaxies throughout the Universe, scientists can detect whether there are any distortions due solely to the presence of intervening mass. This technique, of weak gravitational lensing, is used to measure the dark matter distribution in the cosmos. Like many other independent methods, it reveals that our Universe is composed of about 5 times as much dark matter as normal matter. If galaxies are not isolated in this distribution, multiple dark matter halos will overlap, confounding the effects for weak lensing measurements. Credit : NASA/ESA/Richard Massey (California Institute of Technology) Any sort of imaging will allow you to determine the angular separation between two points in the sky, but to know the line-of-sight separation between objects, you need to understand how fast they appear to recede from us within the expanding Universe. There are two main methods that we use to estimate a galaxy’s position in 3D space (by getting that line-of-sight component): through photometry and through spectroscopy. Spectroscopy is the accurate way to make that measurement. You break the light from each object up into its component wavelengths, and from emission and/or absorption lines, you can pinpoint each object’s redshift to 4 or even 5 significant figures, giving you uncertainties on the recession speeds down to just hundreds or even tens of km/s, even at great cosmic distances. Photometry is the fast, but coarse, way to make that measurement. By applying a few different color filters to your observations, you can estimate the redshifts easily, without more observationally expensive spectroscopic data. The downside is that galaxies aren’t all the same color, intrinsically, and so an intrinsically redder or bluer galaxy might have its redshift mis-estimated, and by quite a bit. In the Mistele study that leveraged weak lensing to favor MOND and disfavor dark matter for isolated galaxies, they used a threshold for “isolated” as defining that a galaxy could only be considered isolated if there were no other galaxies within about 4 Mpc (about 13 million light-years) of the galaxy in question. But because they used a photometric survey — the KiDS (Kilo-Degree Survey) data catalogue — those redshift errors translate into an uncertainty of around 75 Mpc, or around 250 million light-years. In other words, many of the galaxies that they claim are “isolated” lack the necessary data to prove that they are indeed so, and therefore, they may have been incorrectly selected. The exposures in different photometric bands (top) of candidate galaxy HD2, along with two possible spectral fits (curves) to the data points (red). Note how although a high redshift (z = 12) solution is favored over a low redshift (z = 3.5) interpretation, both are possible, and the unambiguous signature from spectroscopy is not available. In the absence of spectroscopy, this can only be labeled an ultra-distant candidate, not a robust detection. It is an illustration of one way that photometric redshifts can be unreliable. Spectroscopic redshifts, however, are unambiguous. Credit : Y. Harikane et al., ApJ, 2022 That’s where PhD candidate and DESI collaboration member Quixun Li came in. DESI is the Dark Energy Spectroscopic Instrument, and so it measured a large region of sky with not just photometric data, but with spectroscopy as well. Since the DESI field of view is larger than the KiDS field of view, Li was able to obtain both photometric and spectroscopic redshifts for large numbers of galaxies, as well as the other galaxies in their environments. He could then perform the same analysis that was used in the 2024 Mistele study with the DESI data, and then ask, if we were to use spectroscopic data instead, how do the results change? In other words, were the galaxies that Mistele claimed were “isolated” actually isolated, or was that an artifact of using photometry, which comes along with substantial errors? That’s the key result of Li’s new paper . If you were to select galaxies using the criteria that the Mistele study used, but you used DESI data instead of KiDS data, you indeed find that the rotation curves inferred from weak lensing appear to remain flat, even out to distances approaching 3 million light-years. However, if you used DESI’s spectroscopic data to select which galaxies ought to be included — because they actually meet the criteria for being isolated when spectroscopy, not photometry, is used — you discover that the rotation curves instead start to fall off after about 300 kpc (about 1 million light-years): exactly as you’d expect for a dark matter scenario, not a MOND scenario. If you properly veto galaxies to not select them as isolated if another galaxy is within 1 or 2 Mpc (3.26 or 6.52 million light-years), the inferred rotation curves do in fact decline as inferred from weak lensing. In dense environments, it stays flat or rises, but in isolated environments, the decline is measurable and noticeable. Credit : Q. Li et al., arXiv:2612.18036, 2026 According to Li and his collaborators, a crowded environment flattens the rotation curve because weak lensing is sensitive to all of the matter in the vicinity. If there’s matter around: neighboring galaxies, or a satellite galaxy, or other galaxies within a relevant galactic group, that’s going to create a much larger cumulative signal than the assumed “isolated halo” that would exist if you only had that one galaxy by its lonesome. If any of these things occur, the lensing signal gets boosted, and as a result, the inferred rotation curve gets boosted as well: particularly toward the outskirts of the presumed “isolated” halo. Li’s team then did two very smart things. First, with their spectroscopically selected sample, they fitted both a MOND-inspired flat rotation curve model and a dark matter-inspired NFW halo to the inner portions of the weak lensing data they had collected, and asked each model to predict the speeds at the outskirts. The MOND-inspired model missed its predictions by 4.5σ significance, while the NFW model is preferred over the MOND model at 6.1σ. Second, they ran the experiment in reverse. They took the same DESI sample, but instead of using the spectroscopically measured redshifts, they gave each of the redshifts errors that were similar to the KiDS sample’s photometric errors. Then, they used the same procedure: making the isolation cut based on the agreed upon criteria. When they do it this way, only about 1 in 4 galaxies pass the spectroscopic isolation cuts; around 75% of the sample is polluted, or incorrectly selected. As a result, the rotation curve flattens out at large radii and looks more like the Mistele study’s data. A spectroscopic analysis of isolated galaxies, unambiguously selecting which galaxies meet the proper criteria for being isolated, do indeed show that their rotation curves fall off at large distances when inferred from weak lensing. However, if photometric-like redshift errors are introduced to the sample, a large number of false positive galaxies are included, skewing the large-distance results to higher velocities. This is consistent with the results of the earlier Mistele study (grey line), suggesting that the galaxies from that study were selected in error. Credit : Q. Li et al., arXiv:2612.18036, 2026 It’s enough to conclude that the Mistele study and the rotation curve for “isolated galaxies” inferred from weak lensing is unreliable, and comes from a sample that’s very likely polluted by galaxies that are not actually isolated. When a sample of actually isolated galaxies is selected instead — one selected based on much more robust spectroscopic data as opposed to the notoriously error-prone photometric data — the rotation curve inferred from weak lensing does exactly what you’d expect from a modeled dark matter halo: it falls off once you reach more than about 1 million light-years from the halo center, and continues to fall off as you continue to move away. Like many of the claims of MOND adherents , this particular one, cited as strong evidence against dark matter and in favor of modified gravity, stands on flimsy ground: ground that is easily exposed with better data and more scrupulous analysis. In many ways, those arguing in favor of MOND often perform an astrophysics version of the creationist tactic of a Gish Gallop , where they lack a strong, evidence-based argument, and so instead make a large number of spurious, low-quality arguments that nevertheless take lots of time and effort to comprehensively debunk. (We took a long look at wide binary star systems , another such example touted favorably in the MOND white paper , recently.) There’s nothing wrong with working on alternatives to the mainstream; doing so often reveals creative insights that may bear fruit that’s ultimately relevant to the Universe we inhabit. However, promoting those alternatives as superior when the evidence doesn’t match the strength of the claim is something we should be cautious about in all walks of life; it’s how anti-factual propaganda becomes widespread, undermining what we actually know about reality. In truth, the rotation curves of isolated galaxies at large radii, touted for years as evidence favoring MOND and undermining dark matter, instead does the opposite. As 2026 comes to an end, don’t let this often-made claim fool you again — as MOND adherents are sure to continue making it — in all the years to come. This article The strongest evidence against dark matter just evaporated is featured on Big Think .",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/": {
+"source": "Big Think",
+"title": "Will the most pristine galaxy finally lead us to the first stars?",
+"link": "https://bigthink.com/starts-with-a-bang/most-pristine-galaxy-first-stars/",
+"doi": "",
+"date": "2026-12-22T07:00:00+00:00",
+"summary": "Out there, deep in the cosmic past, neutral atoms were created for the first time. Back before any stars had formed, the only nuclear interactions that took place occurred during the first few minutes after the Big Bang. That led to a Universe whose atomic contents were composed mostly of hydrogen with a substantial fraction of helium (8% by number of atoms, but 25% by mass), and less than 0.0000001% of everything else combined. That was the “pristine” material that the Universe started off with, and from that, the very first generation of stars formed. Everything we’ve ever detected in the Universe since then has been enriched by one or more generations of prior stars. The quest to find these first stars — the so-called “ Population III ” stars of the Universe — has led to many false alarms : people getting excited about discoveries that have suggestive, but insufficient , evidence to declare a true discovery. What we’d truly want, ideally, is a sample of material that’s completely metal-free, or pristinely made of hydrogen and helium down to the same levels that post-Big Bang material should possess, and yet that still had stars. The JWST era has brought us closer than ever to such samples, but we have not yet arrived there , despite claims to the contrary. Instead, the verifiable progress we are making is toward finding the most pristine material possible: material with the lowest verified, well-measured enrichment of all. When we drop below a certain threshold, we can be confident that Population III stars, or stars made out of pristine material alone, will be waiting there for us. Here’s the remarkable story of the all-new discovery of galaxy UMP-DLA-1 : the most pristine galaxy found so far. The dwarf galaxy UGCA 281, shown here as imaged by Hubble in the visible and ultraviolet, is rapidly forming new stars. An older, background population of redder stars coexists alongside the newer, bluer stars that are superimposed atop them. The newly-formed stars are largely heavily-enriched Population I stars, while the older stars are largely metal-poor Population II stars. No pristine, metal-free, Population III stars are yet known. Credit : NASA, ESA, LEGUS Team There are a few different properties that we measure — and can measure — when we observe a galaxy in the distant Universe. As long as we can detect the light coming from it, we can collect that light and break it up in such a way as to reveal the following things. We can filter the light by color, to determine how much of that light’s energy falls into various portions of the spectrum (ultraviolet, blue, green, red, near infrared, etc.). We can measure the redshift of that light from spectral lines, determining how far away that galaxy is and when in cosmic history that object exists. We can compare the strength of a variety of spectral lines at various ionizations, including hydrogen, helium, carbon, oxygen, and nitrogen, to determine what the overall enrichment of that galaxy is from a chemical/elemental point of view. We can measure the dust properties of that galaxy, and determine whether it’s a dust-rich or dust-poor galaxy. We can measure the total light coming from the galaxy, and estimate its stellar mass. And, if we can resolve that galaxy as opposed to just seeing it as a (smeared) single point of light, we can determine how properties of that galaxy vary over its extent. For a completely pristine galaxy, we’d expect that, compared to the types of stars that form today, its light would be much bluer, its stellar population would be tilted toward high masses and deficient in low mass stars, it would have very strong hydrogen and helium lines and very weak carbon, oxygen, and nitrogen lines, and would have practically no dust at all, since dust requires heavy elements to form. As far as mass goes, a variety of masses are possible, but the very first stars of all should be limited to just a few tens of thousands of solar masses, or even fewer. An illustration of CR7, the first galaxy detected that was thought to house Population III stars: the first stars ever formed in the Universe. It was later determined that these stars aren’t pristine, after all, but part of a population of metal-poor stars. The very first stars of all must have been heavier, more massive, and shorter-lived than the stars we see today, and by measuring and understanding the light from the metal-poor stars, we could disentangle any additional light to search for evidence of a truly pristine stellar population. Credit : ESO/M. Kornmesser That’s a very tall order, even for the most powerful of our telescopes. At such great cosmic distances, 12 or 13 billion years in the past and approximately 30 billion light-years away (or potentially even more), any emitted light would spread out tremendously, giving us very little to arrive even in large-aperture telescopes like JWST or any of the 8-to-10 meter class telescopes on the ground. The most distant galaxies that we do find are the brightest examples of such galaxies: high in stellar mass content, which is required for them to emit enough light to survive the cosmic journey to our eyes. Remember: light spreads out in a sphere as it’s emitted from the source, so a source that’s 100 times farther away actually appears 10,000 times fainter to the observer. The best hope we have, then, for finding the most pristine galaxies of all isn’t just to use our best space-based or ground-based observatories, but to look for environments where large concentrations of mass are present: galaxies, quasars, and galaxy clusters. When you concentrate large amounts of mass together, that mass can act as a lens: gravitationally bending and distorting the space that it occupies, and leading to magnification enhancements of objects that pass through that gravitational lens. This can create large, distorted views of background objects with multiple images and significant magnifications, potentially enhancing the light from background sources, if the alignments are just right, by dozens, hundreds, or even thousands of times. This section of galaxy cluster Abell 3128 contains this prominent example of a strong gravitational lens around the central galaxy in this portion of the cluster. The background galaxy is stretched, magnified, and appears multiple times owing to the mass concentration and distribution throughout this portion of the galaxy cluster. Credit : ESA/Euclid/Euclid Consortium/NASA; Processing: J.-C. Cuillandre and E. Bertin, CC BY-SA 3.0 IGO That’s what we’re seeking, then: the lowest verified metallicity objects in the early Universe. We expect them to be dust free, to be intrinsically blue in color, with low stellar masses, found at high redshifts, and to only show up in either large space-based or ground-based telescope imagery due to gravitational lensing. Perhaps most importantly, we need to be able to acquire spectra of these objects in order to verify that we’re interpreting these objects correctly, and to rule out possible explanations of confounding, interloping objects such as polluted and enriched galaxies, active black holes, brown dwarfs, or emission-line boosted less distant galaxies. The JWST was launched in late 2021, and began conducting science operations in mid-2022. Five years after its launch, it’s broken a large number of cosmic records. It holds all ten spots in the top 10 for most distant galaxies ever discovered; it’s found that oxygen exists (and so does carbon) in even the most distant ones; and it’s found that even the most dust-free galaxies in the early Universe still have a substantial fraction of heavy elements — what astronomers call metals — inside of them. Up until December of 2026, all discovered galaxies had at least 0.022% of the heavy elements found inside of the Sun, and individual pristine stars have been found with as little as 0.003%-0.01% of the Sun’s heavy elements . This plot shows galaxies from the first ~1.5 billion years of cosmic history, color-coded by redshift and plotted by their metallicity (x-axis) as a function of the dust-to-stellar mass ratios (y-axis) found within them. The majority of low-metallicity galaxies are also dust-poor and are known as GELDAs, dominating the very early Universe, while later-time, more dust-rich galaxies are much more enriched in heavy elements. No completely pristine galaxies or stellar populations have yet been found, as of 2026. Credit : D. Burgarella et al., Astronomy & Astrophysics accepted/arXiv:2504.13118v2, 2025 If you want to establish that you’ve found Population III stars, however, you have to get down to below all of that: below every metallicity value ever detected. In theory, once you have at least 0.001% of the heavy elements found in the Sun, you can make enough dust to cool down your gas sufficiently that it can fragment and collapse to form lower-mass stars: stars of one solar mass and under. Without that much dust, you can only form higher mass stars, and that’s the reason that we expect that when we do find Population III stars, they’ll be intrinsically very blue without redder, lower-mass stars (including solar-type stars) to balance it out. The authors that detected the most pristine star to date cautioned very directly against finding a mix of red-and-blue stars at high redshift and concluding that Population III stars are inside unless you can verify the needed low metallicities. Specifically, they noted: “The launch of the James Webb Space Telescope has led to a flurry of discoveries of extremely metal-poor high-redshift galaxies… These are undoubtedly exciting objects, but the metallicity constraints remain an order of magnitude away from legitimate claims of detecting Population III stars… at least 10 times better signal-to-noise ratios are needed in order to show that these high-redshift galaxies are not Population II galaxies composed of stars like J0715−7334 [the most pristine star yet, which we found]. The search for Population III stars continues.” This graph shows the iron abundance (x-axis) and the carbon abundance (y-axis) of many different low-metallicity stars. While there are many iron-deficient stars shown on the left of the graph, they almost all have substantial carbon abundances, suggesting that they aren’t extremely metal-poor overall, just in one particular element. For contrast, J1029+1729 and J0715-7334 are both severely iron and carbon deficient, making them the two most metal-poor stars known today. Credit : A.P. Ji et al., Nature Astronomy, 2026 However, we’ve just taken a giant leap toward finding those vaunted Population III stars with the all-new discovery of ultra-pristine, ultra-distant galaxy UMP-DLA-1 . This galaxy is a factor of four more pristine than the prior record-holder, and has a heavy element abundance (as measured from its detected carbon and oxygen) that’s just 0.009% of what we find in the Sun. This makes it the first galaxy ever discovered to fall below what astronomers call the ultra-metal-poor threshold, and the only known galaxy that has too little carbon and oxygen to enable the formation of stars with the same mass as our Sun or less. This low abundance of heavy elements — what astronomers call low metallicity — is sufficiently low to guarantee that this object is going to have a top-heavy stellar population, where it has more of its light coming from intrinsically blue, massive stars than from lower mass stars, because those lower mass stars are absent owing to a lack of heavy elements. Much to their credit, the authors of this paper, led by Sarah Bosman of the Institute for Theoretical Physics at Heidelberg University and the Max-Planck)-Institute fur Astronomie in Heidelberg, do not claim the detection of Population III stars. They only claim what the data supports: that the abundance pattern of heavy elements found in this galaxy are likely the results of the demise of first-generation stars, possibly augmented by early second-generation stars as well. This illustration shows galaxy UMP-DLA-1, in blue, in front of the even more distant quasar that enabled its discovery. Coming to us from when the Universe was just 1.1 billion years old, or 8% of its present age, it is the most chemically pristine galaxy ever observed. Follow-up observations may be able to reveal its stellar populations directly, determining if it truly contains Population III stars inside. Credit : International Gemini Observatory/NOIRLab/NSF/AURA/M. Garlick The galaxy itself was only found because it’s serendipitously located in the vicinity of an extremely bright, very distant quasar. The GHOSTLy observing program, leveraged at Gemini Observatory and using the Gemini High-Resolution Optical SpecTrograph instrument , aims to study high-redshift quasars from an epoch when the Universe was between 1 and 1.5 billion years old, or potentially even earlier. While the expectation was that our best bet for finding ultra-distant, ultra-pristine objects would have come from gravitational lensing of more distant background objects by massive foreground objects, this object, UMP-DLA-1, is actually in front of a very bright quasar that was found at great cosmic distances! Because the object is in front of the quasar, then when the very bright quasar light passes through this distant galaxy, the galaxy itself can absorb a portion of the light: revealing, from the gas and ionized plasma that’s present, the cosmic “fingerprint” of the chemical composition inside of it. The absorption lines, in particular, include: neutral hydrogen, neutral oxygen, singly ionized carbon, and singly ionized silicon. For contrast, high ionization lines and singly ionized iron are not detected. There’s also a very highly ionized system located in between this new object and the quasar, suggesting that the quasar itself is sufficiently far from UMP-DLA-1 that the quasar’s presence is not affecting the galaxy’s ionization state. These figures show the metallicity, age, redshift, and carbon and oxygen ratios of the extremely metal-poor galaxy UMP-DLA-1: the most metal-poor galaxy ever detected, and the first one to fall below the 1-part-in-10,000 threshold in terms of carbon-to-hydrogen ratio. It should be below the threshold where solar mass stars can form, bringing us closer to Population III stars, definitively, than ever before. Credit : S.E.I. Bosman et al., Nature, 2026 The quasar absorption data for UMP-DLA-1 fixes a lot of its properties. Its redshift is z = 5.14, corresponding to a cosmic age of 1.126 billion years and a current distance from us of 26.2 billion light-years. The gas temperature within the galaxy is constrained to be below 4300 K (cooler than the surface of the Sun), and the carbon abundance is 1/11,000th that of the Sun: the first ultra-metal-poor damped Lyman-α system, and the first galaxy to fall below the threshold of a 0.01% solar abundance for metallicity. This galaxy was detected because of what it absorbs, and its chemical fingerprint, through quasar absorption, revealed all of these properties. However, it’s also important to recognize what hasn’t been detected in this galaxy: stars, starlight, or a measure of the overall mass of the galaxy itself. There’s no emitted light that was detected from this object, and so its stellar population — including stellar mass, the color of its stars, and any measure of dust attenuation within this galaxy — will have to await future observations. Given that this is likely a low-mass, low-luminosity system that isn’t gravitationally lensed, this will likely require a large amount of observing time on a flagship-class telescope. Even with that limitation, however, it’s still absolutely remarkable to note that it’s brought us closer to truly “pristine” material compared to any other system found so far. This JWST NIRCam image shows ultra-distant galaxy GN-z11 along with Hebe, a galaxy found in GN-z11’s halo. Hebe, whose light comes to us from 440 million years after the Big Bang, displays signatures of hydrogen and helium, including ionized helium, but shows no evidence for metals: heavy elements. Those studying it have made a claim that it must contain Population III stars: a possibility, but not a certainty. Credit : NASA, ESA, CSA, STScI, JADES Collaboration, GA-NIFS, Brant Robertson (UC Santa Cruz), Sandro Tacchella (Cambridge), Hannah Übler (MPE), Roberto Maiolino (Cambridge), Ben Johnson (CfA), Marcia Rieke (University of Arizona), Daniel Eisenstein (CfA); Processing: Alyssa Pagan (STScI) This kind of sober, scrupulous analysis is exactly what scientists hope for: a claim that’s entirely justified by the data that’s been collected. All too often, what we see instead is a claim that goes far beyond what the data can justify: a speculative claim where someone prematurely tries to reach the prize of “first to discover” something in vaunted territory, like an outright detection of the first (Population III) stars themselves. In fact, just days after UMP-DLA-1 was announced, a rival team using the James Webb Space Telescope claimed to have detected a population of pristine stars , a claim that, if true, would mark the first-ever detection of Population III stars. They identify it with a galaxy known as Hebe, which, coming from 440 million years after the Big Bang, would be around the 15th most distant galaxy known at present. Across three papers, they put forth the evidence for their claim. In one paper , they detect hydrogen and helium via emission lines, but no other elements. They constrain the metallicity to be less than 2% that of what’s in the Sun. In a second paper , they confirm an ionized helium emission line, and claim that Population III stars are necessary to produce such an emission line. And in a third paper , they say that the upper limits on the lack of metal lines require that more than 50% of the galaxy’s stellar mass must be in the form of Population III stars. The team also notes that this is the only very metal-poor (or consistent with metal-free) galaxy that shows a strong ionized helium signature in the absence of other heavy elements, and therefore this is probably the first detection of a system that possesses, and may even be dominated by, Population III stars. The ionized helium emitter galaxy Hebe, located near galaxy GN-z11 and approximately the 15th most distant galaxy known at present (as of December 2026) has two components, C1 and C2, measured by JWST. According to the NEFERTITI models of various populations of stars, the strength of the non-detected lines suggest either a Population III set of stars or a hybrid of Population III stars, disfavoring a set of Population II stars alone. However, without actual metal line measurements, we cannot know very much about the system. Credit : E. Rusta et al., Astrophysical Journal Letters, 2026 It’s often said that fortune favors the bold. In terms of fame, clout, and prestige, this may indeed be true. But good science favors something else: the careful, the robust, and the unambiguous. Scientific “glory” is often given to the first collaboration to make a claim that later turns out to be correct, but that’s a flaw in the system for how recognition is awarded. In truth, the strength of a scientific claim is only as good as the supporting evidence, and if we want to know whether the galaxy known as Hebe has Population III stars in it or not, you have to either measure the metallicity of the heavy elements inside directly, determining what the metal abundance is, or place constraints that rule out the presence of metals down to an abundance of around 0.001% of the Sun’s. With “no metals” down to an abundance of only 2% of the Sun’s, we’re nowhere near that milestone. (It’s also possible that Hebe is dominated not by stars, but by an active, supermassive black hole, which could explain its helium ionization signature.) Much, much better spectral information is required before we can be certain that there actually are Population III stars inside this object, and before we can be confident that it truly is extremely metal-poor or even metal-free. On the other hand, the detection of UMP-DLA-1 gives us something to be extremely excited for: it’s the most pristine galaxy, in terms of its heavy element contents, ever discovered. It’s also the first galaxy ever discovered that’s so pristine that solar mass stars, and all sub-solar mass stars, shouldn’t be able to exist within it. It’s a solid enough detection to justify the science case for direct, deep spectral imaging of this galaxy: hopefully deep enough to reveal its stellar population inside, even with the background glare of the bright quasar along its same line-of-sight. After all, it’s the most pristine objects of all that ought to be where the first stars truly reside, and with UMP-DLA-1, we’ve found something more pristine than anything else in the cosmos so far. This article Will the most pristine galaxy finally lead us to the first stars? is featured on Big Think .",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41467-026-80708-0": {
+"source": "Nature Communications",
+"title": "Reassessing the energy performance of ventilation air filters with ultrafine aerosol aging",
+"link": "https://www.nature.com/articles/s41467-026-80708-0",
+"doi": "10.1038/s41467-026-80708-0",
+"date": "2026-12-23T00:00:00+00:00",
+"summary": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-80708-0 In this study, authors age 24 ventilation filters with a submicrometer potassium chloride aerosol and compares with standard coarse test dust. They observe that submicrometer loading drives much faster pressure drop growth, changes energy label rankings, and shows coarse dust tests underestimate fan energy use.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41467-026-79904-9": {
+"source": "Nature Communications",
+"title": "Nitrogen inputs and land use shape spatial patterns of grassland plant diversity across Europe",
+"link": "https://www.nature.com/articles/s41467-026-79904-9",
+"doi": "10.1038/s41467-026-79904-9",
+"date": "2026-12-23T00:00:00+00:00",
+"summary": "Nature Communications, Published online: 23 December 2026; doi:10.1038/s41467-026-79904-9 European grasslands are biodiversity-rich ecosystems increasingly shaped by nitrogen inputs and land-use change. This study finds lower plant diversity with higher nitrogen inputs, but higher diversity in grasslands surroundend by heterogeneous, semi-natural and low-intensity agricultural landscapes.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026008149?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "Reactivity with Selected Environmental Materials for Consequence Assessment of Large-Scale Ammonia Releases",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026008149?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 22 December 2026 Source: Atmospheric Environment Author(s): Thomas O. Spicer",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S1352231026008125?dgcid=rss_sd_all": {
+"source": "Atmospheric Environment",
+"title": "How robust are urban source apportionment results? Lessons from three editions of the European PM 2.5 Urban Atlas",
+"link": "https://www.sciencedirect.com/science/article/pii/S1352231026008125?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 21 December 2026 Source: Atmospheric Environment Author(s): Stefano Zauli-Sajani, Philippe. Thunis, Alexander de Meij, Anthony Rey-Pommier, Davide De Marchi, Enrico Pisoni",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0021850226001965?dgcid=rss_sd_all": {
+"source": "Journal of Aerosol Science",
+"title": "A calibration-free Cunningham correction factor",
+"link": "https://www.sciencedirect.com/science/article/pii/S0021850226001965?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 21 December 2026 Source: Journal of Aerosol Science Author(s): Duncan A. Lockerby",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.5194/acp-26-18301-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Smoke transport and potential impacts from all observed pyroCb events in North America during 2013–2023",
+"link": "https://doi.org/10.5194/acp-26-18301-2026",
+"doi": "10.5194/acp-26-18301-2026",
+"date": "2026-12-23T11:16:08+00:00",
+"summary": "Smoke transport and potential impacts from all observed pyroCb events in North America during 2013–2023 Rubel Chandra Das, Jean-Paul Vernier, Amit Kumar Pandit, David A. Peterson, Michael D. Fromm, George Kablick, Nicolas Dumelié, Lilian Joly, and James Flaten Atmos. Chem. Phys., 26, 18301–18323, https://doi.org/10.5194/acp-26-18301-2026, 2026 Fire-driven storm clouds can lift wildfire smoke high into the atmosphere, where it can travel far from the fire. We studied North American events from 2013 to 2023 using transport calculations and satellite observations. Smoke pathways depend on fire location, season, and injection height: Canadian events often travel toward the Atlantic and Europe, while United States events more often affect lower-latitude regions. These results can aid air quality, climate, aviation, and field planning.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.5194/acp-26-18325-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Sea spray aerosol as a newly identified source of atmospheric gas-phase perfluoroalkyl carboxylic acids",
+"link": "https://doi.org/10.5194/acp-26-18325-2026",
+"doi": "10.5194/acp-26-18325-2026",
+"date": "2026-12-23T11:16:08+00:00",
+"summary": "Sea spray aerosol as a newly identified source of atmospheric gas-phase perfluoroalkyl carboxylic acids Sneha Aggarwal, Matthew Salter, Olga Garmash, Felipe Lopez-Hilfiker, Julika Zinke, Joel A. Thornton, Timothy H. Bertram, Jian Wang, Paul Zieger, and Claudia Mohr Atmos. Chem. Phys., 26, 18325–18341, https://doi.org/10.5194/acp-26-18325-2026, 2026 Perfluoroalkyl carboxylic acids (PFCAs) are persistent global contaminants. While sea spray aerosol (SSA) formed by wave breaking is known to transport PFCAs from the ocean to the atmosphere, the focus has primarily been on particle-phase transport. Here, we present evidence that particle-bound PFCAs are subsequently converted to gas phase following SSA emission. This previously unconsidered process may cause particle-only measurements to underestimate the total atmospheric PFCA from SSA.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.5194/acp-26-18261-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "From physics to AI: a multidisciplinary review of contrail prediction models",
+"link": "https://doi.org/10.5194/acp-26-18261-2026",
+"doi": "10.5194/acp-26-18261-2026",
+"date": "2026-12-22T11:16:08+00:00",
+"summary": "From physics to AI: a multidisciplinary review of contrail prediction models Meiyin Zhu, Najeeb Ullah, Hongwei Deng, Shengnan Yang, Aman Ullah, Jiaqi Yin, Muhammad Owais Ghani, Tianxu Huang, Longfei Chen, and Liuyong Chang Atmos. Chem. Phys., 26, 18261–18299, https://doi.org/10.5194/acp-26-18261-2026, 2026 Cloud trails left by aircraft can warm the climate. We reviewed methods that use physics, weather forecasts, satellite images and artificial intelligence to predict them. Each method has strengths and limits, so no single tool answers every question. Better weather data and independent testing are essential for reliable forecasts. Combining these approaches could help airlines avoid warming trails, provided the benefits are weighed against extra fuel use and carbon dioxide emissions.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.5194/acp-26-18217-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Global atmospheric aerosol distributions and chemical composition from the Earth's surface to the stratosphere",
+"link": "https://doi.org/10.5194/acp-26-18217-2026",
+"doi": "10.5194/acp-26-18217-2026",
+"date": "2026-12-22T11:16:08+00:00",
+"summary": "Global atmospheric aerosol distributions and chemical composition from the Earth's surface to the stratosphere Matthias Kohl, Christoph Brühl, Holger Tost, Christos Xenofontos, Theodoros Christoudias, Sergey Gromov, Oliver Appel, Stephan Borrmann, Adam Bourassa, Pedro Campuzano-Jost, Yafang Cheng, Oliver Eppers, Karl D. Froyd, Bruna A. Holanda, Jose L. Jimenez, Patrick Jöckel, Philipp Joppe, Katharina Kaiser, Joseph M. Katich, Klaus Klingmüller, Franziska Köllner, Agnieszka Kupc, Anna Martin, Christopher Pöhlker, Mira L. Pöhlker, Ulrich Pöschl, Landon Rieger, Samuel Ruhl, Gregory P. Schill, Johannes Schneider, Christiane Schulz, Joshua P. Schwarz, Alexandra P. Tsimpidi, Ryan Vella, Christina J. Williamson, Yifan Yang, Daniel Zawada, Jos Lelieveld, and Andrea Pozzer Atmos. Chem. Phys., 26, 18217–18260, https://doi.org/10.5194/acp-26-18217-2026, 2026 Aerosols are crucial for Earth's climate, yet their vertical distribution remains poorly understood. We present first consistent global simulations of aerosol distributions and composition from the Earth's surface to the stratosphere, validated by extensive observations. Key findings include a global minimum in aerosol mass in the free troposphere, a significant contribution of organic aerosol in the lower stratosphere, and limited transport of primary particles to the stratosphere.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.5194/acp-26-18175-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Chemical and optical signatures of light-absorbing carbonaceous aerosol ageing in the Paris urban plume from airborne observations",
+"link": "https://doi.org/10.5194/acp-26-18175-2026",
+"doi": "10.5194/acp-26-18175-2026",
+"date": "2026-12-22T11:16:08+00:00",
+"summary": "Chemical and optical signatures of light-absorbing carbonaceous aerosol ageing in the Paris urban plume from airborne observations Alejandra Velazquez-Garcia, Chenjie Yu, Sarah Tinorua, Hichem Bouzidi, Eleonora Aruffo, Piero Di Carlo, Peter DeCarlo, Benjamin A. Nault, Thierry Bourrianne, Kevin Tu, Edouard Pangui, Diana L. Pereira, Mathieu Cazaunau, Ludovico Di Antonio, Guillaume Siour, Matthias Beekmann, Astrid Bauville, Christopher Cantrell, Paola Formenti, Vincent Michoud, and Cyrielle Denjean Atmos. Chem. Phys., 26, 18175–18194, https://doi.org/10.5194/acp-26-18175-2026, 2026 Airborne measurements during the ACROSS (Atmospheric ChemistRy Of the Suburban foreSt) campaign reveal coordinated chemical and optical evolution of light-absorbing carbonaceous aerosols within the Paris urban plume. While refractory black carbon dominates absorption at 450 nm, brown carbon contributes ~38%. Plume browning is driven by competing processes—including secondary brown carbon formation, coating composition changes, and soot restructuring—highlighting the need for coupled lensing–brown carbon frameworks in regional climate models.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.5194/acp-26-18159-2026": {
+"source": "Atmospheric Chemistry and Physics",
+"title": "Strong cloud-mediated aerosol cooling in TaiESM1 diagnosed using cloud radiative kernels and APRP decomposition",
+"link": "https://doi.org/10.5194/acp-26-18159-2026",
+"doi": "10.5194/acp-26-18159-2026",
+"date": "2026-12-22T11:16:08+00:00",
+"summary": "Strong cloud-mediated aerosol cooling in TaiESM1 diagnosed using cloud radiative kernels and APRP decomposition I-Chun Tsai, Chein-Jung Shiu, Cheng-An Chen, Hsin-Chien Liang, Hung-Hsiung Hsu, and Wei-Liang Lee Atmos. Chem. Phys., 26, 18159–18174, https://doi.org/10.5194/acp-26-18159-2026, 2026 Clouds and tiny air particles can change how much sunlight Earth reflects, but this effect remains difficult to measure. We studied this process in the Taiwan Earth System Model version 1 by comparing climate simulations and separating the roles of particles, clouds, sunlight, and the ocean. The model shows strong cooling mainly because particles make clouds reflect more sunlight, not because there are more clouds. This points to cloud brightness as a key target for improving climate models.",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0019103526005105?dgcid=rss_sd_all": {
+"source": "Icarus",
+"title": "Singular clouds in Mars southern hemisphere around solstice and aphelion season",
+"link": "https://www.sciencedirect.com/science/article/pii/S0019103526005105?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 23 December 2026 Source: Icarus Author(s): A. Sánchez Lavega, E. Larsen, T. del Río-Gaztelurrutia, J. Hernández-Bernal, D. Tirsch, B. Sánchez-Cano",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://www.sciencedirect.com/science/article/pii/S0019103526005117?dgcid=rss_sd_all": {
+"source": "Icarus",
+"title": "Electrostatic discharge during Martian dust events as a potential source of organic carbon",
+"link": "https://www.sciencedirect.com/science/article/pii/S0019103526005117?dgcid=rss_sd_all",
+"doi": "",
+"date": null,
+"summary": "Publication date: Available online 22 December 2026 Source: Icarus Author(s): Guobin Jin, Xiaohui Fu, Zhongchen Wu, Yuheng Ni, Wenshuo Mao, Junqi Ren, Guangkuo Liu, Xianyang Sun, Xiaojing Liu",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41612-026-01686-0": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Recent decadal increase in tropical cyclone intensification associated with rapid upper-ocean warming",
+"link": "https://www.nature.com/articles/s41612-026-01686-0",
+"doi": "10.1038/s41612-026-01686-0",
+"date": "2026-12-23T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 23 December 2026; doi:10.1038/s41612-026-01686-0 Recent decadal increase in tropical cyclone intensification associated with rapid upper-ocean warming",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41612-026-01641-z": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Decadal shifts in moisture sources and their potential imprint on precipitation isotope patterns over the Tibetan Plateau",
+"link": "https://www.nature.com/articles/s41612-026-01641-z",
+"doi": "10.1038/s41612-026-01641-z",
+"date": "2026-12-22T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 22 December 2026; doi:10.1038/s41612-026-01641-z Decadal shifts in moisture sources and their potential imprint on precipitation isotope patterns over the Tibetan Plateau",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41612-026-01684-2": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Cross-month hydroclimatic linkage between the Tibetan Plateau and Southeast Asian low latitude highlands",
+"link": "https://www.nature.com/articles/s41612-026-01684-2",
+"doi": "10.1038/s41612-026-01684-2",
+"date": "2026-12-22T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 22 December 2026; doi:10.1038/s41612-026-01684-2 Cross-month hydroclimatic linkage between the Tibetan Plateau and Southeast Asian low latitude highlands",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41612-026-01631-1": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Stratosphere-troposphere exchange modulates summertime tropospheric ozone extremes over the Beijing metropolitan region",
+"link": "https://www.nature.com/articles/s41612-026-01631-1",
+"doi": "10.1038/s41612-026-01631-1",
+"date": "2026-12-21T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 21 December 2026; doi:10.1038/s41612-026-01631-1 Stratosphere-troposphere exchange modulates summertime tropospheric ozone extremes over the Beijing metropolitan region",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41612-026-01655-7": {
+"source": "npj Climate and Atmospheric Science",
+"title": "Asymmetric dynamic and thermodynamic contributions of upper- and low-level jets amplify extratropical cyclone precipitation",
+"link": "https://www.nature.com/articles/s41612-026-01655-7",
+"doi": "10.1038/s41612-026-01655-7",
+"date": "2026-12-21T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 21 December 2026; doi:10.1038/s41612-026-01655-7 Asymmetric dynamic and thermodynamic contributions of upper- and low-level jets amplify extratropical cyclone precipitation",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"doi:10.1038/s41612-026-01646-8": {
+"source": "npj Climate and Atmospheric Science",
+"title": "CMIP6 models fail to link Indian Ocean warming to northward shift in South Asian monsoon",
+"link": "https://www.nature.com/articles/s41612-026-01646-8",
+"doi": "10.1038/s41612-026-01646-8",
+"date": "2026-12-21T00:00:00+00:00",
+"summary": "npj Climate and Atmospheric Science, Published online: 21 December 2026; doi:10.1038/s41612-026-01646-8 CMIP6 models fail to link Indian Ocean warming to northward shift in South Asian monsoon",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html": {
+"source": "Phys.org – Planetary sciences",
+"title": "Cosmic dust's journey from near the sun to interstellar space",
+"link": "https://phys.org/news/2026-12-cosmic-journey-sun-interstellar-space.html",
+"doi": "",
+"date": "2026-12-23T02:20:01+00:00",
+"summary": "ASTERISC, the second 3U CubeSat mission of the Planetary Exploration Research Center (PERC) at Chiba Institute of Technology, successfully detected dust particles in Earth orbit using a film-type dust detector we developed. The detected particles are consistent with β-meteoroids—dust particles driven outward by solar radiation pressure and eventually ejected from the solar system. These findings have been published in Advances in Space Research. Solar System",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html": {
+"source": "Phys.org – Planetary sciences",
+"title": "Saturn's moon Titan: How its icy clouds could form complex organic molecules",
+"link": "https://phys.org/news/2026-12-saturn-moon-titan-icy-clouds.html",
+"doi": "",
+"date": "2026-12-21T13:20:02+00:00",
+"summary": "Ice particles in the clouds of Saturn's largest moon, Titan, may help create some of the chemical building blocks associated with life, according to new research from the University of Hawaiʻi at Mānoa Department of Chemistry. The discovery provides new insight into how complex organic molecules—carbon-based compounds that are essential to life as we know it—can form on worlds beyond Earth. Solar System",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
+},
+"url:https://phys.org/news/2026-12-reverse-soft-rays-supernova.html": {
+"source": "Phys.org – Astronomy",
+"title": "Reverse shocks may explain soft X-rays from a supernova",
+"link": "https://phys.org/news/2026-12-reverse-soft-rays-supernova.html",
+"doi": "",
+"date": "2026-12-22T17:20:01+00:00",
+"summary": "The early emission from a supernova shock breakout offers a unique window into the final stages of a massive star's evolution. A research team led by Professor Li Zhuo from the Department of Astronomy at Peking University's School of Physics and the Kavli Institute for Astronomy and Astrophysics has identified reverse shocks as a potential source of thermal X-ray emission during supernova shock breakout. Stellar Astronomy",
+"first_seen": "2026-12-23T11:25:43.567744+00:00"
 }
 }
